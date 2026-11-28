@@ -310,3 +310,6 @@
 2026-11-27	¿Puede la comida proteger la vista? Qué dice la ciencia sobre la dieta y los suplementos oculares
 2026-11-27	Trainium3 en pista: generación de videos con LTX-2.5
 2026-11-27	Enjambres, bandadas y pandillas: cómo construir, entrenar y evaluar sistemas multiagente
+2026-11-28	David Sinclair presenta señales iniciales de una terapia experimental para recuperar visión
+2026-11-28	Voces de la Industria: el Dr. José Luis Rodríguez y los retos de la innovación oftalmológica
+2026-11-28	El chatbot que escucha a las 3 de la mañana, ¿compañía real o soledad disfrazada?
