@@ -275,3 +275,4 @@
 2026-11-28	https://www.diariobitcoin.com/tecnologia/david-sinclair-presenta-senales-iniciales-de-una-terapia-experimental-para-recuperar-vision/
 2026-11-28	https://www.expomedhub.com/nota/lideres/dr-jose-luis-rodriguez-y-los-retos-de-la-innovacion-oftalmologica
 2026-11-28	https://www.infobae.com/tecno/2026/11/28/el-chatbot-que-escucha-a-las-3-de-la-manana-compania-real-o-soledad-disfrazada/
+2026-11-29	https://www.infobae.com/tecno/2026/11/28/claude-no-sabotea-el-trabajo-asegura-un-ejecutivo-de-anthropic-ante-quejas-de-usuarios-de-proyectos-de-aprendizaje/

@@ -313,3 +313,4 @@
 2026-11-28	David Sinclair presenta señales iniciales de una terapia experimental para recuperar visión
 2026-11-28	Voces de la Industria: el Dr. José Luis Rodríguez y los retos de la innovación oftalmológica
 2026-11-28	El chatbot que escucha a las 3 de la mañana, ¿compañía real o soledad disfrazada?
+2026-11-29	"Claude no sabotea el trabajo", asegura un ejecutivo de Anthropic ante quejas de usuarios de proyectos de aprendizaje
