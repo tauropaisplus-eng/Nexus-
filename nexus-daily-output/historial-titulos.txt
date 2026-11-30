@@ -314,3 +314,9 @@
 2026-11-28	Voces de la Industria: el Dr. José Luis Rodríguez y los retos de la innovación oftalmológica
 2026-11-28	El chatbot que escucha a las 3 de la mañana, ¿compañía real o soledad disfrazada?
 2026-11-29	"Claude no sabotea el trabajo", asegura un ejecutivo de Anthropic ante quejas de usuarios de proyectos de aprendizaje
+2026-11-30	Apotex lanza RANVU, el primer biosimilar de ranibizumab de Canadá
+2026-11-30	230 oftalmólogos se formaron en IA con el programa VÉRTICE
+2026-11-30	Anthropic anunciaría un avance sobre cifrado poscuántico, entre rumores de una vulnerabilidad
+2026-11-30	OpenAI propone un punto de partida para estándares compartidos de seguridad en IA
+2026-11-30	Un investigador del MIT acusa a Anthropic: "Quieren tomar el control del mundo"
+2026-11-30	AutoFA: hacia una mejora dirigida de la IA
