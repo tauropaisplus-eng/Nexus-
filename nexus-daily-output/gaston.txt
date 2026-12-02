@@ -1,13 +1,5 @@
-Novedades de retina y baja visión - 30/11/2026
+Novedades de retina y baja visión - 02/12/2026
 
-Apotex lanza RANVU, el primer biosimilar de ranibizumab de Canadá: Apotex Health Corp. lanzó RANVU (ranibizumab inyectable) en frasco de un solo uso y en jeringa prellenada, esta última solo para adultos. Ya está a la venta en Canadá, con el programa de apoyo al paciente EyeVantage (reembolsos, asistencia financiera y suministro por uso compasivo). No es un lanzamiento en Argentina. (FT Markets)
+Tiempo hasta la fibrosis tras iniciar tratamiento en DMAE húmeda: se siguieron durante 6 años 113 pacientes sin tratamiento previo de la base de datos real de Belfast, con OCT en 10 visitas. El 11% de los ojos desarrolló fibrosis a los 6 meses, el 23% en el primer año y el 61% al final del seguimiento, con una mediana de 4 años. El líquido subretiniano al inicio marcó el mayor riesgo (70%) y el menor tiempo hasta la fibrosis. Se presentó en el congreso Euretina, en Viena. (Healio)
 
-Estudios en marcha:
-- Implante ocular de liberación continua de ranibizumab, extensión de seguridad a largo plazo, degeneración macular húmeda, fase 3, Hoffmann-La Roche, reclutando, incluye Argentina, NCT03683251
-- ALK-001 contra placebo, enfermedad de Stargardt, fase 3, Alkeus Pharmaceuticals, reclutando, NCT07419334
-- ABBV-RGX-314 (terapia génica subretinal de aplicación única) contra ranibizumab, degeneración macular húmeda, fase 2/3, AbbVie, en curso sin reclutar, NCT04704921
-- GAL-101 en gotas, atrofia geográfica, fase 2, Galimedix Therapeutics, reclutando, NCT06659549
-- Beta-caroteno 9-cis de alga Dunaliella contra placebo, retinitis pigmentosa, fase 1/2, Sheba Medical Center, reclutando por invitación, NCT07509229
-- KH658 (terapia génica supracoroidea, inyección única) contra conbercept, edema macular diabético, fase 2, Chengdu Origen Biotechnology, reclutando, NCT07953270
-- KIO-104 intraocular, edema macular, fase 2, Kiora Pharmaceuticals, en curso sin reclutar, NCT06825702
-- Netarsudil contra brimonidina agregados a latanoprost, glaucoma de tensión normal, fase 4, Westlake Eye Specialists, finalizado, NCT06449352
+Sin superioridad demostrada entre faricimab y aflibercept 8 mg: una revisión narrativa de 109 publicaciones clínicas en Ophthalmology and Therapy concluyó que faricimab 6 mg y aflibercept 8 mg lograron resultados visuales no inferiores frente a aflibercept 2 mg fijo cada 8 semanas, en ensayos pivotales separados. Ningún estudio aleatorizado los comparó de forma directa, por lo que no se puede afirmar que uno sea mejor que el otro. (BIOENGINEER)

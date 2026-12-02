@@ -291,3 +291,11 @@
 2026-11-30	https://openai.com/index/people-must-remain-in-control-of-the-future
 2026-11-30	https://tn.com.ar/tecno/novedades/2026/11/30/la-polemica-acusacion-de-un-investigador-del-mit-contra-anthropic-quieren-tomar-el-control-del-mundo/
 2026-11-30	https://huggingface.co/blog/nvidia/autofa
+2026-12-02	https://www.healio.com/news/ophthalmology/20261130/study-investigates-timeline-of-treatment-initiation-to-fibrosis-in-wet-amd
+2026-12-02	https://bioengineer.org/narrative-review-finds-no-proven-superiority-between-faricimab-and-aflibercept-8-mg/
+2026-12-02	https://www.xataka.com/robotica-e-ia/anthropic-ha-desvelado-su-hallazgo-claude-ha-descubierto-ataque-teorico-fundamentos-dos-estandares-poscuanticos
+2026-12-02	https://openai.com/index/openai-aws-reinvent-2026
+2026-12-02	https://www.infobae.com/tecno/2026/12/02/ergo-la-nueva-ia-de-amazon-que-programa-software-y-ordena-correos-sin-intervencion-humana/
+2026-12-02	https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/
+2026-12-02	https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/
+2026-12-02	https://huggingface.co/blog/allenai/dr-tulu2

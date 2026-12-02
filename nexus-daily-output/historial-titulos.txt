@@ -320,3 +320,11 @@
 2026-11-30	OpenAI propone un punto de partida para estándares compartidos de seguridad en IA
 2026-11-30	Un investigador del MIT acusa a Anthropic: "Quieren tomar el control del mundo"
 2026-11-30	AutoFA: hacia una mejora dirigida de la IA
+2026-12-02	Estudio sobre cuánto tarda en aparecer fibrosis tras empezar el tratamiento en la DMAE húmeda
+2026-12-02	Revisión: no hay superioridad demostrada entre faricimab y aflibercept 8 mg
+2026-12-02	Anthropic publicó cuatro trabajos científicos atribuidos a un modelo interno de Claude, con un ataque teórico a dos estándares poscuánticos
+2026-12-02	OpenAI y AWS amplían su alianza: modelos Cyber en Amazon Bedrock, créditos y soporte de ingeniería conjunto
+2026-12-02	Amazon lanzó Ergo, un modelo de pesos abiertos para programar y automatizar tareas
+2026-12-02	Google DeepMind presentó CellGemma, un modelo abierto que predice cómo responden las células humanas a tratamientos candidatos
+2026-12-02	Google Antigravity suma personalizaciones de Scientific Literature
+2026-12-02	Ai2 presentó DR Tulu 2, un agente abierto de investigación profunda
