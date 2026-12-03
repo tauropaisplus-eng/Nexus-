@@ -328,3 +328,13 @@
 2026-12-02	Google DeepMind presentó CellGemma, un modelo abierto que predice cómo responden las células humanas a tratamientos candidatos
 2026-12-02	Google Antigravity suma personalizaciones de Scientific Literature
 2026-12-02	Ai2 presentó DR Tulu 2, un agente abierto de investigación profunda
+2026-12-03	Radar TecnoVisión 6: Gemini Live en iPhone, nuevas gafas inteligentes y ciencia para ver más allá
+2026-12-03	Lytenava ya se puede pedir a distribuidores oftalmológicos en EE.UU.
+2026-12-03	La degeneración macular puede hacer que el texto se vea torcido, y los anteojos de lectura no alcanzan
+2026-12-03	Resumen de noviembre en retina: advertencia por GLP-1 y NAION, y una apuesta de USD 3.300 millones
+2026-12-03	Claude podrá funcionar dentro de los centros de datos de cada empresa gracias a un nuevo acuerdo entre Amazon y Anthropic
+2026-12-03	Claude ya se puede usar en el Apple Watch
+2026-12-03	La demanda de inteligencia de frontera: las empresas envían tres veces más consultas a modelos de razonamiento que hace siete meses
+2026-12-03	Declaración conjunta sobre la transición a la criptografía poscuántica
+2026-12-03	EVA-Bench pasa a ser multilingüe: lo que no muestran los resultados en inglés
+2026-12-03	Presentamos MolmoWeb 2: agentes web visuales abiertos con aprendizaje por refuerzo

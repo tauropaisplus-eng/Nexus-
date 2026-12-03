@@ -1,41 +1,49 @@
-# NEXUS Daily - 2026-12-02
+# NEXUS Daily - 2026-12-03
 
 ## 👁️ Baja visión
 
-**Estudio sobre cuánto tarda en aparecer fibrosis tras empezar el tratamiento en la DMAE húmeda**
-Se siguió durante 6 años a 113 pacientes sin tratamiento previo de la base de datos real de Belfast, con OCT en 10 visitas. El 23% de los ojos desarrolló fibrosis en el primer año, el 11% a los 6 meses y el 61% al final del seguimiento, con una mediana de 4 años. El líquido subretiniano al inicio marcó el mayor riesgo (70%) y el menor tiempo hasta la fibrosis. Se presentó en el congreso Euretina, en Viena. ([Healio][1])
+**Radar TecnoVisión 6: Gemini Live en iPhone, nuevas gafas inteligentes y ciencia para ver más allá**
+Esta edición del boletín repasa 17 noticias de accesibilidad. Entre ellas están las gafas Auralink, que procesan la información sin conexión, y las SparkVision Glasses 2 Ultra, que se manejan con un anillo. Cierra con las terapias genéticas experimentales de Ocugen. ([InfoTecnoVision][1])
 
-**Revisión: no hay superioridad demostrada entre faricimab y aflibercept 8 mg**
-Una revisión narrativa de 109 publicaciones clínicas en Ophthalmology and Therapy concluyó que faricimab 6 mg y aflibercept 8 mg lograron resultados visuales no inferiores frente a aflibercept 2 mg fijo cada 8 semanas, en ensayos pivotales separados. Ningún estudio aleatorizado comparó los dos de forma directa, así que no se puede afirmar que uno sea mejor que el otro. ([BIOENGINEER][2])
+**Lytenava ya se puede pedir a distribuidores oftalmológicos en EE.UU.**
+Outlook Therapeutics anunció que LYTENAVA® (bevacizumab-vikg) está disponible para pedidos a través de un distribuidor oftalmológico líder. Es la única formulación oftálmica de bevacizumab aprobada por la FDA para la DMAE húmeda. ([The Manila Times][2])
+
+**La degeneración macular puede hacer que el texto se vea torcido, y los anteojos de lectura no alcanzan**
+Las consultas por degeneración macular subieron casi 70% en cinco años. Se la puede confundir con presbicia o pasarla por alto cuando afecta a un solo ojo. Recomiendan controles oftalmológicos regulares después de los 50 años, aunque no haya síntomas. ([Health Chosun][3])
+
+**Resumen de noviembre en retina: advertencia por GLP-1 y NAION, y una apuesta de USD 3.300 millones**
+La FDA emitió una advertencia para toda la clase de agonistas del receptor GLP-1 por NAION. También hubo un quinto biosimilar de ranibizumab en EE.UU. y la apuesta de Johnson & Johnson por un biespecífico VEGF/Ang2 de nueva generación. El repaso suma nuevos hitos en Stargardt y atrofia geográfica. ([Ophthalmology Times][4])
 
 ## 🤖 Inteligencia artificial
 
-**Anthropic publicó cuatro trabajos científicos atribuidos a un modelo interno de Claude, con un ataque teórico a dos estándares poscuánticos**
-El más relevante describe un algoritmo para ordenadores cuánticos que resuelve ciertos problemas sobre los que se apoyan ML-KEM y ML-DSA, dos estándares del NIST. Según los criptógrafos que lo estudiaron, su costo computacional crece más lentamente que el de los métodos anteriores al aumentar un parámetro algebraico que ambos estándares mantienen fijo. Los resultados se formalizaron con modelos de IA mediante Lean 4. ([Xataka][3])
+**Claude podrá funcionar dentro de los centros de datos de cada empresa gracias a un nuevo acuerdo entre Amazon y Anthropic**
+AWS y Anthropic lo anunciaron en el re:Invent de Las Vegas. Los equipos los instala y gestiona AWS, y las consultas y respuestas se procesan en esas instalaciones sin que la información salga de ellas. Apunta a sectores como la banca, los seguros y la sanidad, y llega después de que se revelara también un acuerdo con OpenAI. ([20 minutos][5])
 
-**OpenAI y AWS amplían su alianza: modelos Cyber en Amazon Bedrock, créditos y soporte de ingeniería conjunto**
-Los clientes elegibles de AWS ya pueden acceder a GPT‑6 Cyber a través de Daybreak Red, y a GPT‑6 Sol y GPT‑6 Luna a través de Daybreak Blue, para encontrar fallas explotables y probar sus defensas. GPT‑6.2 Cyber llegará pronto a Bedrock. Amazon Bedrock Managed Agents for OpenAI está en vista previa pública, y JPMorgan Chase usa los modelos Cyber para red teaming y pruebas de penetración. ([OpenAI][4])
+**Claude ya se puede usar en el Apple Watch**
+Al abrir Claude en el reloj con el iPhone cerca, el dispositivo inicia sesión automáticamente. Además se envía un correo electrónico para avisar que se agregó un nuevo reloj a la cuenta. ([20 minutos][6])
 
-**Amazon lanzó Ergo, un modelo de pesos abiertos para programar y automatizar tareas**
-Está orientado a ingeniería de software y flujos de trabajo con agentes, como crear un juego de ajedrez completo a partir de una instrucción breve, procesar recibos o clasificar correos. Se puede usar en los servicios de Amazon o en infraestructura propia. Amazon dice que armó la infraestructura de Ergo en 11 meses con clústeres de GPU en AWS y aceleradores Trainium. ([Infobae Tecno][5])
+**La demanda de inteligencia de frontera: las empresas envían tres veces más consultas a modelos de razonamiento que hace siete meses**
+Un informe de OpenAI Economic Research analizó el uso empresarial en torno a tres familias de modelos: GPT‑5.5 (abril), GPT‑5.6 (julio) y GPT‑6 (principios de septiembre). Los roles y departamentos técnicos usan más los modelos de frontera. Los departamentos con mayores mejoras en benchmarks crecen más rápido en uso. El período analizado va del 20 de abril al 22 de noviembre. ([OpenAI][7])
 
-**Google DeepMind presentó CellGemma, un modelo abierto que predice cómo responden las células humanas a tratamientos candidatos**
-Permite filtrar virtualmente miles de fármacos y genes blanco para priorizar estrategias contra el cáncer. Con socios académicos, ayudó a identificar fármacos que sensibilizan a células tumorales antes resistentes a la inmunoterapia CAR T, un hallazgo verificado en laboratorio. ([Google DeepMind][6])
+**Declaración conjunta sobre la transición a la criptografía poscuántica**
+Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle respaldan la guía del gobierno de EE.UU. que pide adoptar los algoritmos de los estándares de criptografía poscuántica (PQC) del NIST. También piden acelerar la migración lo antes posible y dicen que trabajan para ayudar a organizaciones y gobiernos a implementar el cambio. ([OpenAI][8])
 
-**Google Antigravity suma personalizaciones de Scientific Literature**
-Sirven para convertir artículos científicos en conjuntos de datos y en manuscritos con citas verificadas. ([Google DeepMind][7])
+**EVA-Bench pasa a ser multilingüe: lo que no muestran los resultados en inglés**
+ServiceNow-AI lanzó EVA-Multilingual, una extensión que cubre los 213 escenarios empresariales de EVA-Bench en 9 idiomas (inglés y otros 8). Mide situaciones que no aparecen en inglés, como confundir una letra con un dígito que suena igual, usar una forma verbal que no coincide con el género configurado o alterar un nombre de producto en inglés que el usuario deletrea en hindi. ([Hugging Face Blog][9])
 
-**Ai2 presentó DR Tulu 2, un agente abierto de investigación profunda**
-Fue entrenado en entornos simulados diversos. ([Hugging Face Blog][8])
+**Presentamos MolmoWeb 2: agentes web visuales abiertos con aprendizaje por refuerzo**
+Ai2 publicó en Hugging Face la segunda versión de MolmoWeb, su agente abierto para navegar la web de forma visual, entrenado con aprendizaje por refuerzo. ([Hugging Face Blog][10])
 
 ---
 Links:
 
-[1]: https://www.healio.com/news/ophthalmology/20261130/study-investigates-timeline-of-treatment-initiation-to-fibrosis-in-wet-amd
-[2]: https://bioengineer.org/narrative-review-finds-no-proven-superiority-between-faricimab-and-aflibercept-8-mg/
-[3]: https://www.xataka.com/robotica-e-ia/anthropic-ha-desvelado-su-hallazgo-claude-ha-descubierto-ataque-teorico-fundamentos-dos-estandares-poscuanticos
-[4]: https://openai.com/index/openai-aws-reinvent-2026
-[5]: https://www.infobae.com/tecno/2026/12/02/ergo-la-nueva-ia-de-amazon-que-programa-software-y-ordena-correos-sin-intervencion-humana/
-[6]: https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/
-[7]: https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/
-[8]: https://huggingface.co/blog/allenai/dr-tulu2
+[1]: https://www.infotecnovision.com/radar-tecnovision-6-gemini-live-en-iphone-nuevas-gafas-inteligentes-y-ciencia-para-ver-mas-alla/
+[2]: https://www.msn.com/en-ph/money/other/outlook-therapeutics-announces-lytenava-bevacizumab-vikg-injection-now-available-for-ordering/ar-AA2iI4VY
+[3]: https://health.chosun.com/english/site/data/html_dir/2026/12/03/2026120302177.html
+[4]: https://www.ophthalmologytimes.com/view/november-2026-retina-recap-glp-1-naion-warning-jj-bispecific-bet-stargardt-phase-3
+[5]: https://www.20minutos.es/tecnologia/tecnologia-empresas/amazon-aws-anthropic-claude-centros-datos-empresas_7069008_0.html
+[6]: https://www.20minutos.es/tecnologia/moviles-dispositivos/anthropic-le-gana-muneca-openai-ya-puedes-hablar-con-claude-apple-watch_7068493_0.html
+[7]: https://openai.com/index/the-demand-for-frontier-intelligence
+[8]: https://openai.com/index/joint-statement-post-quantum-cryptography
+[9]: https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual
+[10]: https://huggingface.co/blog/allenai/molmoweb2

@@ -299,3 +299,13 @@
 2026-12-02	https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/
 2026-12-02	https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/
 2026-12-02	https://huggingface.co/blog/allenai/dr-tulu2
+2026-12-03	https://www.infotecnovision.com/radar-tecnovision-6-gemini-live-en-iphone-nuevas-gafas-inteligentes-y-ciencia-para-ver-mas-alla/
+2026-12-03	https://www.msn.com/en-ph/money/other/outlook-therapeutics-announces-lytenava-bevacizumab-vikg-injection-now-available-for-ordering/ar-AA2iI4VY
+2026-12-03	https://health.chosun.com/english/site/data/html_dir/2026/12/03/2026120302177.html
+2026-12-03	https://www.ophthalmologytimes.com/view/november-2026-retina-recap-glp-1-naion-warning-jj-bispecific-bet-stargardt-phase-3
+2026-12-03	https://www.20minutos.es/tecnologia/tecnologia-empresas/amazon-aws-anthropic-claude-centros-datos-empresas_7069008_0.html
+2026-12-03	https://www.20minutos.es/tecnologia/moviles-dispositivos/anthropic-le-gana-muneca-openai-ya-puedes-hablar-con-claude-apple-watch_7068493_0.html
+2026-12-03	https://openai.com/index/the-demand-for-frontier-intelligence
+2026-12-03	https://openai.com/index/joint-statement-post-quantum-cryptography
+2026-12-03	https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual
+2026-12-03	https://huggingface.co/blog/allenai/molmoweb2

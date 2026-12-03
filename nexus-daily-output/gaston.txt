@@ -1,5 +1,9 @@
-Novedades de retina y baja visión - 02/12/2026
+Novedades de retina y baja visión - 03/12/2026
 
-Tiempo hasta la fibrosis tras iniciar tratamiento en DMAE húmeda: se siguieron durante 6 años 113 pacientes sin tratamiento previo de la base de datos real de Belfast, con OCT en 10 visitas. El 11% de los ojos desarrolló fibrosis a los 6 meses, el 23% en el primer año y el 61% al final del seguimiento, con una mediana de 4 años. El líquido subretiniano al inicio marcó el mayor riesgo (70%) y el menor tiempo hasta la fibrosis. Se presentó en el congreso Euretina, en Viena. (Healio)
+Lytenava ya se puede pedir a distribuidores oftalmológicos en EE.UU.: Outlook Therapeutics anunció que LYTENAVA® (bevacizumab-vikg) está disponible para pedidos a través de un distribuidor oftalmológico líder. Es la única formulación oftálmica de bevacizumab aprobada por la FDA para la DMAE húmeda. (The Manila Times)
 
-Sin superioridad demostrada entre faricimab y aflibercept 8 mg: una revisión narrativa de 109 publicaciones clínicas en Ophthalmology and Therapy concluyó que faricimab 6 mg y aflibercept 8 mg lograron resultados visuales no inferiores frente a aflibercept 2 mg fijo cada 8 semanas, en ensayos pivotales separados. Ningún estudio aleatorizado los comparó de forma directa, por lo que no se puede afirmar que uno sea mejor que el otro. (BIOENGINEER)
+Resumen de noviembre en retina: advertencia por GLP-1 y NAION, y una apuesta de USD 3.300 millones: la FDA emitió una advertencia para toda la clase de agonistas del receptor GLP-1 por NAION. También hubo un quinto biosimilar de ranibizumab en EE.UU. y la apuesta de Johnson & Johnson por un biespecífico VEGF/Ang2 de nueva generación. El repaso suma nuevos hitos en Stargardt y atrofia geográfica. (Ophthalmology Times)
+
+La degeneración macular puede hacer que el texto se vea torcido, y los anteojos de lectura no alcanzan: las consultas por degeneración macular subieron casi 70% en cinco años. Se la puede confundir con presbicia o pasar por alto cuando afecta a un solo ojo. Recomiendan controles oftalmológicos regulares después de los 50 años, aunque no haya síntomas. (Health Chosun)
+
+Radar TecnoVisión 6: Gemini Live en iPhone, nuevas gafas inteligentes y ciencia para ver más allá: la edición repasa 17 noticias de accesibilidad. Entre ellas están las gafas Auralink, que procesan la información sin conexión, y las SparkVision Glasses 2 Ultra, que se manejan con un anillo. Cierra con las terapias genéticas experimentales de Ocugen. (InfoTecnoVision)
