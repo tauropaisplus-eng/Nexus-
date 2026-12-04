@@ -309,3 +309,14 @@
 2026-12-03	https://openai.com/index/joint-statement-post-quantum-cryptography
 2026-12-03	https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual
 2026-12-03	https://huggingface.co/blog/allenai/molmoweb2
+2026-12-04	https://www.esvision.es/12852-2/
+2026-12-04	https://www.infobae.com/salud/ciencia/2026/12/04/el-zinc-puede-frenar-la-degeneracion-macular-en-ciertos-pacientes-pero-no-funciona-como-suplemento-universal/
+2026-12-04	https://invisionmag.com/prevent-blindness-declares-6th-annual-geographic-atrophy-week-as-dec-7-13-2026/
+2026-12-04	https://finance.yahoo.com/healthcare/articles/prevent-blindness-declares-sixth-annual-143000431.html
+2026-12-04	https://www.europapress.es/andalucia/cadiz-al-dia-01055/noticia-diputacion-cadiz-recibe-premio-contribucion-dos-proyectos-salud-visual-tecnologia-20261204135358.html
+2026-12-04	https://www.consalud.es/profesionales/desarrollan-un-modelo-de-inteligencia-artificial-explicable-capaz-de-diagnosticar-imagenes-medicas-y-justificar-su-razonamiento-clinico.html
+2026-12-04	https://www.infobae.com/tecno/2026/12/03/gemini-4-live-esta-ayudando-a-usuarios-con-discapacidad-visual-a-describir-lugares-sin-que-ellos-pregunten/
+2026-12-04	https://www.enter.co/fintech/anthropic-en-el-nasdaq-100/
+2026-12-04	https://www.xataka.com/investigacion/mitad-carrera-ia-mistral-ha-pasado-12-millones-horas-estrellando-coches-muro-tiene-sentido
+2026-12-04	https://huggingface.co/blog/allenai/molmo3
+2026-12-04	https://openai.com/index/how-we-measure-alignment

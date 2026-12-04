@@ -1,49 +1,50 @@
-# NEXUS Daily - 2026-12-03
+# NEXUS Daily - 2026-12-04
 
 ## 👁️ Baja visión
 
-**Radar TecnoVisión 6: Gemini Live en iPhone, nuevas gafas inteligentes y ciencia para ver más allá**
-Esta edición del boletín repasa 17 noticias de accesibilidad. Entre ellas están las gafas Auralink, que procesan la información sin conexión, y las SparkVision Glasses 2 Ultra, que se manejan con un anillo. Cierra con las terapias genéticas experimentales de Ocugen. ([InfoTecnoVision][1])
+**La Truquería: trucos de personas con baja visión para el día a día**
+Acción Visión España lanzó La Truquería, una iniciativa que junta los trucos que las propias personas con baja visión inventaron para hacerse más fácil la rutina. Hay ejemplos aportados por Pelayo, Carlos y Rocío, y los podés ver en esvision.es/la-truqueria. También invitan a mandar tus propios recursos para sumarlos. ([Acción Visión España][1])
 
-**Lytenava ya se puede pedir a distribuidores oftalmológicos en EE.UU.**
-Outlook Therapeutics anunció que LYTENAVA® (bevacizumab-vikg) está disponible para pedidos a través de un distribuidor oftalmológico líder. Es la única formulación oftálmica de bevacizumab aprobada por la FDA para la DMAE húmeda. ([The Manila Times][2])
+**El zinc puede frenar la degeneración macular solo en ciertos pacientes**
+Una revisión científica respalda el zinc únicamente dentro de la fórmula AREDS2, que está indicada para personas con una etapa determinada de degeneración macular asociada a la edad (DMAE). Fuera de ese caso no hay evidencia de que un suplemento aislado de zinc beneficie la vista, y el artículo aclara que no sirve como protector universal. ([Infobae][2])
 
-**La degeneración macular puede hacer que el texto se vea torcido, y los anteojos de lectura no alcanzan**
-Las consultas por degeneración macular subieron casi 70% en cinco años. Se la puede confundir con presbicia o pasarla por alto cuando afecta a un solo ojo. Recomiendan controles oftalmológicos regulares después de los 50 años, aunque no haya síntomas. ([Health Chosun][3])
+**Prevent Blindness declara del 7 al 13 de diciembre la sexta Semana de la Atrofia Geográfica**
+La organización estadounidense dedica la semana a la atrofia geográfica, una forma avanzada de DMAE seca que afecta a más de 1 millón de personas en EE.UU. y le quita visión central, lo que complica leer o manejar. Ofrece gratis, en inglés y español, una ficha informativa, gráficos para redes, una página web y videos con testimonios de expertos y pacientes. Este año suma el video "Navigating Geographic Atrophy: Insights and Advocacy". ([InvisionMag][3], [Yahoo Finance][4])
 
-**Resumen de noviembre en retina: advertencia por GLP-1 y NAION, y una apuesta de USD 3.300 millones**
-La FDA emitió una advertencia para toda la clase de agonistas del receptor GLP-1 por NAION. También hubo un quinto biosimilar de ranibizumab en EE.UU. y la apuesta de Johnson & Johnson por un biespecífico VEGF/Ang2 de nueva generación. El repaso suma nuevos hitos en Stargardt y atrofia geográfica. ([Ophthalmology Times][4])
+**Reconocimiento a la Diputación de Cádiz por dos proyectos de salud visual**
+Ana Moreno, de Cooperación Internacional de la Diputación de Cádiz, recibió en Madrid un premio del Consejo General de Colegios de Ópticos-Optometristas. La Diputación aporta 15.000 euros, mediante un convenio con el Colegio Oficial de Andalucía, a 'Faro Baja Visión' y 'Optometría Senior'. 'Faro Baja Visión' es un sitio web con información y recursos para personas con baja visión, sus familias y los profesionales, y llega también a Latinoamérica. 'Optometría Senior' trabaja la prevención y el diagnóstico en mayores de 55 años. ([Europa Press][5])
 
 ## 🤖 Inteligencia artificial
 
-**Claude podrá funcionar dentro de los centros de datos de cada empresa gracias a un nuevo acuerdo entre Amazon y Anthropic**
-AWS y Anthropic lo anunciaron en el re:Invent de Las Vegas. Los equipos los instala y gestiona AWS, y las consultas y respuestas se procesan en esas instalaciones sin que la información salga de ellas. Apunta a sectores como la banca, los seguros y la sanidad, y llega después de que se revelara también un acuerdo con OpenAI. ([20 minutos][5])
+**Una IA médica que explica cómo llega a sus diagnósticos**
+Un equipo de Singapur (SingHealth Duke-NUS AIMI, el Centro Nacional de Oftalmología SNEC, el SERI y el IAIC de A*STAR), junto con médicos de ocho países, desarrolló EVLF-FM (Explainable Vision-Language Foundation Model). Se entrenó con más de 1,3 millones de pruebas de seis especialidades, analiza imágenes médicas y explica en términos clínicos cómo llega a sus conclusiones. Alcanza una precisión media de 89,5%. ([ConSalud.es][6])
 
-**Claude ya se puede usar en el Apple Watch**
-Al abrir Claude en el reloj con el iPhone cerca, el dispositivo inicia sesión automáticamente. Además se envía un correo electrónico para avisar que se agregó un nuevo reloj a la cuenta. ([20 minutos][6])
+**Gemini 4 Live describe el entorno sin que se le pregunte**
+Google sumó a Gemini 4 Live, su último modelo de voz, una función de video proactivo. Analiza en tiempo real una transmisión de cámara o pantalla y "habla cuando la escena cambia", en lugar de esperar una pregunta. El primer caso de uso real es Aira, un servicio que conecta a personas con discapacidad visual con intérpretes humanos por videollamada. ([Infobae][7])
 
-**La demanda de inteligencia de frontera: las empresas envían tres veces más consultas a modelos de razonamiento que hace siete meses**
-Un informe de OpenAI Economic Research analizó el uso empresarial en torno a tres familias de modelos: GPT‑5.5 (abril), GPT‑5.6 (julio) y GPT‑6 (principios de septiembre). Los roles y departamentos técnicos usan más los modelos de frontera. Los departamentos con mayores mejoras en benchmarks crecen más rápido en uso. El período analizado va del 20 de abril al 22 de noviembre. ([OpenAI][7])
+**Anthropic se suma al Nasdaq 100 el 21 de diciembre**
+Nasdaq anunció que Anthropic entrará al índice antes de la apertura del lunes 21 de diciembre, por la vía rápida (Fast Entry), que admite empresas recién listadas tras 15 días de negociación. Según Bloomberg, el analista Min Moon, de JPMorgan, estima una demanda de más de USD 12.000 millones por sus acciones, porque los fondos pasivos y ETF que replican el índice deben comprarlas. Los títulos subieron 8% hasta USD 121,04. ([ENTER.CO][8])
 
-**Declaración conjunta sobre la transición a la criptografía poscuántica**
-Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle respaldan la guía del gobierno de EE.UU. que pide adoptar los algoritmos de los estándares de criptografía poscuántica (PQC) del NIST. También piden acelerar la migración lo antes posible y dicen que trabajan para ayudar a organizaciones y gobiernos a implementar el cambio. ([OpenAI][8])
+**Mistral entrenó Crashtral para predecir cómo se deforma un auto en un choque**
+Crashtral es un modelo de 1.500 millones de parámetros que anticipa cómo se arruga la estructura de un vehículo en un choque frontal. Se entrenó con 55.049 choques simulados a 56,3 km/h con diez autos distintos, lo que demandó unas 12 millones de horas de núcleo de CPU. Busca aprender la física del choque como otros modelos aprendieron el lenguaje, para reducir el costo de las simulaciones tradicionales. ([Xataka][9])
 
-**EVA-Bench pasa a ser multilingüe: lo que no muestran los resultados en inglés**
-ServiceNow-AI lanzó EVA-Multilingual, una extensión que cubre los 213 escenarios empresariales de EVA-Bench en 9 idiomas (inglés y otros 8). Mide situaciones que no aparecen en inglés, como confundir una letra con un dígito que suena igual, usar una forma verbal que no coincide con el género configurado o alterar un nombre de producto en inglés que el usuario deletrea en hindi. ([Hugging Face Blog][9])
+**Molmo 3: modelo abierto de visión y lenguaje con comprensión 3D**
+Ai2 publicó en Hugging Face Molmo 3, un modelo abierto de visión y lenguaje que suma comprensión 3D y grounding. ([Hugging Face Blog][10])
 
-**Presentamos MolmoWeb 2: agentes web visuales abiertos con aprendizaje por refuerzo**
-Ai2 publicó en Hugging Face la segunda versión de MolmoWeb, su agente abierto para navegar la web de forma visual, entrenado con aprendizaje por refuerzo. ([Hugging Face Blog][10])
+**OpenAI detalla cómo mide el alineamiento de sus modelos**
+OpenAI describe tres enfoques: evaluaciones estáticas para riesgos conocidos, monitoreo durante el entrenamiento y el despliegue, y auditoría adversarial con agentes de IA que buscan provocar desalineamiento. Cada método tiene límites y es útil para preguntas distintas, y juntos dan más evidencia que cualquiera por separado. ([OpenAI][11])
 
 ---
 Links:
 
-[1]: https://www.infotecnovision.com/radar-tecnovision-6-gemini-live-en-iphone-nuevas-gafas-inteligentes-y-ciencia-para-ver-mas-alla/
-[2]: https://www.msn.com/en-ph/money/other/outlook-therapeutics-announces-lytenava-bevacizumab-vikg-injection-now-available-for-ordering/ar-AA2iI4VY
-[3]: https://health.chosun.com/english/site/data/html_dir/2026/12/03/2026120302177.html
-[4]: https://www.ophthalmologytimes.com/view/november-2026-retina-recap-glp-1-naion-warning-jj-bispecific-bet-stargardt-phase-3
-[5]: https://www.20minutos.es/tecnologia/tecnologia-empresas/amazon-aws-anthropic-claude-centros-datos-empresas_7069008_0.html
-[6]: https://www.20minutos.es/tecnologia/moviles-dispositivos/anthropic-le-gana-muneca-openai-ya-puedes-hablar-con-claude-apple-watch_7068493_0.html
-[7]: https://openai.com/index/the-demand-for-frontier-intelligence
-[8]: https://openai.com/index/joint-statement-post-quantum-cryptography
-[9]: https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual
-[10]: https://huggingface.co/blog/allenai/molmoweb2
+[1]: https://www.esvision.es/12852-2/
+[2]: https://www.infobae.com/salud/ciencia/2026/12/04/el-zinc-puede-frenar-la-degeneracion-macular-en-ciertos-pacientes-pero-no-funciona-como-suplemento-universal/
+[3]: https://invisionmag.com/prevent-blindness-declares-6th-annual-geographic-atrophy-week-as-dec-7-13-2026/
+[4]: https://finance.yahoo.com/healthcare/articles/prevent-blindness-declares-sixth-annual-143000431.html
+[5]: https://www.europapress.es/andalucia/cadiz-al-dia-01055/noticia-diputacion-cadiz-recibe-premio-contribucion-dos-proyectos-salud-visual-tecnologia-20261204135358.html
+[6]: https://www.consalud.es/profesionales/desarrollan-un-modelo-de-inteligencia-artificial-explicable-capaz-de-diagnosticar-imagenes-medicas-y-justificar-su-razonamiento-clinico.html
+[7]: https://www.infobae.com/tecno/2026/12/03/gemini-4-live-esta-ayudando-a-usuarios-con-discapacidad-visual-a-describir-lugares-sin-que-ellos-pregunten/
+[8]: https://www.enter.co/fintech/anthropic-en-el-nasdaq-100/
+[9]: https://www.xataka.com/investigacion/mitad-carrera-ia-mistral-ha-pasado-12-millones-horas-estrellando-coches-muro-tiene-sentido
+[10]: https://huggingface.co/blog/allenai/molmo3
+[11]: https://openai.com/index/how-we-measure-alignment

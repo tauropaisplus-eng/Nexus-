@@ -338,3 +338,13 @@
 2026-12-03	Declaración conjunta sobre la transición a la criptografía poscuántica
 2026-12-03	EVA-Bench pasa a ser multilingüe: lo que no muestran los resultados en inglés
 2026-12-03	Presentamos MolmoWeb 2: agentes web visuales abiertos con aprendizaje por refuerzo
+2026-12-04	La Truquería: trucos de personas con baja visión para el día a día
+2026-12-04	El zinc puede frenar la degeneración macular solo en ciertos pacientes
+2026-12-04	Prevent Blindness declara del 7 al 13 de diciembre la sexta Semana de la Atrofia Geográfica
+2026-12-04	Reconocimiento a la Diputación de Cádiz por dos proyectos de salud visual
+2026-12-04	Una IA médica que explica cómo llega a sus diagnósticos
+2026-12-04	Gemini 4 Live describe el entorno sin que se le pregunte
+2026-12-04	Anthropic se suma al Nasdaq 100 el 21 de diciembre
+2026-12-04	Mistral entrenó Crashtral para predecir cómo se deforma un auto en un choque
+2026-12-04	Molmo 3: modelo abierto de visión y lenguaje con comprensión 3D
+2026-12-04	OpenAI detalla cómo mide el alineamiento de sus modelos
