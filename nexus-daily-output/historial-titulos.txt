@@ -348,3 +348,10 @@
 2026-12-04	Mistral entrenó Crashtral para predecir cómo se deforma un auto en un choque
 2026-12-04	Molmo 3: modelo abierto de visión y lenguaje con comprensión 3D
 2026-12-04	OpenAI detalla cómo mide el alineamiento de sus modelos
+2026-12-05	Apple presenta "All Day Long", una campaña sobre funciones de accesibilidad del iPhone
+2026-12-05	Un hombre con discapacidad visual enseña a usar IA en la provincia china de Yunnan
+2026-12-05	Intuit y OpenAI crean NightFalcon, un sistema de revisión de seguridad con IA
+2026-12-05	Google: Gemini 4 Neon superó los 100 billones de tokens y los suscriptores de AI Ultra se duplicaron
+2026-12-05	Hugging Face da la bienvenida a Qwen 4
+2026-12-05	VisionPsy2, de QVAC, apunta a modelos de visión y lenguaje de menos de 1B para el dispositivo
+2026-12-05	Sierra hizo con Codex en dos días un trabajo estimado en tres meses

@@ -320,3 +320,11 @@
 2026-12-04	https://www.xataka.com/investigacion/mitad-carrera-ia-mistral-ha-pasado-12-millones-horas-estrellando-coches-muro-tiene-sentido
 2026-12-04	https://huggingface.co/blog/allenai/molmo3
 2026-12-04	https://openai.com/index/how-we-measure-alignment
+2026-12-05	https://www.infobae.com/tecno/2026/12/05/como-usar-el-iphone-si-hay-alguna-discapacidad-visual-y-fisica-la-voz-hace-magia/
+2026-12-05	https://www.hoytamaulipas.net/notas/634925/Impulsa-hombre-con-discapacidad-visual-el-uso-de-inteligencia-artificial-en-China.html
+2026-12-05	https://news.google.com/rss/articles/CBMiyAFBVV95cUxORlFIWTBpNFZKOXBUNUVreHU2Ukhtc0E2WHB0Q0JMa3QxenVxdEttVU9wMXBtdFJsdmtHY3MzYWlyWG1MVmRTdi1VVWlIaVBOUWxRRFJrd1V5REIySm5GMm41T2dTSzhCMFFVM014YU5ubmFHcDk1Z2dkby1WZTNCNnQtM0FwblhVejRONk5LeDJVNUZuQmExa1BXS0VCbDdqZk5yTGEtWl9WeEFfT2pmaWlsNEE0bXFBRFRxU1Rmb0prb1hyakI5eA?oc=5
+2026-12-05	https://openai.com/business/customer-stories/intuit
+2026-12-05	https://www.infobae.com/tecno/2026/12/05/google-asegura-que-los-suscriptores-de-su-plan-mas-caro-de-ia-se-duplicaron-desde-el-lanzamiento-de-gemini-4/
+2026-12-05	https://huggingface.co/blog/qwen4
+2026-12-05	https://huggingface.co/blog/qvac/visionpsy2-blog
+2026-12-05	https://openai.com/business/customer-stories/sierra-internal-ai-codex
