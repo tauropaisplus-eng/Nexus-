@@ -1,37 +1,27 @@
-# NEXUS Daily - 2026-12-05
+# NEXUS Daily - 2026-12-06
 
 ## 👁️ Baja visión
 
-**Apple presenta "All Day Long", una campaña sobre funciones de accesibilidad del iPhone**
-Es un video de casi dos minutos con padres con discapacidad visual, física y auditiva en su rutina diaria. En una escena, una persona con baja visión usa la Lupa del iPhone, que amplía objetos con la cámara y, en dispositivos compatibles, puede describir lo que aparece con Apple Intelligence. También se muestran la lectura de contenido en voz alta y el manejo del teléfono con comandos hablados. ([Infobae][1])
+Hoy no hubo novedades.
 
 ## 🤖 Inteligencia artificial
 
-**Un hombre con discapacidad visual enseña a usar IA en la provincia china de Yunnan**
-Peng Yaobin, conocido como "A Bin", nació en 1971 con glaucoma congénito y perdió por completo la vista alrededor de los 10 años. Publicó en WeChat más de 20 tutoriales sobre inteligencia artificial para personas con discapacidad visual. También hizo versiones con audiodescripción de más de 10 películas, que ofrece gratis. ([HOY Tamaulipas][2])
+**Ash: un modelo de IA física de punta pensado para dispositivos de borde**
+Multiverse Computing presentó Ash en su blog de Hugging Face. Es un modelo de IA física diseñado para correr en dispositivos de borde. (Hugging Face Blog – [fuente][1])
 
-**Intuit y OpenAI crean NightFalcon, un sistema de revisión de seguridad con IA**
-Usa modelos de OpenAI disponibles en Daybreak Red y Daybreak Blue. Revisa cómo se sostienen las reglas de negocio y los permisos entre servicios y repositorios, y conecta cada posible falla con el flujo de trabajo al que afecta. Intuit informa que el 87% de los hallazgos fueron vulnerabilidades confirmadas y corregidas, y que el resto resultó inofensivo. ([OpenAI][3])
+**OpenAI amplía el acceso a la IA para los empleados públicos de California**
+OpenAI for Government firmó un acuerdo con el Estado de California. Las agencias estatales y locales elegibles pueden acceder a ChatGPT Enterprise sin cargo mensual de plataforma por usuario y con 50% de descuento en el uso. El objetivo es que los empleados dediquen menos tiempo a tareas administrativas, como revisar documentos complejos y manejar presupuestos. Las agencias interesadas deben pedir una cotización. ([OpenAI][2])
 
-**Google: Gemini 4 Neon superó los 100 billones de tokens y los suscriptores de AI Ultra se duplicaron**
-Sundar Pichai lo publicó en X el 4 de diciembre. Dijo que el uso de la app Gemini está en máximos históricos y que Neon llegó a esa cifra de tokens en conexiones de desarrolladores un 50% más rápido que cualquier modelo anterior de la compañía. Los usuarios diarios de Antigravity crecieron más de 60%. No dio cifras absolutas ni la base de comparación. ([Infobae][4])
+**Richard Socher, CEO de Recursive: "No hay un camino para que la IA termine con la humanidad"**
+Socher, cofundador de Recursive, habló de automejora recursiva en la Web Summit de Lisboa. Su startup reúne a exinvestigadores de Google DeepMind, OpenAI y Meta AI para lograr que la IA se mejore sola. En el paper del CSAIL del MIT que generó revuelo, GPT-6 Astra mejoró a otro modelo, Qwen3.5-0.8B de Alibaba, con objetivos fijados por los investigadores. El avance consistió en desbloquear una habilidad que Qwen ya tenía pero no aprovechaba, por lo que no se trata de una IA que mejora sus propias capacidades. ([Xataka][3])
 
-**Hugging Face da la bienvenida a Qwen 4**
-Se presenta como un modelo de inteligencia de punta pensado para correr directamente en el dispositivo. ([Hugging Face Blog][5])
-
-**VisionPsy2, de QVAC, apunta a modelos de visión y lenguaje de menos de 1B para el dispositivo**
-QVAC publicó en Hugging Face este modelo de visión y lenguaje de menos de mil millones de parámetros, pensado para ejecutarse en el propio equipo. ([Hugging Face Blog][6])
-
-**Sierra hizo con Codex en dos días un trabajo estimado en tres meses**
-La empresa construyó Pinecone, una plataforma interna de IA para que sus empleados encuentren respuestas, preparen reuniones y publiquen código. La armó con Codex y la conectó al agent harness de Codex mediante el Codex app server. A los tres meses de su lanzamiento interno, más del 90% de Sierra la usaba. ([OpenAI][7])
+**China cuestiona el pedido de Anthropic y OpenAI de frenar el avance de la IA**
+En el Foro Internacional de Cooperación y Gobernanza de la IA en Hong Kong, Gao Wen, director del Laboratorio Peng Cheng de Shenzhen, resumió la postura china con la frase "El desarrollo es primordial". Los ponentes no negaron los riesgos y defendieron que China puede trazar su propia hoja de ruta de seguridad. Los CEOs de OpenAI y Anthropic dicen que frenan deliberadamente sus modelos más potentes por temor a perder el control. Dario Amodei estima que EE.UU. le lleva a China entre seis y doce meses de ventaja. ([Xataka][4])
 
 ---
 Links:
 
-[1]: https://www.infobae.com/tecno/2026/12/05/como-usar-el-iphone-si-hay-alguna-discapacidad-visual-y-fisica-la-voz-hace-magia/
-[2]: https://www.hoytamaulipas.net/notas/634925/Impulsa-hombre-con-discapacidad-visual-el-uso-de-inteligencia-artificial-en-China.html
-[3]: https://openai.com/business/customer-stories/intuit
-[4]: https://www.infobae.com/tecno/2026/12/05/google-asegura-que-los-suscriptores-de-su-plan-mas-caro-de-ia-se-duplicaron-desde-el-lanzamiento-de-gemini-4/
-[5]: https://huggingface.co/blog/qwen4
-[6]: https://huggingface.co/blog/qvac/visionpsy2-blog
-[7]: https://openai.com/business/customer-stories/sierra-internal-ai-codex
+[1]: https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model
+[2]: https://openai.com/index/expanding-ai-access-california-government
+[3]: https://www.xataka.com/robotica-e-ia/richard-socher-ceo-recursive-experto-automejora-recursiva-no-hay-camino-ia-termine-humanidad
+[4]: https://www.xataka.com/robotica-e-ia/anthropic-openai-aseguran-haber-levantado-pie-acelerador-ia-china-no-quiere-seguirles

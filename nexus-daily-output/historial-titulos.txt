@@ -355,3 +355,7 @@
 2026-12-05	Hugging Face da la bienvenida a Qwen 4
 2026-12-05	VisionPsy2, de QVAC, apunta a modelos de visión y lenguaje de menos de 1B para el dispositivo
 2026-12-05	Sierra hizo con Codex en dos días un trabajo estimado en tres meses
+2026-12-06	Ash: un modelo de IA física de punta pensado para dispositivos de borde
+2026-12-06	OpenAI amplía el acceso a la IA para los empleados públicos de California
+2026-12-06	Richard Socher, CEO de Recursive: "No hay un camino para que la IA termine con la humanidad"
+2026-12-06	China cuestiona el pedido de Anthropic y OpenAI de frenar el avance de la IA
