@@ -10,6 +10,10 @@ on:
     - cron: '13 9 * * *'
     - cron: '47 10 * * *'
     - cron: '23 12 * * *'
+    # 7 dic 2026: GitHub llego a atrasarse 9 a 21 horas; mas respaldos a la tarde
+    - cron: '41 14 * * *'
+    - cron: '19 17 * * *'
+    - cron: '53 20 * * *'
   # Cuando se cambia el script, corre solo para probarlo
   push:
     paths:

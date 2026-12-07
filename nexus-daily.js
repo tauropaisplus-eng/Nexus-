@@ -697,7 +697,7 @@ async function versionGaston(hoy, resumen) {
   const vision = textoPlano(corte >= 0 ? resumen.slice(0, corte) : resumen);
   const encabezado = `Novedades de retina y baja visión - ${hoy.split('-').reverse().join('/')}`;
   if (!vision.replace(/Baja visión/i, '').trim() || /Hoy no hubo novedades/i.test(vision)) {
-    return `${encabezado}\n\nHoy no hubo novedades.`;
+    return `${encabezado}\n\nHoy no hubo novedades.\n\nClaude`;
   }
   const prompt = `Reescribi este resumen de novedades para mandarselo por Instagram a un medico oftalmologo especialista en retina. Espanol rioplatense, tono neutro y profesional, sin hablarle a nadie en particular. Texto plano: sin Markdown, sin asteriscos, sin numerales, sin links. Puede usar terminos medicos tecnicos.
 
@@ -708,7 +708,8 @@ Largo maximo: ${LIMITE_GASTON - encabezado.length - 50} caracteres en total. Si 
 === RESUMEN ===
 ${vision}`;
   let cuerpo = textoPlano((await llamarClaude(prompt)).trim());
-  return recortar(`${encabezado}\n\n${cuerpo}`, LIMITE_GASTON);
+  // 7 dic 2026: firma "Claude" (pedido de Gabriel del 24 nov)
+  return recortar(`${encabezado}\n\n${cuerpo}`, LIMITE_GASTON - 10) + '\n\nClaude';
 }
 
 async function principal() {

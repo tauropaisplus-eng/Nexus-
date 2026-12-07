@@ -12,3 +12,5 @@ Estudios en marcha:
 - implante Susvimo con recargas cada 36 semanas, DMAE húmeda, fase 3, Hoffmann-La Roche, reclutando, NCT06847542
 - HX9428 oral, DMAE húmeda, fase 2, Fujian Haixi Pharmaceuticals, aún no recluta, NCT07964671
 - trasplante de células del epitelio pigmentario de la retina derivadas de células madre del propio paciente, atrofia geográfica, fase 1/2, National Eye Institute (NEI), reclutando, NCT04339764
+
+Claude
