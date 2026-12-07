@@ -1,16 +1,3 @@
-2026-10-22	A OpenAI y Anthropic les han adelantado por la derecha en los agentes de IA: por WhatsApp
-2026-10-22	Anthropic presenta Claude Duet para competir con Meta y OpenAI
-2026-10-22	Campaña #TienesQueVernos: cómo ves y qué reacciones te encuentras por tener baja visión
-2026-10-22	Claude Duet: cómo funciona el agente de IA de Anthropic, quiénes pueden probarlo y qué tareas hace sin que se las pidan
-2026-10-22	Cómo especializar el vocabulario de los SLM puede reducir el costo de inferencia hasta un 77% en aplicaciones reales
-2026-10-22	La optogenética devuelve parte de la visión a pacientes con retinosis pigmentaria, en un ensayo publicado en NEJM
-2026-10-22	La optogenética recuperó parcialmente la visión en pacientes con retinosis pigmentaria
-2026-10-22	OlmoEarth v1.3: embeddings de última generación para todo el planeta
-2026-10-22	Un nuevo tratamiento para la maculopatía llegó a Río Cuarto
-2026-10-22	Un paciente con Stargardt volvió a leer una palabra gracias al implante retinal PRIMA
-2026-10-22	Un paciente con Stargardt vuelve a leer una palabra gracias al implante retinal PRIMA
-2026-10-22	Una firma de inversión aseguró que la IA de Anthropic diseñó un antídoto contra el veneno de escorpión, pero no es así
-2026-10-22	Video nuevo de Laboratorios Poen: actualización en glaucoma, terapéutica farmacológica
 2026-10-23	Anthropic lanza Claude Duet, su asistente de IA para competir con Meta Muse y OpenAI Dots
 2026-10-23	Anthropic ofrece hasta USD 345.000 al año por un escritor humano para sus ejecutivos
 2026-10-23	Glaucoma: video nuevo de Laboratorios Poen sobre terapéutica farmacológica
@@ -359,3 +346,7 @@
 2026-12-06	OpenAI amplía el acceso a la IA para los empleados públicos de California
 2026-12-06	Richard Socher, CEO de Recursive: "No hay un camino para que la IA termine con la humanidad"
 2026-12-06	China cuestiona el pedido de Anthropic y OpenAI de frenar el avance de la IA
+2026-12-07	FLORetina-ICOOR 2026: detección temprana de DMAE neovascular en el segundo ojo, estudio FASBAT
+2026-12-07	FLORetina-ICOOR 2026: tinlarebant oral para la enfermedad de Stargardt
+2026-12-07	China pone límites temáticos a los microdramas hechos con IA
+2026-12-07	El fundador de Infosys pide seguir contratando perfiles junior en la era de la IA

@@ -1,3 +1,14 @@
-Novedades de retina y baja visión - 06/12/2026
+Novedades de retina y baja visión - 07/12/2026
 
-Hoy no hubo novedades.
+FLORetina-ICOOR 2026, detección temprana de DMAE neovascular en el segundo ojo (FASBAT): los segundos ojos en los que se detectó a tiempo la DMAE neovascular conservaron mejor la visión a los 2 años, aunque la atrofia geográfica siguió progresando en esos ojos. (Fuente: Ophthalmology Times)
+
+FLORetina-ICOOR 2026, tinlarebant oral en la enfermedad de Stargardt: se analizó el ensayo de fase 3 DRAGON y lo que podría significar para la atención de las distrofias retinianas hereditarias. (Fuente: Ophthalmology Times)
+
+Estudios en marcha:
+- tabirafusp tedromer vs. tratamiento estándar, edema macular diabético, fase 3, Kodiak Sciences, reclutando, NCT07734844
+- MK-8748 vs. tratamiento estándar, edema macular tras una obstrucción de vena de la retina, fase 2/3, Merck Sharp & Dohme, reclutando, NCT07951515, protocolo MK-8748-006
+- EYP-1901 vs. tratamiento estándar (estudio LUGANO), DMAE húmeda, fase 3, EyePoint Pharmaceuticals, sin reclutar pero en curso, NCT06668064
+- terapia génica JNJ-81201887, extensión a largo plazo de seguridad, atrofia geográfica, fase 2/3, Janssen, reclutando, NCT06635148
+- implante Susvimo con recargas cada 36 semanas, DMAE húmeda, fase 3, Hoffmann-La Roche, reclutando, NCT06847542
+- HX9428 oral, DMAE húmeda, fase 2, Fujian Haixi Pharmaceuticals, aún no recluta, NCT07964671
+- trasplante de células del epitelio pigmentario de la retina derivadas de células madre del propio paciente, atrofia geográfica, fase 1/2, National Eye Institute (NEI), reclutando, NCT04339764
