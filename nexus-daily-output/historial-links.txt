@@ -343,3 +343,6 @@
 2026-12-07	https://clinicaltrials.gov/study/NCT04339764
 2026-12-07	https://www.xataka.com/streaming/china-arrasa-microdramas-hechos-ia-pone-limites-tematicos-jefes-mandones-viajes-tiempo
 2026-12-07	https://www.xataka.com/empresas-y-economia/fundador-infosys-pide-seguir-contratando-perfiles-junior-sustituirlos-ia-seria-error-para-negocio
+2026-12-08	https://health.chosun.com/english/site/data/html_dir/2026/12/04/2026120401230.html
+2026-12-08	https://unitel.bo/noticias/agencias/anthropic-paga-8-millones-a-editorial-bloomsbury-por-textos-que-entrenen-a-chatbot-claude-KC25366914
+2026-12-08	https://www.elespanol.com/invertia/empresas/20261207/anthropic-paga-millones-editorial-harry-potter-utilizar-libros-entrenar-claude-chatbot-ia/1003744486593_0.html

@@ -1,12 +1,3 @@
-2026-10-23	Anthropic lanza Claude Duet, su asistente de IA para competir con Meta Muse y OpenAI Dots
-2026-10-23	Anthropic ofrece hasta USD 345.000 al año por un escritor humano para sus ejecutivos
-2026-10-23	Glaucoma: video nuevo de Laboratorios Poen sobre terapéutica farmacológica
-2026-10-23	La optogenética logra restaurar parcialmente la visión en pacientes con retinosis pigmentaria
-2026-10-23	Más de 30 grandes empresas despidieron personal este año mientras redirigen su inversión a la IA
-2026-10-23	NVIDIA Kumo Relational supera al machine learning supervisado en datos relacionales, sin entrenamiento
-2026-10-23	Sam Altman: "No encuentro una palabra lo bastante dramática para describir el problema que se nos viene encima"
-2026-10-23	Science Corp: un paciente con Stargardt vuelve a leer una palabra gracias al implante PRIMA
-2026-10-23	Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox
 2026-10-24	Ensemble forecasting with IBM Granite time-series models
 2026-10-24	Estrenamos RADÁR TECNOVISIÓN: primer número de nuestro boletín de innovación y accesibilidad
 2026-10-24	La IA ya no espera a que le escribas: Anthropic presenta Claude Duet, un agente que revisa tu correo, tu agenda y tus facturas
@@ -350,3 +341,5 @@
 2026-12-07	FLORetina-ICOOR 2026: tinlarebant oral para la enfermedad de Stargardt
 2026-12-07	China pone límites temáticos a los microdramas hechos con IA
 2026-12-07	El fundador de Infosys pide seguir contratando perfiles junior en la era de la IA
+2026-12-08	Marcos de puerta torcidos podrían ser señal de degeneración macular y no de presbicia
+2026-12-08	Anthropic hace el primer pago a Bloomsbury por usar sus textos para entrenar a Claude
