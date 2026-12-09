@@ -346,3 +346,14 @@
 2026-12-08	https://health.chosun.com/english/site/data/html_dir/2026/12/04/2026120401230.html
 2026-12-08	https://unitel.bo/noticias/agencias/anthropic-paga-8-millones-a-editorial-bloomsbury-por-textos-que-entrenen-a-chatbot-claude-KC25366914
 2026-12-08	https://www.elespanol.com/invertia/empresas/20261207/anthropic-paga-millones-editorial-harry-potter-utilizar-libros-entrenar-claude-chatbot-ia/1003744486593_0.html
+2026-12-09	https://www.msn.com/en-us/technology/biotechnology/ocular-therapeutix-shares-volatile-on-fda-fast-track-nod-for-axpaxli-nda-filing-underway/ar-AA2j7656
+2026-12-09	https://www.marketscreener.com/news/ocular-therapeutix-inc-announces-fda-fast-track-designation-and-initiation-of-nda-submission-proce-ce7850dadb8af627
+2026-12-09	https://www.msn.com/en-in/health/diseases-and-conditions/bayer-launches-eylea-hd-in-india-to-expand-treatment-options-for-patients-with-retinal-diseases/ar-AA2j7oIq
+2026-12-09	https://www.infobae.com/tecno/2026/12/08/anthropic-bloquea-funciones-de-claude-para-prevenir-ataques-contra-sistemas-de-cifrado/
+2026-12-09	https://efe.com/ciencia-y-tecnologia/2026-12-09/tecnologica-anthropic-bloquea-claude-evitar-ataques-cifrado/
+2026-12-09	https://www.lanacion.com.ar/estados-unidos/anthropic-bloquea-claude-para-investigar-debilidades-en-protocolos-de-cifrado-nid08122026/
+2026-12-09	https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/
+2026-12-09	https://openai.com/index/vulnerability-response-with-ai
+2026-12-09	https://www.xataka.com/robotica-e-ia/meta-lanza-espana-muse-su-agente-ia-gratuito-capaz-realizar-compras-gestionar-correos-reservar-viajes
+2026-12-09	https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis
+2026-12-09	https://www.infobae.com/tecno/2026/12/08/el-presidente-de-microsoft-advierte-que-la-ia-podria-afectar-alimentos-agua-y-finanzas-en-2027/

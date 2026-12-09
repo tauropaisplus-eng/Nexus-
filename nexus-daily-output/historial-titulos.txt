@@ -1,9 +1,3 @@
-2026-10-24	Ensemble forecasting with IBM Granite time-series models
-2026-10-24	Estrenamos RADÁR TECNOVISIÓN: primer número de nuestro boletín de innovación y accesibilidad
-2026-10-24	La IA ya no espera a que le escribas: Anthropic presenta Claude Duet, un agente que revisa tu correo, tu agenda y tus facturas
-2026-10-24	NVIDIA Kumo Relational Outperforms Supervised Machine Learning on Relational Data, No Training Required
-2026-10-24	Reino Unido creará un laboratorio de bioseguridad con IA financiado con OpenAI y Anthropic
-2026-10-24	Video nuevo de Laboratorios Poen: Actualización en Glaucoma, terapéutica farmacológica
 2026-10-25	30 Minutos de Retina Pediátrica – XXXVII edición
 2026-10-25	30 Minutos de Videos de Retina – 57° edición
 2026-10-25	Anthropic fue demandada por usar canciones de Elvis Presley para entrenar sus modelos de IA
@@ -343,3 +337,10 @@
 2026-12-07	El fundador de Infosys pide seguir contratando perfiles junior en la era de la IA
 2026-12-08	Marcos de puerta torcidos podrían ser señal de degeneración macular y no de presbicia
 2026-12-08	Anthropic hace el primer pago a Bloomsbury por usar sus textos para entrenar a Claude
+2026-12-09	La FDA le dio la designación Fast Track a AXPAXLI para la degeneración macular húmeda y Ocular Therapeutix empezó a presentar el NDA
+2026-12-09	Bayer lanza EYLEA HD en India
+2026-12-09	Anthropic prohíbe usar Claude para desarrollar métodos que rompan el cifrado
+2026-12-09	Nano Banana 3, el nuevo modelo de imágenes de Google
+2026-12-09	OpenAI detalla cómo usa Codex para coordinar la respuesta a vulnerabilidades críticas
+2026-12-09	Meta lanza Muse en la Unión Europea
+2026-12-09	Microsoft propone una ley para prohibir los usos más peligrosos de la IA
