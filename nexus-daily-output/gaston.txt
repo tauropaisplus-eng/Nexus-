@@ -1,7 +1,11 @@
-Novedades de retina y baja visión - 09/12/2026
+Novedades de retina y baja visión - 10/12/2026
 
-La FDA otorgó la designación Fast Track a AXPAXLI para la degeneración macular húmeda: AXPAXLI (también llamado OTX-TKI) es el tratamiento en investigación de Ocular Therapeutix para la degeneración macular húmeda asociada a la edad. Además de la designación Fast Track de la FDA, la empresa inició el proceso de presentación del NDA, el pedido formal de aprobación. Todavía no está aprobado. (Benzinga; comunicado de la empresa vía MarketScreener)
+PulseSight Therapeutics anuncia los primeros pacientes tratados en el ensayo clínico de fase IIa de PST-611 para DMAE seca/atrofia geográfica: ya se trató a los primeros pacientes del ensayo PST-611-CT2a, que evalúa la seguridad y la eficacia de dosis repetidas de PST-611, una terapia no viral que codifica transferrina y apunta a un mecanismo clave de la atrofia geográfica. En la fase I se cumplieron los objetivos primarios y secundarios, con buena seguridad y señales tempranas de eficacia en cinco de seis pacientes tratados. Hoy en Europa no hay tratamientos aprobados para esta condición (comunicado de la empresa publicado en Markets Insider).
 
-Bayer lanzó EYLEA HD en India: se presenta como una nueva opción de tratamiento para dos enfermedades graves de la retina ligadas a la edad y a la diabetes, que pueden llevar a la pérdida de visión. El producto ya está disponible en ese país. (BioSpectrum India, vía MSN)
+Opus Genetics anuncia avances en su programa de terapia génica OPGx-BEST1 y presenta novedades sobre sus ensayos clínicos: presentó resultados preliminares de BIRD-1, su ensayo de fase 1/2 en curso que evalúa OPGx-BEST1, una terapia génica en investigación. También dio novedades sobre el resto de sus ensayos clínicos (MarketScreener).
+
+Estudios en marcha:
+- PST-611, DMAE seca/atrofia geográfica, fase IIa, PulseSight Therapeutics, protocolo PST-611-CT2a
+- OPGx-BEST1, fase 1/2, Opus Genetics, protocolo BIRD-1
 
 Claude

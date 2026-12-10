@@ -1,9 +1,3 @@
-2026-10-25	30 Minutos de Retina Pediátrica – XXXVII edición
-2026-10-25	30 Minutos de Videos de Retina – 57° edición
-2026-10-25	Anthropic fue demandada por usar canciones de Elvis Presley para entrenar sus modelos de IA
-2026-10-25	Anthropic lanza Claude Duet, su nuevo asistente de IA para competir con Meta Muse y OpenAI Dots
-2026-10-25	Anthropic unifica Claude y Cowork
-2026-10-25	Una inteligencia artificial encontró en dos días cómo explotar una falla de PHP abierta durante 22 años
 2026-10-26	Anthropic avanza hacia Wall Street: la creadora de Claude presenta su solicitud para salir a bolsa
 2026-10-26	Así funciona Claude Duet, la nueva IA de Anthropic que anticipa tareas y trabaja por su cuenta
 2026-10-26	Bausch+Lomb prepara para 2027 los ensayos clínicos de un tratamiento oral contra la DMAE seca
@@ -344,3 +338,10 @@
 2026-12-09	OpenAI detalla cómo usa Codex para coordinar la respuesta a vulnerabilidades críticas
 2026-12-09	Meta lanza Muse en la Unión Europea
 2026-12-09	Microsoft propone una ley para prohibir los usos más peligrosos de la IA
+2026-12-10	PulseSight Therapeutics anuncia los primeros pacientes tratados en el ensayo clínico de fase IIa de PST-611 para DMAE seca/atrofia geográfica
+2026-12-10	Opus Genetics anuncia avances en su programa de terapia génica OPGx-BEST1 y presenta novedades sobre sus ensayos clínicos
+2026-12-10	Cómo Mazda y OpenAI están repensando el diseño automotriz con Astra
+2026-12-10	¿Cuánta agua y electricidad consume la IA?
+2026-12-10	SPECTER3: embeddings para búsqueda científica y recuperación de patentes
+2026-12-10	Agentes que se despiertan solos: cómo CUGA escucha, actúa e informa
+2026-12-10	WhatsApp prepara una herramienta con IA para borrar capturas de pantalla y liberar espacio en el celular

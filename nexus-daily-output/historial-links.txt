@@ -357,3 +357,10 @@
 2026-12-09	https://www.xataka.com/robotica-e-ia/meta-lanza-espana-muse-su-agente-ia-gratuito-capaz-realizar-compras-gestionar-correos-reservar-viajes
 2026-12-09	https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis
 2026-12-09	https://www.infobae.com/tecno/2026/12/08/el-presidente-de-microsoft-advierte-que-la-ia-podria-afectar-alimentos-agua-y-finanzas-en-2027/
+2026-12-10	https://markets.businessinsider.com/news-release/2026/12/09/3417987/0/en/pulsesight-therapeutics-announces-first-patients-treated-in-the-phase-iia-clinical-trial-of-pst-611-for-dry-amd-geographic-atrophy-rf26cv
+2026-12-10	https://es.marketscreener.com/noticias/opus-genetics-anuncia-avances-en-su-programa-de-terapia-genica-opgx-best1-y-presenta-novedades-sobre-ce7851d3dd88f323
+2026-12-10	https://openai.com/index/mazda-openai-automotive-design-astra
+2026-12-10	https://openai.com/index/how-much-water-and-electricity-does-ai-use
+2026-12-10	https://huggingface.co/blog/allenai/specter3
+2026-12-10	https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up
+2026-12-10	https://www.infobae.com/tecno/2026/12/10/whatsapp-prepara-una-herramienta-con-ia-para-borrar-capturas-de-pantalla-y-liberar-espacio-en-el-celular/
