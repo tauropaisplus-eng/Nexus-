@@ -364,3 +364,12 @@
 2026-12-10	https://huggingface.co/blog/allenai/specter3
 2026-12-10	https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up
 2026-12-10	https://www.infobae.com/tecno/2026/12/10/whatsapp-prepara-una-herramienta-con-ia-para-borrar-capturas-de-pantalla-y-liberar-espacio-en-el-celular/
+2026-12-11	https://www.esvision.es/expertos-europeos-consensuan-nuevas-recomendaciones-para-evaluar-la-baja-vision-en-la-infancia/
+2026-12-11	https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9190738/annexon-advances-long-term-safety-study-for-anx007-in-geographic-atrophy/
+2026-12-11	https://finance.yahoo.com/healthcare/articles/ocugen-eyes-pivotal-gene-therapy-151416248.html
+2026-12-11	https://www.infobae.com/tecno/2026/12/11/anthropic-elimina-la-lista-de-espera-de-claude-duet-y-lo-abre-a-suscriptores-de-pago-en-mas-de-150-paises/
+2026-12-11	https://openai.com/index/reconstructing-molecular-structures-with-ai
+2026-12-11	https://openai.com/index/violence-interventions-in-chatgpt
+2026-12-11	https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/
+2026-12-11	https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
+2026-12-11	https://huggingface.co/blog/allenai/google-cloud-neurips

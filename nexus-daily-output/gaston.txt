@@ -1,11 +1,11 @@
-Novedades de retina y baja visión - 10/12/2026
+Novedades de retina y baja visión - 11/12/2026
 
-PulseSight Therapeutics anuncia los primeros pacientes tratados en el ensayo clínico de fase IIa de PST-611 para DMAE seca/atrofia geográfica: ya se trató a los primeros pacientes del ensayo PST-611-CT2a, que evalúa la seguridad y la eficacia de dosis repetidas de PST-611, una terapia no viral que codifica transferrina y apunta a un mecanismo clave de la atrofia geográfica. En la fase I se cumplieron los objetivos primarios y secundarios, con buena seguridad y señales tempranas de eficacia en cinco de seis pacientes tratados. Hoy en Europa no hay tratamientos aprobados para esta condición (comunicado de la empresa publicado en Markets Insider).
+Annexon sigue con el estudio de seguridad a largo plazo de ANX007 en atrofia geográfica: estudio de extensión de fase 3, multicéntrico y abierto, que evalúa la seguridad a largo plazo de vonaprument (ANX007), fármaco experimental de administración intravítrea, en personas con degeneración macular seca con atrofia geográfica. También busca establecer cuánto dura el efecto del tratamiento. (The Globe and Mail)
 
-Opus Genetics anuncia avances en su programa de terapia génica OPGx-BEST1 y presenta novedades sobre sus ensayos clínicos: presentó resultados preliminares de BIRD-1, su ensayo de fase 1/2 en curso que evalúa OPGx-BEST1, una terapia génica en investigación. También dio novedades sobre el resto de sus ensayos clínicos (MarketScreener).
+Ocugen espera resultados pivotales de sus terapias génicas para dos enfermedades de la retina en 2027: la compañía (NASDAQ:OCGN) prepara los datos de sus ensayos pivotales en retinosis pigmentaria y en enfermedad de Stargardt, previstos para el año próximo. Ambos programas son de terapia génica y siguen en etapa de ensayo clínico. (Yahoo Finance)
 
-Estudios en marcha:
-- PST-611, DMAE seca/atrofia geográfica, fase IIa, PulseSight Therapeutics, protocolo PST-611-CT2a
-- OPGx-BEST1, fase 1/2, Opus Genetics, protocolo BIRD-1
+Un consenso europeo propone cómo evaluar la baja visión en la infancia: especialistas de ocho países, con apoyo de la ERN-EYE, elaboraron un Clinical Consensus Statement que recomienda evaluar, además de la agudeza visual, la sensibilidad al contraste, el campo visual y la percepción de los colores. Propone herramientas validadas, sin importar la causa, y pruebas adaptadas a la edad y el desarrollo de cada niño. (Acción Visión España)
+
+Aclaración fuera del texto: omití la sección "Estudios en marcha:" porque el resumen no trae códigos NCT ni de protocolo, y no quise inventarlos. Si me pasás los códigos de los estudios de ANX007 y de Ocugen, la agrego.
 
 Claude
