@@ -373,3 +373,8 @@
 2026-12-11	https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/
 2026-12-11	https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
 2026-12-11	https://huggingface.co/blog/allenai/google-cloud-neurips
+2026-12-12	https://novaciencia.es/un-grupo-de-la-ua-recibe-30-000-euros-para-investigar-sobre-una-enfermedad-hereditaria-de-la-retina/
+2026-12-12	https://openai.com/index/introducing-gpt-6-3-astra
+2026-12-12	https://openai.com/business/customer-stories/mozilla-firefox-security
+2026-12-12	https://huggingface.co/blog/qvac/transcribepsy2
+2026-12-12	https://huggingface.co/blog/training-swarms-part-2
