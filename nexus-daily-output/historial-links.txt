@@ -378,3 +378,9 @@
 2026-12-12	https://openai.com/business/customer-stories/mozilla-firefox-security
 2026-12-12	https://huggingface.co/blog/qvac/transcribepsy2
 2026-12-12	https://huggingface.co/blog/training-swarms-part-2
+2026-12-13	https://www.rttnews.com/3722596/annexon-eyes-january-2027-gbs-filing-and-phase-3-vision-loss-readout.aspx
+2026-12-13	https://www.diariobitcoin.com/tecnologia/claude-habria-asumido-el-26-de-la-id-de-anthropic-segun-un-exinvestigador/
+2026-12-13	https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
+2026-12-13	https://www.larazon.es/tecnologia-consumo/inteligencia-artificial/time-elige-dario-amodei-consejero-delegado-anthropic-persona-ano-2026-menos-mes-despues-salida-bolsa-empresa-creadora-claude_202612126b1c92b9a2718e0ca32002ac.html
+2026-12-13	https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models
+2026-12-13	https://huggingface.co/blog/hf-s3ream

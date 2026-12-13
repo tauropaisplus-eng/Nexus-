@@ -1,8 +1,3 @@
-2026-10-28	Anthropic: Claude for Work no entrena con tus datos
-2026-10-28	Dos estudiantes de Hanói utilizan la inteligencia artificial para apoyar el aprendizaje de personas con discapacidad visual
-2026-10-28	OpenAI asegura haber logrado avances en tres problemas científicos muy complejos, aunque la academia tendrá la última palabra
-2026-10-28	Siete nuevas noticias en nuestro segundo número del Boletín Radar TecnoVisión
-2026-10-28	��lvaro Fernández-Vega, oftalmólogo: "Se está estudiando si la retina puede dar información sobre enfermedades cardiovasculares, metabólicas, renales y neurodegenerativas"
 2026-10-29	30 Minutos de Videos de Retina - 57° Edición
 2026-10-29	Anthropic suma a Claude seis herramientas interactivas para equipos legales
 2026-10-29	Desarrollan ojos biónicos que restauran y amplían la visión
@@ -347,3 +342,9 @@
 2026-12-12	Mozilla encontró 146 errores en Firefox con GPT-6 Cyber
 2026-12-12	QVAC TranscribePsy2: reconocimiento de voz multilingüe más preciso, del celular a la GPU
 2026-12-12	Enjambres, solos, tableros de mensajes y Artifactory: ¿cuándo ayuda que un enjambre converse?
+2026-12-13	Annexon apunta a presentar en enero de 2027 la solicitud por Guillain-Barré y espera un resultado de fase 3 en pérdida de visión
+2026-12-13	Un exinvestigador afirma que Claude pasó de aportar 1%-2% a participar en el 26% de la I+D de Anthropic
+2026-12-13	Google DeepMind presenta CANOS-PST y CANOS-Switch para aliviar la congestión de las redes eléctricas
+2026-12-13	Time elige a Dario Amodei como Persona del Año 2026
+2026-12-13	Los datos abiertos detrás de los modelos Nemotron
+2026-12-13	Copia en streaming a escala de petabytes desde Amazon S3 hacia Hugging Face Buckets
