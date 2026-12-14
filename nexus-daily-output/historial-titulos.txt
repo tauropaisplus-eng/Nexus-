@@ -1,8 +1,3 @@
-2026-10-29	30 Minutos de Videos de Retina - 57° Edición
-2026-10-29	Anthropic suma a Claude seis herramientas interactivas para equipos legales
-2026-10-29	Desarrollan ojos biónicos que restauran y amplían la visión
-2026-10-29	Desde armas biológicas hasta chantajes: los riesgos que Anthropic expuso en un documento de casi 100 páginas
-2026-10-29	Le Chonk le da la bienvenida a Mistral Large 4 en Hugging Face
 2026-10-30	Anthropic, la creadora de Claude, pidió salir a la bolsa: qué revela su prospecto y quién mantendrá el control
 2026-10-30	La ofensiva de Anthropic: su IA Claude se alía con seis farmacéuticas para acelerar el desarrollo de medicamentos
 2026-10-30	La optogenética abre la puerta a terapias para mejorar la visión en atrofia geogr��fica avanzada
@@ -348,3 +343,5 @@
 2026-12-13	Time elige a Dario Amodei como Persona del Año 2026
 2026-12-13	Los datos abiertos detrás de los modelos Nemotron
 2026-12-13	Copia en streaming a escala de petabytes desde Amazon S3 hacia Hugging Face Buckets
+2026-12-14	Anthropic denunció al FBI las amenazas de un usuario de Claude contra una sinagoga y lo arrestaron
+2026-12-14	CEO de Anthropic afirmó que consulta a Claude antes de tomar decisiones de empresa

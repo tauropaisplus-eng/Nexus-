@@ -384,3 +384,13 @@
 2026-12-13	https://www.larazon.es/tecnologia-consumo/inteligencia-artificial/time-elige-dario-amodei-consejero-delegado-anthropic-persona-ano-2026-menos-mes-despues-salida-bolsa-empresa-creadora-claude_202612126b1c92b9a2718e0ca32002ac.html
 2026-12-13	https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models
 2026-12-13	https://huggingface.co/blog/hf-s3ream
+2026-12-14	https://clinicaltrials.gov/study/NCT07816289
+2026-12-14	https://clinicaltrials.gov/study/NCT07807969
+2026-12-14	https://clinicaltrials.gov/study/NCT05930561
+2026-12-14	https://clinicaltrials.gov/study/NCT07943312
+2026-12-14	https://clinicaltrials.gov/study/NCT05608837
+2026-12-14	https://clinicaltrials.gov/study/NCT07811726
+2026-12-14	https://clinicaltrials.gov/study/NCT05727891
+2026-12-14	https://www.infobae.com/estados-unidos/2026/12/13/anthropic-denuncio-al-fbi-las-amenazas-de-un-usuario-de-claude-contra-una-sinagoga-y-lo-arrestaron/
+2026-12-14	https://www.infobae.com/tecno/2026/12/13/ceo-de-anthropic-afirmo-que-consulta-a-claude-antes-de-tomar-decisiones-de-empresa-estoy-haciendo-lo-correcto/
+2026-12-14	https://www.reporteindigo.com/internacional/si-no-podemos-controlarla-no-debemos-construirla-la-alerta-del-ceo-de-anthropic-sobre-la-ia-20261213-0015.html
