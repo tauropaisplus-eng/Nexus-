@@ -1,5 +1,14 @@
 Novedades de retina y baja visión - 14/12/2026
 
-Hoy no hubo novedades.
+Hoy no hubo novedades. Estudios clínicos de la semana:
+
+Estudios en marcha:
+- OLN324 intravítreo vs ranibizumab, DMAE neovascular. Fase 3, Ollin Biosciences (EE.UU.). NCT07816289
+- Vonaprument (ANX007) intravítreo, atrofia geográfica, extensión abierta de seguridad a largo plazo. Fase 3, Annexon (EE.UU.). NCT07807969
+- 4D-150 intravítreo vs aflibercept, distintas dosis, edema macular diabético. Fase 2, 4D Molecular Therapeutics (EE.UU. y Puerto Rico), reclutamiento cerrado. NCT05930561
+- GA001 inyectable vs simulación, retinitis pigmentosa. Fase 2, GenAns Biotechnology (China), aún sin reclutar. NCT07943312
+- OCS-01 colirio (esteroide), edema macular uveítico y posquirúrgico. Fase 2, Quan Dong Nguyen (EE.UU.), reclutamiento cerrado. NCT05608837
+- NT-101 colirio dos veces por día 12 semanas vs placebo, DMAE neovascular. Fase 2, NexThera (EE.UU.). NCT07811726
+- Tonabersat vs placebo, edema macular diabético con buena agudeza visual (grosor central). Fase 2, Jaeb Center for Health Research (EE.UU.), finalizado, resultados pendientes. NCT05727891
 
 Claude

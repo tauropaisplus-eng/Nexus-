@@ -6,7 +6,7 @@ Hoy no hubo novedades.
 
 ### 🔬 Estudios en marcha (resumen semanal)
 
-- Para la degeneración macular húmeda (la que avanza con vasos anormales en la mácula): se prueba OLX... perdón, el fármaco en investigación OLN324, inyectado en el ojo y comparado con ranibizumab. Fase 3, lo hace Ollin Biosciences en Estados Unidos ([NCT07816289][1]).
+- Para la degeneración macular húmeda (la que avanza con vasos anormales en la mácula): se prueba el fármaco en investigación OLN324, inyectado en el ojo y comparado con ranibizumab. Fase 3, lo hace Ollin Biosciences en Estados Unidos ([NCT07816289][1]).
 - Para la atrofia geográfica, la forma avanzada de la degeneración macular seca: extensión abierta para evaluar la seguridad a largo plazo de vonaprument (ANX007) en inyecciones dentro del ojo. Fase 3, lo hace Annexon en Estados Unidos ([NCT07807969][2]).
 - Para el edema macular diabético (líquido en la mácula por la diabetes): se prueba 4D-150 inyectado en el ojo, comparado con aflibercept, en distintas dosis. Fase 2, lo hace 4D Molecular Therapeutics en Estados Unidos y Puerto Rico; ya no recluta ([NCT05930561][3]).
 - Para la retinitis pigmentosa: se prueba la inyección GA001 contra una inyección simulada, para ver seguridad, tolerancia y eficacia. Fase 2, lo hace GenAns Biotechnology en China; todavía no empezó a reclutar ([NCT07943312][4]).

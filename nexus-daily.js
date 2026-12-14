@@ -50,6 +50,9 @@
 //    tambien en la version de Gaston.
 //  - Version corta para Gaston (medico de retina): nexus-daily-output/gaston.txt, solo baja vision
 //    y estudios, texto plano de menos de 1900 caracteres para pegar en Instagram.
+// Cambios v13 (14 dic 2026, autorizados por Gabriel):
+//  - Gaston: si no hay notas pero si estudios (lunes), igual le llegan los estudios.
+//  - Se borran las autocorrecciones del modelo ("OLX... perdon, el farmaco").
 
 const https = require('https');
 const fs = require('fs');
@@ -656,12 +659,19 @@ async function armarEstudios(links) {
 
 Empeza exactamente con la linea "### 🔬 Estudios en marcha (resumen semanal)" y despues una lista de entre 3 y 8 estudios elegidos de abajo, los mas interesantes: tratamientos nuevos, fases avanzadas (fase 2 o 3), los que se hacen en Argentina, y variedad de enfermedades. Deja afuera los estudios chicos de un hospital que solo comparan tecnicas de cirugia de rutina, y todo lo que sea para personas que no ven nada (incluida la amaurosis congenita de Leber). Cada medicamento sale UNA sola vez en la lista, aunque haya estudios para distintas enfermedades o de distintos laboratorios (fijate tambien en los codigos, por ejemplo MK-8748): elegi el estudio mas avanzado o el que se haga en Argentina.
 
-Cada estudio en UN renglon que empiece con "- " y diga: para que es en palabras simples (que enfermedad y que se prueba), la fase, quien lo hace y donde. Si se hace en Argentina, decilo primero ("En Argentina:"). Al final, los codigos del estudio: el link como enlace Markdown cuyo texto es el codigo NCT, y si tiene protocolo, el protocolo despues, por ejemplo ([NCT07705555](L3), protocolo MK-8748-004). Si no tiene protocolo, solo el NCT. Copia los codigos exactos, sin cambiarles nada. Si el estado es "terminado", aclara que termino y que hay que esperar los resultados. No inventes datos. No uses las palabras "ceguera", "ciego" o "ciega". Nada de introducciones ni cierres: solo el titulo y la lista.
+Cada estudio en UN renglon que empiece con "- " y diga: para que es en palabras simples (que enfermedad y que se prueba), la fase, quien lo hace y donde. Si se hace en Argentina, decilo primero ("En Argentina:"). Al final, los codigos del estudio: el link como enlace Markdown cuyo texto es el codigo NCT, y si tiene protocolo, el protocolo despues, por ejemplo ([NCT07705555](L3), protocolo MK-8748-004). Si no tiene protocolo, solo el NCT. Copia los codigos exactos, sin cambiarles nada. Si el estado es "terminado", aclara que termino y que hay que esperar los resultados. No inventes datos. No uses las palabras "ceguera", "ciego" o "ciega". Escribi de corrido, sin corregirte en el medio (nada de "perdon" ni puntos suspensivos). Nada de introducciones ni cierres: solo el titulo y la lista.
 
 === ESTUDIOS DE LA SEMANA (ClinicalTrials.gov) ===
 ${material}`;
-  const texto = (await llamarClaude(prompt)).trim();
+  const texto = limpiarAutocorrecciones((await llamarClaude(prompt)).trim());
   return { texto, estudios: r.lista };
+}
+
+// 14 dic 2026: a veces el modelo se corrige en el medio ("se prueba OLX... perdon, el farmaco").
+// Se borra la palabra equivocada y el "perdon".
+function limpiarAutocorrecciones(t) {
+  return t.replace(/\S+\s*(?:…|\.\.\.)\s*perd[oó]n,?\s*/gi, '')
+    .replace(/\s*\(?perd[oó]n,?\s*(?:quise decir|digo)\)?\s*/gi, ' ');
 }
 
 function guardarHistorialEstudios(hoy, texto, estudios) {
@@ -696,7 +706,10 @@ async function versionGaston(hoy, resumen) {
   const corte = resumen.indexOf('## 🤖');
   const vision = textoPlano(corte >= 0 ? resumen.slice(0, corte) : resumen);
   const encabezado = `Novedades de retina y baja visión - ${hoy.split('-').reverse().join('/')}`;
-  if (!vision.replace(/Baja visión/i, '').trim() || /Hoy no hubo novedades/i.test(vision)) {
+  // 14 dic 2026: los lunes puede no haber notas pero si estudios; antes se cortaba aca
+  // y a Gaston le llegaba solo "Hoy no hubo novedades" sin los estudios.
+  const hayEstudios = /Estudios en marcha/i.test(vision);
+  if (!hayEstudios && (!vision.replace(/Baja visión/i, '').trim() || /Hoy no hubo novedades/i.test(vision))) {
     return `${encabezado}\n\nHoy no hubo novedades.\n\nClaude`;
   }
   const prompt = `Reescribi este resumen de novedades para mandarselo por Instagram a un medico oftalmologo especialista en retina. Espanol rioplatense, tono neutro y profesional, sin hablarle a nadie en particular. Texto plano: sin Markdown, sin asteriscos, sin numerales, sin links. Puede usar terminos medicos tecnicos.
@@ -803,7 +816,7 @@ ${vision.texto || '(sin notas hoy)'}
 ${ia.texto || '(sin notas hoy)'}`;
 
   let resumen = await llamarClaude(prompt);
-  resumen = resumen.replace(/^\s*#\s+[^\n]*\n+/, '').trim();
+  resumen = limpiarAutocorrecciones(resumen.replace(/^\s*#\s+[^\n]*\n+/, '').trim());
 
   // v8: los lunes, apartado de estudios en marcha al final de la seccion de baja vision
   let estudios = null;
