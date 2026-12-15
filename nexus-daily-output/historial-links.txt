@@ -394,3 +394,12 @@
 2026-12-14	https://www.infobae.com/estados-unidos/2026/12/13/anthropic-denuncio-al-fbi-las-amenazas-de-un-usuario-de-claude-contra-una-sinagoga-y-lo-arrestaron/
 2026-12-14	https://www.infobae.com/tecno/2026/12/13/ceo-de-anthropic-afirmo-que-consulta-a-claude-antes-de-tomar-decisiones-de-empresa-estoy-haciendo-lo-correcto/
 2026-12-14	https://www.reporteindigo.com/internacional/si-no-podemos-controlarla-no-debemos-construirla-la-alerta-del-ceo-de-anthropic-sobre-la-ia-20261213-0015.html
+2026-12-15	https://www.ivoox.com/episodio-81-aulas-inclusivas-el-entorno-cuenta-audios-mp3_rf_185290756_1.html
+2026-12-15	https://www.iprofesional.com/tecnologia/471788-gafas-inteligentes-de-google-y-samsung-desde-395-dolares
+2026-12-15	https://openai.com/index/meet-skydive
+2026-12-15	https://www.xataka.com/robotica-e-ia/openai-acaba-dar-uno-mayores-saltos-chatgpt-skydive-momento-lejos-europa
+2026-12-15	https://www.diariobitcoin.com/tecnologia/anthropic-prueba-auto-para-claude-enterprise-y-deja-que-la-ia-elija-el-modelo/
+2026-12-15	https://www.unite.ai/es/anthropic-launches-auto-model-router-in-beta-for-claude-enterprise/
+2026-12-15	https://www.infobae.com/tecno/2026/12/15/google-lanza-un-agente-de-gemini-gratuito-capaz-de-llamar-a-negocios-reservar-citas-y-hacer-compras/
+2026-12-15	https://openai.com/index/preserving-human-understanding
+2026-12-15	https://www.xataka.com/robotica-e-ia/tecnologia-muy-poderosa-puede-que-nos-mate-les-quite-trabajo-expertos-ia-discrepan-altman-amodei
