@@ -1,9 +1,3 @@
-2026-10-31	30 Minutos de Videos de Retina, 57° edición
-2026-10-31	Dos estudiantes de Hanói usan IA para apoyar el aprendizaje de personas con discapacidad visual
-2026-10-31	Genie 4: una nueva generación de simulación de mundos
-2026-10-31	Hasta 5.000 usuarios de Cursor instalaron una versión falsa de Claude Code con una puerta trasera
-2026-10-31	Quién es Daniela Amodei, cofundadora y presidenta de Anthropic, la empresa de Claude que prepara su salida a Bolsa
-2026-10-31	¿Cómo ves y qué reacciones te encontrás por tener baja visión?
 2026-11-01	30 Minutos de Videos de Retina: 57.ª edición
 2026-11-01	Anthropic sorprende con la compra de una startup de un solo empleado que usa Claude para desarrollar medicamentos
 2026-11-01	Dos estudiantes de Hanói usan inteligencia artificial para apoyar el aprendizaje de personas con discapacidad visual
@@ -349,3 +343,11 @@
 2026-12-15	Google despliega un agente de Gemini gratuito que llama a negocios, reserva citas y hace compras
 2026-12-15	OpenAI plantea cómo mantener la investigación en IA bajo dirección humana y por qué no buscará la automejora recursiva total
 2026-12-15	Michael I. Jordan y Yann LeCun cuestionan el discurso de Altman y Amodei en la cumbre AI Frontiers Summit 2026 de París
+2026-12-16	El bioespecífico KSI-101 cumplió los objetivos del ensayo de fase 3 PEAK en edema macular inflamatorio
+2026-12-16	Vonaprument no alcanzó el umbral del criterio principal a los 15 meses en atrofia geográfica y el ensayo ARCHER II sigue hasta el mes 24
+2026-12-16	Claude permite crear widgets personalizados para iOS y Android
+2026-12-16	Anthropic publicará su Índice Económico todos los meses y reconstruye la serie histórica
+2026-12-16	Dynamic Weird Machine Programming: GPT-6 Cyber logró ejecución de código en todas las pruebas contra una falla de NGINX
+2026-12-16	El uso empresarial de IA más que se duplicó en 2026, pero la brecha con las empresas de punta se amplió
+2026-12-16	RoboDeploy-0: ni el mejor de 20 modelos supera la mitad de éxito en tareas industriales con robots físicos
+2026-12-16	Un estudio de Tracebit muestra que agentes de IA para ciberataques se distraen con videojuegos clásicos

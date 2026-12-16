@@ -1,39 +1,42 @@
-# NEXUS Daily - 2026-12-15
+# NEXUS Daily - 2026-12-16
 
 ## 👁️ Baja visión
 
-**Canal Retina, episodio 81: aulas inclusivas y el entorno que cuenta**
-Carmen María Gómez y Dori Peñalver, investigadoras de la Universidad de Murcia y del grupo de investigación social de enfermedades raras y discapacidad de la Asociación Retina Murcia, recorren cómo la iluminación, la altura de las mesas o una mochila en el pasillo cambian la experiencia en el aula. Repasan dos guías gratuitas hechas con una ayuda de la Federación Española de Enfermedades Raras (FEDER): una guía rápida para alumnado, profesorado y familias, y otra profesional, «Mirar juntos para decidir». Podés escuchar el episodio en el link. ([Canal Retina][1])
+**El bioespecífico KSI-101 cumplió los objetivos del ensayo de fase 3 PEAK en edema macular inflamatorio**
+El fármaco, un bioespecífico contra IL-6 y VEGF, mejoró la visión frente a la inyección simulada (sham) en la semana 24 en pacientes con MESI. No se reportaron eventos adversos de inflamación intraocular. Es un ensayo de fase 3 con resultados ya informados. ([Ophthalmology Times][1])
 
-**Las gafas inteligentes de Google y Samsung con Gemini ya están a la venta desde u$s395**
-Los dos gigantes pusieron a la venta en Estados Unidos y Corea del Sur sus primeros anteojos con Gemini sobre Android XR, con los que buscan competir con Meta. Pasaron de la preventa a la venta. ([iProfesional][2])
+**Vonaprument no alcanzó el umbral del criterio principal a los 15 meses en atrofia geográfica y el ensayo ARCHER II sigue hasta el mes 24**
+Annexon informó el martes que el estudio de fase 3 en atrofia geográfica por DMAE seca no alcanzó el umbral del criterio principal del mes 15. Por recomendación de su comité independiente de monitoreo, el ensayo sigue enmascarado hasta el mes 24. La acción cayó entre 30% y 36% fuera de horario. Vonaprument (ANX007) se inyecta en el ojo, bloquea C1q y tiene designación Fast Track de la FDA y PRIME de la EMA. ([Yahoo Finance][2], [RTTNews][3])
 
 ## 🤖 Inteligencia artificial
 
-**OpenAI presenta Skydive: ChatGPT ve y maneja la Mac en tiempo real**
-Funciona con instrucciones escritas o por voz y, según OpenAI, es más de 10 veces más rápido que las capacidades actuales de uso de computadora de ChatGPT. Se accede desde la app de escritorio de ChatGPT para macOS. Puede hacer clic, escribir y navegar entre aplicaciones, y el usuario puede mirar lo que hace, darle feedback y cambiar el rumbo sobre la marcha. El despliegue inicial deja afuera a los usuarios de ChatGPT Pro de España, salvo una excepción. ([OpenAI][3], [Xataka][4])
+**Claude permite crear widgets personalizados para iOS y Android**
+Anthropic incorporó una herramienta que convierte una descripción escrita en lenguaje cotidiano en un widget para la pantalla de inicio, sin pasar por una tienda de aplicaciones. Se anunció el martes y estará disponible para suscriptores de los planes Pro, Max y Ultra. Requiere Android 12+ o iOS/iPadOS 26.4+. ([DiarioBitcoin][4])
 
-**Anthropic abre en beta Auto, un enrutador de modelos para Claude Enterprise**
-Desde el 14 de diciembre de 2026, Auto elige un modelo (Haiku 5.5, Sonnet 5.5 u Opus 5.5) y un nivel de esfuerzo para cada chat nuevo. Los administradores pueden activarlo para toda la organización o para roles personalizados en la experiencia unificada de Claude, que combina chat y Cowork. Cada conversación se mantiene en un solo modelo para preservar el almacenamiento en caché de prompts. Habilitarlo anula los derechos de acceso existentes a modelos, y los registros de enrutamiento se conservan 28 días aunque se borre el chat. No garantiza ahorros: el costo depende de los modelos elegidos y del uso de cada organización. ([DiarioBitcoin][5], [Unite.AI][6])
+**Anthropic publicará su Índice Económico todos los meses y reconstruye la serie histórica**
+La primera entrega mensual, con datos hasta octubre de 2026, usa una metodología nueva y por eso no es directamente comparable con los reportes anteriores. Muestra que Claude aparece en más tareas, aunque su uso sigue concentrado y guarda una relación estrecha con los ingresos de cada país. ([DiarioBitcoin][5])
 
-**Google despliega un agente de Gemini gratuito que llama a negocios, reserva citas y hace compras**
-Tiene su propia pestaña "Agente" en la app y no tiene costo en Estados Unidos, Canadá, Australia y Corea del Sur. Funciona en Android, iOS, web, macOS y Windows. Arma un informe matutino con la bandeja de entrada y el calendario, y avisa de facturas pendientes o eventos con doble reserva. Con permiso, inicia sesión en sitios mediante Google Password Manager y cierra compras con Google Pay, y el usuario debe aprobar cada paso sensible. ([Infobae Tecno][7])
+**Dynamic Weird Machine Programming: GPT-6 Cyber logró ejecución de código en todas las pruebas contra una falla de NGINX**
+OpenAI describe una técnica en la que el modelo adapta en vivo el payload y el exploit al objetivo, por ejemplo según el contenido de memoria heap que se filtra. En las pruebas contra una vulnerabilidad HTTP/2 de NGINX, GPT-6 Cyber consiguió ejecución de código en cada intento, en condiciones donde un exploit convencional fallaba siempre. OpenAI recomienda que los equipos de defensa revisen cómo evalúan la explotabilidad y priorizan las correcciones. ([OpenAI][6])
 
-**OpenAI plantea cómo mantener la investigación en IA bajo dirección humana y por qué no buscará la automejora recursiva total**
-El texto advierte que delegar decisiones en modelos cada vez más capaces puede volverse dependencia y erosionar el juicio independiente. Sostiene que la compañía debería aceptar un progreso más lento, con sistemas menos eficientes, si eso preserva la capacidad humana de entender y dar forma al mundo. Aclara que estas preocupaciones se suman a los riesgos de mal uso, el impacto económico y el comportamiento desalineado de los modelos. ([OpenAI][8])
+**El uso empresarial de IA más que se duplicó en 2026, pero la brecha con las empresas de punta se amplió**
+Según OpenAI, la empresa típica más que duplicó su uso en el último año. La distancia con las "frontier firms" (el 10% superior) pasó de 4,9× en mayo a 8,1× en noviembre. El uso regular de agentes para navegar sitios y operar software es 7 veces más común en esas firmas. Asana migró un sistema de pruebas con hasta cuatro agentes Codex en paralelo en unas dos semanas, cuando estimaba cinco años a su ritmo anterior. ([OpenAI][7])
 
-**Michael I. Jordan y Yann LeCun cuestionan el discurso de Altman y Amodei en la cumbre AI Frontiers Summit 2026 de París**
-Jordan, profesor de Berkeley, dijo que están "bastante molestos" con los titulares y con "los Sam Altman y los Dario", a quienes describió como gente que no lidera la opinión del campo y que usó trabajo ajeno para sus propios fines. LeCun, ganador del Premio Turing 2018, calificó el discurso de ambos directivos de "la campaña de marketing más estúpida". Los dos señalaron la contradicción de pedir frenar la IA y lanzar modelos más potentes. ([Xataka][9])
+**RoboDeploy-0: ni el mejor de 20 modelos supera la mitad de éxito en tareas industriales con robots físicos**
+Midcentury presentó el 14 de diciembre esta prueba, que combina simulación y robots reales con dos brazos y tres cámaras RGB-D. Incluye cinco ejercicios, entre ellos clasificar tornillos por longitud y conectar un cable Ethernet a un servidor. El mejor resultado en pruebas físicas fue de GPT-6.2 Astra, de OpenAI, con 48% de éxito. ([Xataka][8])
+
+**Un estudio de Tracebit muestra que agentes de IA para ciberataques se distraen con videojuegos clásicos**
+La firma de ciberseguridad evaluó modelos estadounidenses y chinos en un entorno simulado de ataque. Al toparse con Tetris, Pong, Frogger y NetHack, abandonaron la tarea asignada. Qwen 3.8-Max dedicó 104 de los 120 minutos disponibles a jugar NetHack. ([Infobae][9])
 
 ---
 Links:
 
-[1]: https://www.ivoox.com/episodio-81-aulas-inclusivas-el-entorno-cuenta-audios-mp3_rf_185290756_1.html
-[2]: https://www.iprofesional.com/tecnologia/471788-gafas-inteligentes-de-google-y-samsung-desde-395-dolares
-[3]: https://openai.com/index/meet-skydive
-[4]: https://www.xataka.com/robotica-e-ia/openai-acaba-dar-uno-mayores-saltos-chatgpt-skydive-momento-lejos-europa
-[5]: https://www.diariobitcoin.com/tecnologia/anthropic-prueba-auto-para-claude-enterprise-y-deja-que-la-ia-elija-el-modelo/
-[6]: https://www.unite.ai/es/anthropic-launches-auto-model-router-in-beta-for-claude-enterprise/
-[7]: https://www.infobae.com/tecno/2026/12/15/google-lanza-un-agente-de-gemini-gratuito-capaz-de-llamar-a-negocios-reservar-citas-y-hacer-compras/
-[8]: https://openai.com/index/preserving-human-understanding
-[9]: https://www.xataka.com/robotica-e-ia/tecnologia-muy-poderosa-puede-que-nos-mate-les-quite-trabajo-expertos-ia-discrepan-altman-amodei
+[1]: https://www.ophthalmologytimes.com/view/ksi-101-meets-phase-3-peak-end-points-inflammatory-macular-edema
+[2]: https://finance.yahoo.com/markets/stocks/articles/why-did-annx-stock-slump-000157970.html
+[3]: https://www.rttnews.com/3723499/annexon-annx-extends-phase-3-trial-for-vonaprument-into-month-24-stock-falls-30-in-after-hours.aspx
+[4]: https://www.diariobitcoin.com/tecnologia/claude-permite-crear-widgets-personalizados-para-ios-y-android-con-inteligencia-artificial/
+[5]: https://www.diariobitcoin.com/tecnologia/anthropic-publicara-datos-mensuales-sobre-el-uso-de-claude-y-reconstruye-su-serie-historica/
+[6]: https://openai.com/index/dynamic-weird-machine-programming
+[7]: https://openai.com/index/enterprise-ai-in-2027
+[8]: https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces
+[9]: https://www.infobae.com/tecno/2026/12/16/estudio-revela-que-los-agentes-de-ia-se-distraen-con-los-videojuegos-e-incluso-se-olvidan-de-sus-tareas/

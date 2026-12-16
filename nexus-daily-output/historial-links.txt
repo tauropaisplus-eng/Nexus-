@@ -403,3 +403,12 @@
 2026-12-15	https://www.infobae.com/tecno/2026/12/15/google-lanza-un-agente-de-gemini-gratuito-capaz-de-llamar-a-negocios-reservar-citas-y-hacer-compras/
 2026-12-15	https://openai.com/index/preserving-human-understanding
 2026-12-15	https://www.xataka.com/robotica-e-ia/tecnologia-muy-poderosa-puede-que-nos-mate-les-quite-trabajo-expertos-ia-discrepan-altman-amodei
+2026-12-16	https://www.ophthalmologytimes.com/view/ksi-101-meets-phase-3-peak-end-points-inflammatory-macular-edema
+2026-12-16	https://finance.yahoo.com/markets/stocks/articles/why-did-annx-stock-slump-000157970.html
+2026-12-16	https://www.rttnews.com/3723499/annexon-annx-extends-phase-3-trial-for-vonaprument-into-month-24-stock-falls-30-in-after-hours.aspx
+2026-12-16	https://www.diariobitcoin.com/tecnologia/claude-permite-crear-widgets-personalizados-para-ios-y-android-con-inteligencia-artificial/
+2026-12-16	https://www.diariobitcoin.com/tecnologia/anthropic-publicara-datos-mensuales-sobre-el-uso-de-claude-y-reconstruye-su-serie-historica/
+2026-12-16	https://openai.com/index/dynamic-weird-machine-programming
+2026-12-16	https://openai.com/index/enterprise-ai-in-2027
+2026-12-16	https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces
+2026-12-16	https://www.infobae.com/tecno/2026/12/16/estudio-revela-que-los-agentes-de-ia-se-distraen-con-los-videojuegos-e-incluso-se-olvidan-de-sus-tareas/
