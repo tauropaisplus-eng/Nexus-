@@ -412,3 +412,14 @@
 2026-12-16	https://openai.com/index/enterprise-ai-in-2027
 2026-12-16	https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces
 2026-12-16	https://www.infobae.com/tecno/2026/12/16/estudio-revela-que-los-agentes-de-ia-se-distraen-con-los-videojuegos-e-incluso-se-olvidan-de-sus-tareas/
+2026-12-17	https://www.elmundo.es/uestudio/2026/12/17/6b239fa7e4d4d851728b457c.html
+2026-12-17	https://www.diariodesevilla.es/sevilla/macarena-potencia-terapia-genica-oftalmologia-apuesta-innovacion-diagnostica_0_2008752482.html
+2026-12-17	https://bioengineer.org/in-namd-cohort-erm-vmt-linked-to-higher-adjusted-injection-burden/
+2026-12-17	https://bioengineer.org/review-maps-senescence-pathways-across-four-age-related-eye-diseases/
+2026-12-17	https://www.diariobitcoin.com/tecnologia/anthropic-dice-que-la-intrusion-no-alcanzo-sus-modelos-pero-expuso-registros-comerciales/
+2026-12-17	https://www.diariobitcoin.com/tecnologia/anthropic-prueba-un-inicio-de-sesion-con-claude-para-aplicaciones-de-terceros/
+2026-12-17	https://www.notebookcheck.org/Iniciar-sesion-con-Claude-que-pueden-ver-las-aplicaciones-y-como-conservar-el-acceso.1481590.0.html
+2026-12-17	https://www.infobae.com/tecno/2026/12/17/meta-actualiza-su-ia-de-video-e-imagen-con-muse-2-clips-de-30-segundos/
+2026-12-17	https://www.xataka.com/seguridad/video-viral-aseguraba-que-gpt-6-3-astra-adivina-tu-pin-solo-verte-teclear-esta-trampa-prueba
+2026-12-17	https://openai.com/business/customer-stories/deutsche-telekom-iaw
+2026-12-17	https://huggingface.co/blog/ibm-research/rad-tfm

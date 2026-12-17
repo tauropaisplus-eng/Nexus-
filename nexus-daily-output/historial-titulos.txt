@@ -1,8 +1,3 @@
-2026-11-01	30 Minutos de Videos de Retina: 57.ª edición
-2026-11-01	Anthropic sorprende con la compra de una startup de un solo empleado que usa Claude para desarrollar medicamentos
-2026-11-01	Dos estudiantes de Hanói usan inteligencia artificial para apoyar el aprendizaje de personas con discapacidad visual
-2026-11-01	OpenAI actualiza su Model Spec para una IA más capaz y beneficiosa
-2026-11-01	Un Claude Code falso en Cursor afectó a 5.000 usuarios
 2026-11-02	10 factores a los que echar un ojo en la visión de tu hijo o hija
 2026-11-02	6 formas de reducir la fatiga visual digital
 2026-11-02	Acelerando las decisiones de planificación con IA
@@ -351,3 +346,13 @@
 2026-12-16	El uso empresarial de IA más que se duplicó en 2026, pero la brecha con las empresas de punta se amplió
 2026-12-16	RoboDeploy-0: ni el mejor de 20 modelos supera la mitad de éxito en tareas industriales con robots físicos
 2026-12-16	Un estudio de Tracebit muestra que agentes de IA para ciberataques se distraen con videojuegos clásicos
+2026-12-17	La retina gana tiempo: tratamientos más duraderos para preservar la visión
+2026-12-17	El Macarena potencia la terapia génica en Oftalmología y apuesta por la innovación diagnóstica
+2026-12-17	En DMAE neovascular, la ERM-VMT se asoció con más inyecciones
+2026-12-17	Una revisión mapea las vías de senescencia en cuatro enfermedades oculares ligadas a la edad
+2026-12-17	Anthropic dice que la intrusión no alcanzó sus modelos, pero expuso registros comerciales
+2026-12-17	Anthropic prueba un inicio de sesión con Claude para aplicaciones de terceros
+2026-12-17	Meta actualiza su IA de video e imagen con Muse 2
+2026-12-17	Un video viral aseguraba que GPT 6.3 Astra adivina el PIN solo viendo teclear
+2026-12-17	Deutsche Telekom suma traducción en vivo con IA a las llamadas telefónicas
+2026-12-17	IBM Research presenta RAD-TFM para adaptar modelos fundacionales tabulares

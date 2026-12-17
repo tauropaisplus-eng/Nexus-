@@ -1,9 +1,11 @@
-Novedades de retina y baja visión - 16/12/2026
+Novedades de retina y baja visión - 17/12/2026
 
-KSI-101 cumplió los objetivos del ensayo de fase 3 PEAK en edema macular inflamatorio: este bioespecífico contra IL-6 y VEGF mejoró la visión frente a la inyección simulada (sham) en la semana 24 en pacientes con MESI. No se reportaron eventos adversos de inflamación intraocular. Los resultados ya fueron informados. (Ophthalmology Times)
+La retina gana tiempo: tratamientos más duraderos para preservar la visión: los antiangiogénicos y la tomografía de coherencia óptica (OCT) permitieron diagnosticar con más precisión y tratar antes la degeneración macular neovascular y el edema macular diabético. El desafío actual es detectar estas enfermedades antes, prolongar el efecto de los tratamientos y reducir la carga asistencial. (El Mundo)
 
-Vonaprument no alcanzó el umbral del criterio principal a los 15 meses en atrofia geográfica: según informó Annexon, el ensayo de fase 3 ARCHER II, en atrofia geográfica por DMAE seca, no llegó al umbral del criterio principal del mes 15. Por recomendación del comité independiente de monitoreo, el estudio sigue enmascarado hasta el mes 24. Vonaprument (ANX007) se inyecta en el ojo, bloquea C1q y tiene designación Fast Track de la FDA y PRIME de la EMA. (Yahoo Finance, RTTNews)
+En DMAE neovascular, la ERM-VMT se asoció con más inyecciones: estudio retrospectivo de 110 ojos con DMAE neovascular sin tratamiento previo. La categoría de interfaz vitreorretiniana al inicio no se asoció de forma significativa con cambios visuales o anatómicos ajustados. La ERM-VMT sí se asoció con más inyecciones ajustadas que el PVD. (BIOENGINEER)
 
-Nota aparte, que no va en el mensaje: omití la sección "Estudios en marcha:" porque el resumen no trae los códigos NCT ni de protocolo de PEAK ni de ARCHER II, y no quise inventarlos. Si me los pasás, la agrego.
+Una revisión mapea las vías de senescencia en cuatro enfermedades oculares ligadas a la edad: vincula la senescencia celular con esas enfermedades. Concluye que los tratamientos propuestos siguen mayormente en etapa preclínica y sin eficacia demostrada en humanos. (BIOENGINEER)
+
+El Macarena potencia la terapia génica en Oftalmología y apuesta por la innovación diagnóstica: el centro invierte más de un millón en dispositivos para favorecer el diagnóstico precoz y una atención más individualizada, rápida y eficaz. (Diario de Sevilla)
 
 Claude
