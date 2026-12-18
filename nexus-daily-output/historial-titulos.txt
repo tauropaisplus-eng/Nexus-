@@ -1,28 +1,3 @@
-2026-11-02	10 factores a los que echar un ojo en la visión de tu hijo o hija
-2026-11-02	6 formas de reducir la fatiga visual digital
-2026-11-02	Acelerando las decisiones de planificación con IA
-2026-11-02	Anthropic actualizó Claude para evitar que copie o recree videojuegos originales
-2026-11-02	Anthropic dice que no se puede tratar mal a Claude: "No se trata de sentimientos"
-2026-11-02	Anthropic le ordenó a Claude no recrear videojuegos de otras empresas y ya hay desarrolladores bloqueados
-2026-11-02	Anthropic limita Claude Code para evitar la recreación de videojuegos comerciales
-2026-11-02	El Nobel de Medicina reconoce a los pioneros de la optogenética
-2026-11-02	El nuevo cuello de botella de la IA no son los chips ni la energía: es el dinero barato
-2026-11-02	Estrenamos Radar Tecnovisión: primer número de nuestro boletín de innovación y accesibilidad
-2026-11-02	Gemini 4 Carbon: nuestro próximo modelo de frontera
-2026-11-02	Google mejoró tanto su buscador con IA que se encontró con un problema: necesita empeorarlo para ganar dinero
-2026-11-02	Jornada Nacional y X Aniversario de la asociación AUVEA
-2026-11-02	La IA dispara la demanda eléctrica de Estados Unidos: "Es como agregar una Argentina por año"
-2026-11-02	La optogenética abre la puerta a terapias para mejorar la visión en atrofia geográfica avanzada
-2026-11-02	LifeVal: un benchmark de OpenAI para tareas cotidianas
-2026-11-02	Mobilio: la app de Harvard que guía a ciegos sin Google Maps
-2026-11-02	OpenAI presenta el programa Grid Protectors
-2026-11-02	Optogenética a la vista en retinitis pigmentosa
-2026-11-02	Radar Tecnovisión 3: nuevas maneras de orientarse, leer y conectar con el entorno
-2026-11-02	Resumen semanal: Incorporación al S&P SmallCap 600 y expansión de la detección de Claude
-2026-11-02	Siete nuevas noticias en el segundo número del Boletín Radar TecnoVisión
-2026-11-02	Video de retina del Consejo Argentino de Oftalmología: 57° edición de "30 Minutos de Videos de Retina"
-2026-11-02	¿Cómo cambia lo que ve una persona según la causa de su baja visión?
-2026-11-02	¿Cómo ves y qué reacciones te encuentras por tener baja visión?
 2026-11-03	10 pacientes con retinosis pigmentaria avanzada recuperan parcialmente percepción visual con terapia génica
 2026-11-03	30 Minutos de Retina Pediátrica - XXXVII edición
 2026-11-03	30 Minutos de Videos de Retina - 56° Edición
@@ -356,3 +331,14 @@
 2026-12-17	Un video viral aseguraba que GPT 6.3 Astra adivina el PIN solo viendo teclear
 2026-12-17	Deutsche Telekom suma traducción en vivo con IA a las llamadas telefónicas
 2026-12-17	IBM Research presenta RAD-TFM para adaptar modelos fundacionales tabulares
+2026-12-18	Belite Bio obtiene la designación de medicamento huérfano en Australia para tinlarebant
+2026-12-18	Optogenética en atrofia geográfica: Jordi Monés explica por qué fue directo a fase 2
+2026-12-18	Estrategias emergentes de tratamiento en DMAE húmeda
+2026-12-18	Meta y la ONCE exploran las Ray-Ban Meta para personas con discapacidad visual
+2026-12-18	Cómo el Dr. John Jacobi ayuda a pacientes a desenvolverse con baja visión
+2026-12-18	Anthropic suma 'Escritura rápida' (Quick Write) a Claude para dictar texto en cualquier app de escritorio
+2026-12-18	Anthropic publica Claude Conjectures y ofrece hasta USD 100 millones en becas para probar ideas biológicas
+2026-12-18	GPT-6.3 Astra reconstruyó documentos triturados del caso Epstein
+2026-12-18	Brex prueba Daybreak para acelerar las revisiones de seguridad
+2026-12-18	OpenAI publica su informe global posterior a las elecciones de 2026
+2026-12-18	Reconocimiento de voz en árabe con NVIDIA Nemotron 3.5 Transcribe: por qué importa el idioma del prompt

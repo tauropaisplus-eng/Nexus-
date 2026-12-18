@@ -1,50 +1,55 @@
-# NEXUS Daily - 2026-12-17
+# NEXUS Daily - 2026-12-18
 
 ## 👁️ Baja visión
 
-**La retina gana tiempo: tratamientos más duraderos para preservar la visión**
-Los antiangiogénicos y la tomografía de coherencia óptica (OCT) permitieron diagnosticar con más precisión y tratar antes la degeneración macular neovascular y el edema macular diabético. Hoy el desafío es detectar estas enfermedades antes, prolongar el efecto de los tratamientos y reducir la carga asistencial. ([El Mundo][1])
+**Belite Bio obtiene la designación de medicamento huérfano en Australia para tinlarebant**
+La agencia australiana TGA otorgó esa designación al tinlarebant, un fármaco oral en investigación para la enfermedad de Stargardt (causada por mutaciones en el gen ABCA4), que hoy no tiene ningún tratamiento aprobado. Se suma a designaciones similares en EE.UU., Europa, Japón y Suiza, y llega después de los resultados positivos de la fase 3 DRAGON, con 104 pacientes adolescentes. En EE.UU. el fármaco está en revisión y la fecha de decisión de la FDA es el 12 de mayo de 2027. ([RTTNews][1])
 
-**El Macarena potencia la terapia génica en Oftalmología y apuesta por la innovación diagnóstica**
-El centro invierte más de un millón en dispositivos para favorecer el diagnóstico precoz y una atención más individualizada, rápida y eficaz. ([Diario de Sevilla][2])
+**Optogenética en atrofia geográfica: Jordi Monés explica por qué fue directo a fase 2**
+El oftalmólogo Jordi Monés analiza son-vec, un tratamiento optogenético en estudio para atrofia geográfica. Repasa los datos de agudeza visual del ensayo STARLIGHT, los criterios de valoración y cómo orientar a los pacientes. ([Ophthalmology Times][2])
 
-**En DMAE neovascular, la ERM-VMT se asoció con más inyecciones**
-Es un estudio retrospectivo de 110 ojos con DMAE neovascular sin tratamiento previo. La categoría de interfaz vitreorretiniana al inicio no se asoció de forma significativa con cambios visuales o anatómicos ajustados. La ERM-VMT sí se asoció con más inyecciones ajustadas que el PVD. ([BIOENGINEER][3])
+**Estrategias emergentes de tratamiento en DMAE húmeda**
+Terapia génica, inhibidores de tirosina quinasa y nuevas combinaciones prometen reducir la cantidad de inyecciones en la DMAE neovascular. Su impacto clínico dependerá de la seguridad, de la forma de administración y de cuánto se adopten en la práctica. ([Ophthalmology Times][3])
 
-**Una revisión mapea las vías de senescencia en cuatro enfermedades oculares ligadas a la edad**
-La revisión vincula la senescencia celular con esas cuatro enfermedades. Concluye que los tratamientos propuestos siguen mayormente en etapa preclínica y sin eficacia demostrada en humanos. ([BIOENGINEER][4])
+**Meta y la ONCE exploran las Ray-Ban Meta para personas con discapacidad visual**
+Las dos organizaciones hicieron una primera sesión de formación para que personas con baja visión (y otras con discapacidad visual) conozcan las funciones de las gafas con IA Ray-Ban Meta y evalúen si les sirven en el día a día. Meta aprovecha la experiencia para entender las necesidades de estos usuarios con dispositivos de IA. ([modaengafas.com][4])
+
+**Cómo el Dr. John Jacobi ayuda a pacientes a desenvolverse con baja visión**
+Perfil de un especialista en rehabilitación de baja visión. La nota plantea que tener baja visión no implica perder la independencia. ([C&G Newspapers][5])
 
 ## 🤖 Inteligencia artificial
 
-**Anthropic dice que la intrusión no alcanzó sus modelos, pero expuso registros comerciales**
-La empresa reconoció registros internos limitados y que nombres y correos de algunos clientes pudieron quedar expuestos. No encontró indicios de acceso a los pesos de sus modelos ni a conversaciones de clientes, y cerró el acceso el mismo día. El incidente se vinculó con investigadores de la startup de ciberseguridad Cathedral. ([DiarioBitcoin][5])
+**Anthropic suma 'Escritura rápida' (Quick Write) a Claude para dictar texto en cualquier app de escritorio**
+Función en beta para Windows, Mac y Linux. Se mantiene pulsado un atajo de teclado, se habla y el texto aparece donde está el cursor, sin muletillas ni rectificaciones (si el usuario dice "nos vemos a las 3, en realidad a las 4", queda "nos vemos a las 4"). Un segundo atajo pide a Claude que redacte una respuesta o retoque el texto seleccionado. También llegó al plan gratuito. ([Business Insider España][6], [ecosistemastartup][7])
 
-**Anthropic prueba un inicio de sesión con Claude para aplicaciones de terceros**
-El 16 de diciembre de 2026 lanzó la beta de Sign in with Claude, disponible en los planes Free, Pro, Max, Ultra y Team. Comparte datos de identidad autorizados, pero no credenciales, créditos ni acceso a la API, y no define quién paga el uso de Claude. Entre las aplicaciones compatibles figuran Airtable, Evernote y Zapier. Algunos usuarios Enterprise y de móviles podrían no verlo. ([DiarioBitcoin][6], [Notebookcheck][7])
+**Anthropic publica Claude Conjectures y ofrece hasta USD 100 millones en becas para probar ideas biológicas**
+Equipos de agentes de Claude trabajaron dos meses sobre datos públicos de genomas y estructuras de proteínas. Salieron decenas de miles de posibles hallazgos, de los que Anthropic eligió unos cientos de conjeturas sobre genes y enzimas que ningún experimento confirmó. Cada beca incluye USD 120.000 en efectivo más créditos de uso, y la empresa tiene evidencia preliminar a favor de cuatro conjeturas probadas en su propio laboratorio. ([Infobae][8], [France 24][9])
 
-**Meta actualiza su IA de video e imagen con Muse 2**
-El paquete combina Muse Video 2, que genera clips de hasta 30 segundos con audio sincronizado, y Muse Image 2, para generar y editar fotografías a partir de texto. Permite crear varias escenas a partir de un único encargo y alargar un clip conservando movimiento, iluminación y sonido. En las historias de Instagram suma efectos que convierten una foto en un video corto. Ya fue lanzado. ([Infobae Tecno][8])
+**GPT-6.3 Astra reconstruyó documentos triturados del caso Epstein**
+Thijs Simonian, estudiante de Stanford de 20 años, rearmó 109 páginas en pocas horas: convirtió imágenes de fragmentos en 182 paneles digitales con dos instrucciones (extraer cada fragmento y reensamblarlos). Agentes federales habían fotografiado y escaneado ese material años atrás sin lograr reconstruirlo. Especialistas advierten que el método amenaza las técnicas tradicionales de destrucción de documentos. ([Infobae][10])
 
-**Un video viral aseguraba que GPT 6.3 Astra adivina el PIN solo viendo teclear**
-El experimento es de Intelligence, un laboratorio independiente de investigación en IA. Según sus números, GPT-6.3 Astra acertó el PIN en cuatro de cinco videos con la pantalla tapada, dentro de los diez primeros intentos. En la misma comparativa, Gemini 4 Neon acertó uno de cinco y Claude Opus 5.5 rechazó la tarea las cinco veces. John Fish, el investigador a cargo, aclaró en una entrevista con Android Authority que los PIN eran de cuatro cifras, generados al azar con el generador de Google, y no claves previsibles. ([Xataka][9])
+**Brex prueba Daybreak para acelerar las revisiones de seguridad**
+Brex eligió la seguridad de aplicaciones para sus primeras pruebas de Daybreak, la suite de ciberseguridad de OpenAI. Eileen Filmus, su Head of Trust, dice que ingenieros experimentados tuvieron menos falsas alarmas y más tiempo para investigaciones complejas. La prueba propuesta parte de un problema conocido en un repositorio, y un ingeniero decide si hace falta corregirlo: "The AI proposes, and a human decides". ([OpenAI][11])
 
-**Deutsche Telekom suma traducción en vivo con IA a las llamadas telefónicas**
-La traducción en tiempo real se integra directamente en la red, así que no hace falta una app adicional ni un teléfono especial. Funciona con modelos de OpenAI a través de la API y se desarrolló en parte con Codex. El servicio ya está en funcionamiento desde diciembre de 2026. ([OpenAI][10])
+**OpenAI publica su informe global posterior a las elecciones de 2026**
+El informe repasa cómo ChatGPT ayudó a los votantes a encontrar información confiable, y qué se hizo contra el uso indebido de la IA y para proteger los sistemas electorales. OpenAI señala que ChatGPT sumó cerca de mil millones de usuarios activos semanales desde las elecciones de hace dos años. ([OpenAI][12])
 
-**IBM Research presenta RAD-TFM para adaptar modelos fundacionales tabulares**
-En un trabajo para NeurIPS 2026, el framework usa generación adaptativa de datos sintéticos para detectar debilidades sistemáticas de los modelos fundacionales tabulares. Después las corrige con entrenamiento dirigido y adapta los modelos a las necesidades de cada industria. Está en etapa de investigación. ([Hugging Face Blog][11])
+**Reconocimiento de voz en árabe con NVIDIA Nemotron 3.5 Transcribe: por qué importa el idioma del prompt**
+Publicación de NVIDIA en el blog de Hugging Face sobre transcripción en árabe con Nemotron 3.5 Transcribe, centrada en cómo el idioma del prompt influye en el resultado. ([Hugging Face Blog][13])
 
 ---
 Links:
 
-[1]: https://www.elmundo.es/uestudio/2026/12/17/6b239fa7e4d4d851728b457c.html
-[2]: https://www.diariodesevilla.es/sevilla/macarena-potencia-terapia-genica-oftalmologia-apuesta-innovacion-diagnostica_0_2008752482.html
-[3]: https://bioengineer.org/in-namd-cohort-erm-vmt-linked-to-higher-adjusted-injection-burden/
-[4]: https://bioengineer.org/review-maps-senescence-pathways-across-four-age-related-eye-diseases/
-[5]: https://www.diariobitcoin.com/tecnologia/anthropic-dice-que-la-intrusion-no-alcanzo-sus-modelos-pero-expuso-registros-comerciales/
-[6]: https://www.diariobitcoin.com/tecnologia/anthropic-prueba-un-inicio-de-sesion-con-claude-para-aplicaciones-de-terceros/
-[7]: https://www.notebookcheck.org/Iniciar-sesion-con-Claude-que-pueden-ver-las-aplicaciones-y-como-conservar-el-acceso.1481590.0.html
-[8]: https://www.infobae.com/tecno/2026/12/17/meta-actualiza-su-ia-de-video-e-imagen-con-muse-2-clips-de-30-segundos/
-[9]: https://www.xataka.com/seguridad/video-viral-aseguraba-que-gpt-6-3-astra-adivina-tu-pin-solo-verte-teclear-esta-trampa-prueba
-[10]: https://openai.com/business/customer-stories/deutsche-telekom-iaw
-[11]: https://huggingface.co/blog/ibm-research/rad-tfm
+[1]: https://www.rttnews.com/3724330/belite-bio-wins-australian-orphan-drug-status-in-for-tinlarebant-pdufa-may-12-2027.aspx
+[2]: https://www.ophthalmologytimes.com/view/floretina-2026-optogenetics-geographic-atrophy-jordi-mones-phase-2
+[3]: https://www.ophthalmologytimes.com/view/emerging-treatment-strategies-in-wamd
+[4]: https://modaengafas.com/las-ray-ban-meta-abren-una-nueva-via-de-investigacion-en-el-ambito-de-la-accesibilidad
+[5]: https://www.candgnews.com/articles/business-corner/seeing-beyond-limits-how-dr-john-jacobi-helps-patients-thrive-with-low-vision-3/
+[6]: https://www.businessinsider.es/tecnologia/anthropic-actualiza-claude-con-escritura-rapida-para-dictar-texto-ordenador_7075372_0.html
+[7]: https://ecosistemastartup.com/anthropic-lanza-quick-write-dictado-gratis-en-claude/
+[8]: https://www.infobae.com/tecno/2026/12/18/anthropic-ofrece-hasta-usd-100-millones-para-que-laboratorios-prueben-ideas-biologicas-halladas-por-claude/
+[9]: https://www.france24.com/es/minuto-a-minuto/20261218-anthropic-ofrece-100-millones-de-d%C3%B3lares-en-subvenciones-para-ayudar-a-demostrar-cientos-de-conjeturas-en-biolog%C3%ADa
+[10]: https://www.infobae.com/estados-unidos/2026/12/18/gpt-63-astra-reconstruyo-documentos-triturados-del-caso-epstein-y-ahora-pone-en-jaque-un-metodo-de-privacidad-centenario/
+[11]: https://openai.com/business/customer-stories/brex-daybreak-security-reviews
+[12]: https://openai.com/index/global-post-election-report
+[13]: https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts

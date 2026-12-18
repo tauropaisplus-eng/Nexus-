@@ -1,11 +1,11 @@
-Novedades de retina y baja visión - 17/12/2026
+Novedades de retina y baja visión - 18/12/2026
 
-La retina gana tiempo: tratamientos más duraderos para preservar la visión: los antiangiogénicos y la tomografía de coherencia óptica (OCT) permitieron diagnosticar con más precisión y tratar antes la degeneración macular neovascular y el edema macular diabético. El desafío actual es detectar estas enfermedades antes, prolongar el efecto de los tratamientos y reducir la carga asistencial. (El Mundo)
+Belite Bio obtiene la designación de medicamento huérfano en Australia para tinlarebant: la TGA otorgó la designación a tinlarebant, un fármaco oral en investigación para la enfermedad de Stargardt (mutaciones en el gen ABCA4), que hoy no tiene ningún tratamiento aprobado. Se suma a designaciones similares en EE.UU., Europa, Japón y Suiza, y llega tras los resultados positivos de la fase 3 DRAGON, con 104 pacientes adolescentes. En EE.UU. el fármaco está en revisión y la fecha de decisión de la FDA es el 12 de mayo de 2027. (RTTNews)
 
-En DMAE neovascular, la ERM-VMT se asoció con más inyecciones: estudio retrospectivo de 110 ojos con DMAE neovascular sin tratamiento previo. La categoría de interfaz vitreorretiniana al inicio no se asoció de forma significativa con cambios visuales o anatómicos ajustados. La ERM-VMT sí se asoció con más inyecciones ajustadas que el PVD. (BIOENGINEER)
+Optogenética en atrofia geográfica, Jordi Monés explica por qué fue directo a fase 2: el oftalmólogo analiza son-vec, un tratamiento optogenético en estudio para atrofia geográfica. Repasa los datos de agudeza visual del ensayo STARLIGHT, los criterios de valoración y cómo orientar a los pacientes. (Ophthalmology Times)
 
-Una revisión mapea las vías de senescencia en cuatro enfermedades oculares ligadas a la edad: vincula la senescencia celular con esas enfermedades. Concluye que los tratamientos propuestos siguen mayormente en etapa preclínica y sin eficacia demostrada en humanos. (BIOENGINEER)
+Estrategias emergentes de tratamiento en DMAE húmeda: terapia génica, inhibidores de tirosina quinasa y nuevas combinaciones prometen reducir la cantidad de inyecciones en la DMAE neovascular. Su impacto clínico dependerá de la seguridad, de la forma de administración y de cuánto se adopten en la práctica. (Ophthalmology Times)
 
-El Macarena potencia la terapia génica en Oftalmología y apuesta por la innovación diagnóstica: el centro invierte más de un millón en dispositivos para favorecer el diagnóstico precoz y una atención más individualizada, rápida y eficaz. (Diario de Sevilla)
+Nota: no incluí la sección "Estudios en marcha:" porque el resumen no trae códigos NCT ni de protocolo, y no corresponde inventarlos. También dejé afuera las notas de Ray-Ban Meta y del perfil del Dr. Jacobi, por ser las menos relevantes para un retinólogo.
 
 Claude
