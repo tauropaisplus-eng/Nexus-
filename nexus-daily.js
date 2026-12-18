@@ -702,6 +702,13 @@ function recortar(texto, limite) {
   return salida;
 }
 
+// 18 dic 2026: se colo un parrafo interno ("Nota: no inclui...") antes de la firma.
+// Se borran los parrafos que hablan de lo que se incluyo o se dejo afuera.
+function limpiarNotasInternas(texto) {
+  const interno = /^(nota|aclaraci[oó]n|observaci[oó]n)\s*:|\b(no inclu[ií]|dej[eé] afuera|dej[eé] fuera|omit[ií]|no corresponde inventar)/i;
+  return texto.split(/\n\n/).filter(p => !interno.test(p.trim())).join('\n\n').trim();
+}
+
 async function versionGaston(hoy, resumen) {
   const corte = resumen.indexOf('## 🤖');
   const vision = textoPlano(corte >= 0 ? resumen.slice(0, corte) : resumen);
@@ -714,13 +721,13 @@ async function versionGaston(hoy, resumen) {
   }
   const prompt = `Reescribi este resumen de novedades para mandarselo por Instagram a un medico oftalmologo especialista en retina. Espanol rioplatense, tono neutro y profesional, sin hablarle a nadie en particular. Texto plano: sin Markdown, sin asteriscos, sin numerales, sin links. Puede usar terminos medicos tecnicos.
 
-Formato: cada nota en un parrafo corto que empiece con el titulo, dos puntos y lo concreto (que se probo, en cuantos pacientes, resultado, etapa) y al final la fuente entre parentesis. Si hay estudios clinicos, ponelos al final bajo la linea "Estudios en marcha:", uno por renglon empezando con "- ", con medicamento, enfermedad, fase, laboratorio y al final los codigos exactos (el NCT y, si figura, el protocolo, por ejemplo NCT07705555, protocolo MK-8748-004). Copia los nombres de medicamentos y enfermedades tal cual. No agregues introduccion ni cierre ni datos que no esten.
+Formato: cada nota en un parrafo corto que empiece con el titulo, dos puntos y lo concreto (que se probo, en cuantos pacientes, resultado, etapa) y al final la fuente entre parentesis. Si hay estudios clinicos, ponelos al final bajo la linea "Estudios en marcha:", uno por renglon empezando con "- ", con medicamento, enfermedad, fase, laboratorio y al final los codigos exactos (el NCT y, si figura, el protocolo, por ejemplo NCT07705555, protocolo MK-8748-004). Copia los nombres de medicamentos y enfermedades tal cual. No agregues introduccion ni cierre ni datos que no esten. Si no hay estudios, no pongas la linea "Estudios en marcha:" ni expliques por que. Nunca escribas notas, aclaraciones ni comentarios sobre lo que incluiste o dejaste afuera: el texto va tal cual al medico.
 
 Largo maximo: ${LIMITE_GASTON - encabezado.length - 50} caracteres en total. Si no entra todo, deja afuera las notas menos importantes para un retinologo (eventos, accesibilidad) antes que los tratamientos.
 
 === RESUMEN ===
 ${vision}`;
-  let cuerpo = textoPlano((await llamarClaude(prompt)).trim());
+  let cuerpo = limpiarNotasInternas(textoPlano((await llamarClaude(prompt)).trim()));
   // 7 dic 2026: firma "Claude" (pedido de Gabriel del 24 nov)
   return recortar(`${encabezado}\n\n${cuerpo}`, LIMITE_GASTON - 10) + '\n\nClaude';
 }
