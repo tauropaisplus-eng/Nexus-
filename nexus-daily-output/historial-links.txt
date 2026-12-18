@@ -412,3 +412,11 @@
 2026-12-18	https://openai.com/business/customer-stories/brex-daybreak-security-reviews
 2026-12-18	https://openai.com/index/global-post-election-report
 2026-12-18	https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts
+2026-12-18	https://www.ophthalmologytimes.com/view/sustaining-treatment-continuity-in-wamd
+2026-12-18	https://finance.yahoo.com/healthcare/articles/health-hope-pharma-completes-integration-123400524.html
+2026-12-18	https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
+2026-12-18	https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/
+2026-12-18	https://huggingface.co/blog/allenai/molmo3-vllm
+2026-12-18	https://huggingface.co/blog/mapping-evaluation-ecosystem
+2026-12-18	https://www.infobae.com/tecno/2026/12/18/la-presidenta-de-signal-advierte-que-los-asistentes-de-ia-podrian-acabar-con-la-privacidad-de-los-mensajes-en-dos-anos/
+2026-12-18	https://www.infobae.com/tecno/2026/12/18/un-juez-aprobo-la-venta-de-characterai-tras-un-acuerdo-con-48-fiscales-para-proteger-datos-de-menores/

@@ -342,3 +342,11 @@
 2026-12-18	Brex prueba Daybreak para acelerar las revisiones de seguridad
 2026-12-18	OpenAI publica su informe global posterior a las elecciones de 2026
 2026-12-18	Reconocimiento de voz en árabe con NVIDIA Nemotron 3.5 Transcribe: por qué importa el idioma del prompt
+2026-12-18	Sostener la continuidad del tratamiento en la DMAE húmeda
+2026-12-18	Health Hope Pharma cierra la integración de Clearside Biomedical
+2026-12-18	Gemini Live 1 y Gemini Live Duplex 1, los nuevos modelos de Google para conversar en tiempo real
+2026-12-18	Gemini Titanium, el modelo de Google para ciberdefensa
+2026-12-18	Segmentación y apuntado sin texto en vLLM para Molmo 3
+2026-12-18	Mapeo del ecosistema de evaluación de IA: experiencia, acceso y apertura
+2026-12-18	La presidenta de Signal advierte que los asistentes de IA podrían acabar con la privacidad de los mensajes en dos años
+2026-12-18	Un juez aprobó la venta de Character.AI por unos USD 24,7 millones
