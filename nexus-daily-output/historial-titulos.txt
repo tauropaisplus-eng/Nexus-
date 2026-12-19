@@ -1,21 +1,3 @@
-2026-11-03	10 pacientes con retinosis pigmentaria avanzada recuperan parcialmente percepción visual con terapia génica
-2026-11-03	30 Minutos de Retina Pediátrica - XXXVII edición
-2026-11-03	30 Minutos de Videos de Retina - 56° Edición
-2026-11-03	Anthropic da un respiro a los estudios y actualiza Claude para que deje de crear clones de videojuegos
-2026-11-03	Anthropic eliminó las entrevistas de programación porque Claude resuelve mejor las pruebas
-2026-11-03	Anthropic logró que Claude escribiera textos "inocentes" sobre apicultura y lucha libre que vuelven tramposas a otras IA
-2026-11-03	Anthropic ya ingresa 17.000 millones al trimestre y su factura de computación es más de 50 veces mayor
-2026-11-03	Claude ya programa más del 90% del código de Anthropic y acelera su propio desarrollo
-2026-11-03	Cómo OpenAI escaló Git: nace Pando
-2026-11-03	Inteligencia artificial y baja visión: cuatro formas en que los lentes inteligentes pueden ayudar
-2026-11-03	La optogenética en la ceguera irreversible
-2026-11-03	Lentes con IA y realidad aumentada transforman la vida de personas con ceguera y baja visión
-2026-11-03	OpenAI sube las recompensas de su programa de bug bounty
-2026-11-03	Quimioinformática agéntica con Google Antigravity
-2026-11-03	Una estudiante de undécimo grado utiliza inteligencia artificial para entregar libros a niños con discapacidad visual
-2026-11-03	Una terapia génica podría ayudar a recuperar la visión perdida por una forma avanzada de degeneración macular
-2026-11-03	¿Sabías qué? La terapia génica optogenética está devolviendo parcialmente la vista a personas con ceguera avanzada
-2026-11-03	Álvaro Fernández-Vega, oftalmólogo: "Se está estudiando si la retina puede dar información sobre enfermedades cardiovasculares, metabólicas, renales y neurodegenerativas"
 2026-11-04	Anthropic revela que las empresas que usan Claude ya pueden leer los chats de sus empleados
 2026-11-04	Daybreak Red ya está disponible en AWS GovCloud (US-East)
 2026-11-04	Este implante puede restaurar la visión a pacientes con degeneración macular
@@ -350,3 +332,12 @@
 2026-12-18	Mapeo del ecosistema de evaluación de IA: experiencia, acceso y apertura
 2026-12-18	La presidenta de Signal advierte que los asistentes de IA podrían acabar con la privacidad de los mensajes en dos años
 2026-12-18	Un juez aprobó la venta de Character.AI por unos USD 24,7 millones
+2026-12-19	Menos focos hiperreflectivos en la retina tras un tratamiento combinado en un caso de DMAE
+2026-12-19	La Asociación de Uveítis (AUVEA) se suma a Acción Visión España
+2026-12-19	Un aparato que, según reseñas, cambia la vida de familiares que están perdiendo la vista
+2026-12-19	Anthropic limitará la ayuda de Claude en el preentrenamiento de LLM a partir del próximo Opus
+2026-12-19	GPT‑Live‑1.2 suma video full-duplex a ChatGPT y a la API de OpenAI
+2026-12-19	OpenAI mide cuánta supervisión humana hay sobre las decisiones de Codex en investigación de IA
+2026-12-19	Google presenta Lyria 4, un modelo de música para coproducir con músicos
+2026-12-19	Google lanza Gemini Decision 2, un modelo de decisión multimodal
+2026-12-19	Microsoft usa agentes de IA para reescribir Sysmon en Rust
