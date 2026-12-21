@@ -1,11 +1,3 @@
-2026-11-05	Anthropic implantó pensamientos artificiales en Claude para ver si sabe lo que está pensando
-2026-11-05	Cat Wu, jefa de producto de Claude Code, dejó Anthropic y a los pocos días se sumó a OpenAI
-2026-11-05	El diagnóstico precoz de la degeneración macular asociada a la edad, clave para frenar la pérdida de visión
-2026-11-05	Estas gafas prometen devolver la vista: así es PRIMA, la tecnología del cofundador de Neuralink
-2026-11-05	La optogenética logra restaurar parcialmente la visión en pacientes con ceguera por retinosis pigmentaria
-2026-11-05	Mil caminos menos hacia root
-2026-11-05	Presentamos Images 2.6
-2026-11-05	Un chip implantado en la retina permitió recuperar parte de la visión de un paciente con Stargardt
 2026-11-06	Anthropic toma medidas drásticas contra los clones de videojuegos de IA hechos con Claude
 2026-11-06	Claude ya puede decirte en qué se te va el dinero del banco. Lo que no puede es tocar ni un euro
 2026-11-06	GPT‑6 Cyber: avanzando la frontera de los agentes de ciberseguridad alineados
@@ -337,3 +329,12 @@
 2026-12-20	Cómo Gemini 4 ayuda a acelerar la investigación científica
 2026-12-20	Los mejores adaptadores de arnés para Qwen4: un solo adaptador LoRA para programar con agentes en cualquier nivel de razonamiento
 2026-12-20	Granite Switch 4.1.2: potenciar modelos de frontera con Granite Switch
+2026-12-21	Gafas con cámara y un implante en la retina: cómo funciona PRIMA en la DMAE avanzada
+2026-12-21	Faricimab se asoció a mejoras al año en un estudio de retina con 424 ojos
+2026-12-21	Qué le enseñaron a Deepak Sambhara, MD, FASRS, tres años de tratar la atrofia geográfica
+2026-12-21	EyePoint reduce un 80% su plantilla desde octubre tras los fracasos de DURAVYU en retina
+2026-12-21	OpenAI presenta Voyager, un programa de acceso anticipado a GPT-Ada
+2026-12-21	GPT-Ada ayuda a físicos a avanzar en problemas de décadas
+2026-12-21	Anthropic cae casi 10 % en Wall Street tras entrar en el Nasdaq-100
+2026-12-21	Por qué hay tantos ciberataques en España y en el mundo este 2026: la IA disparó la productividad de los hackers
+2026-12-21	From Prompt to Action: control agéntico de Microduck en Isaac Sim y Jetson Orin Nano

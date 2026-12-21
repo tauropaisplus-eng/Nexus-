@@ -1,5 +1,18 @@
-Novedades de retina y baja visión - 20/12/2026
+Novedades de retina y baja visión - 21/12/2026
 
-Una revisión relaciona el estrés del epitelio pigmentario de la retina con terapias según la etapa de la enfermedad: revisa cinco enfermedades de la retina y propone elegir cada posible terapia según cuál es el defecto dominante y cuánto tejido viable queda. (BIOENGINEER)
+PRIMA en la DMAE avanzada: gafas con cámara e implante en la retina. Las gafas captan la escena y la transmiten a un implante de unos 2 por 2 milímetros, colocado con cirugía en la retina, que envía estímulos eléctricos que el cerebro aprende a interpretar como imágenes. Exige operación y un período de adaptación. Según las pruebas citadas por la compañía, el 81 % de los pacientes intervenidos registró una mejora significativa. (MuyMac)
+
+Faricimab se asoció a mejoras al año en un estudio de retina con 424 ojos: estudio retrospectivo en 58 centros de Türkiye, con mejoras de la visión y de las mediciones de la retina al cabo de un año en los ojos que completaron el seguimiento. (BIOENGINEER)
+
+EyePoint reduce un 80% su plantilla desde octubre tras los fracasos de DURAVYU en retina: recortará otro 59% de los puestos restantes y concentra los recursos en los ensayos de fase III de DURAVYU para el edema macular diabético. El ensayo de fase III LUCIA no alcanzó la no inferioridad frente a Eylea, de Regeneron, en DMAE húmeda. (ConSalud.es)
+
+Estudios en marcha:
+- Valeda (fotobiomodulación), degeneración macular asociada a la edad (DMAE) seca, sin fase asignada, Centro de Ojos Quilmes, NCT08001591
+- OCU410, atrofia geográfica, fase 3, Ocugen, NCT07770828
+- Bevemipretide en gotas, DMAE seca, fase 2/3, Mighty Therapeutics, NCT07927010
+- RO7965032, atrofia geográfica secundaria a DMAE, fase 2, Genentech, NCT07851259
+- OCT-980, retinitis pigmentosa dominante por mutación del gen RHO, fase 1/2, Octant, NCT07408232
+- ASP2020, enfermedad de Stargardt y otras distrofias maculares hereditarias, fase 1, Astellas Institute for Regenerative Medicine, NCT07734064
+- SZN-8141, edema macular diabético, fase 1, Surrozen, NCT07817121, protocolo Cl-8141-1001
 
 Claude
