@@ -53,6 +53,9 @@
 // Cambios v13 (14 dic 2026, autorizados por Gabriel):
 //  - Gaston: si no hay notas pero si estudios (lunes), igual le llegan los estudios.
 //  - Se borran las autocorrecciones del modelo ("OLX... perdon, el farmaco").
+// Cambios v14 (22 dic 2026, autorizados por Gabriel):
+//  - Baja vision: afuera notas de sordera y lengua de senas (salio ELDES solo porque los
+//    fundadores tienen baja vision). Lo que cuenta es para quien es el producto, no quien lo hizo.
 
 const https = require('https');
 const fs = require('fs');
@@ -132,6 +135,12 @@ function esDeCeguera(texto) {
   if (/\bthe blind\b|\bblind (people|person|users?|man|woman|community|athletes?)\b|totally blind|guide dogs?|white canes?|\bcanes?\b|braille|screen readers?|audio description/.test(t)) return true;
   // "ceguera"/"blindness" sola: afuera, salvo que sea un tratamiento de retina (eso a Gabriel le sirve)
   return /ceguera|blindness|\bblind\b/.test(t) && !(esDeRetina(t) || /tratamiento|terapia|ensayo|implante|farmaco|cirugia|vacuna|inyeccion|treatment|therapy|trial|implant|drug|surgery|injection|fda/.test(t));
+}
+
+// v14: sordera y lengua de senas no van en baja vision, salvo que la nota sea de retina (ej. sindrome de Usher)
+function esDeSordera(texto) {
+  const t = String(texto || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  return /(lengua|lenguaje|idioma|interpretes?) de (signos|senas)|\bsord[oa]s?\b|\bsordera\b|hipoacusi|audifonos? medic|implantes? coclear|sign language|\bdeaf(ness)?\b|hearing (loss|aids?|impair)|cochlear/.test(t) && !esDeRetina(t);
 }
 
 // Para el texto completo de la nota: si habla de personas ciegas y no menciona baja vision, afuera
@@ -421,7 +430,7 @@ function esBlogPersonal(link) {
   return /\/\/([^/]*\.)?(note\.com|medium\.com|substack\.com|blogspot\.com|wordpress\.com|tumblr\.com|linkedin\.com\/pulse|quora\.com|reddit\.com|livedoor\.blog|hatenablog\.com|ameblo\.jp)/i.test(link);
 }
 
-async function leerSeccion(fuentes, yaVistos, links, publicados, descartarGoogle = false) {
+async function leerSeccion(fuentes, yaVistos, links, publicados, descartarGoogle = false, sinSordera = false) {
   let texto = '';
   let conDatos = 0;
   for (const f of fuentes) {
@@ -436,6 +445,7 @@ async function leerSeccion(fuentes, yaVistos, links, publicados, descartarGoogle
       .filter((n) => {
         if (n.link && publicados.has(n.link)) return false;
         if (esDeCeguera(n.titulo) || esDeCeguera(n.resumen)) return false;
+        if (sinSordera && esDeSordera(n.titulo)) return false;
         const clave = n.titulo.toLowerCase().slice(0, 60);
         if (yaVistos.has(clave)) return false;
         yaVistos.add(clave);
@@ -765,7 +775,7 @@ async function principal() {
   const titulosViejos = leerTitulos();
   console.log(`Historial: ${publicados.size} links ya publicados`);
 
-  const vision = await leerSeccion(FUENTES_VISION, yaVistos, links, publicados);
+  const vision = await leerSeccion(FUENTES_VISION, yaVistos, links, publicados, false, true);
   const ia = await leerSeccion(FUENTES_IA, yaVistos, links, publicados, true);
 
   if (process.env.DIAGNOSTICO) {
@@ -785,6 +795,7 @@ Reglas de esta seccion:
 - EXCLUIR todo lo que sea para personas ciegas o sobre ceguera (bastones, perros guia, movilidad para ciegos, braille, lectores de pantalla, apps o aparatos que se manejan solo por audio porque el usuario no ve). Fijate en el "Texto de la nota": si esta pensada para gente que no ve, va afuera. Gabriel lo pidio expresamente y es firme.
 - No uses nunca las palabras "ceguera", "ciego" o "ciega". Si un tratamiento evita perder la vista, deci "perdida de vision".
 - Tambien afuera las enfermedades de perdida total de vision desde el nacimiento o la infancia (amaurosis congenita de Leber y parecidas), aunque sea un tratamiento.
+- Lo que cuenta es PARA QUIEN es el producto o el avance, no quien lo hizo: si los creadores o protagonistas tienen baja vision pero el tema es otro (lengua de senas, sordera, movilidad, negocios, deportes), va afuera.
 - Hay notas en ingles: traducilas al espanol (titulo y resumen). Si la nota en ingles y una en espanol cuentan lo mismo, quedate con la que tenga mas datos.
 - Afuera los eventos presenciales (foros, jornadas, congresos, cursos, charlas) que se hagan fuera de Argentina: Gabriel vive en Buenos Aires y no le sirven. Los de Argentina y los que se pueden ver online si entran.
 - Las notas sobre empresas (compras, inversiones, acuerdos) solo entran si vienen de un medio reconocido o del comunicado oficial de la empresa.
