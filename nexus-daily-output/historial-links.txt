@@ -1,9 +1,3 @@
-2026-11-06	https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa29kQmxtdkI3S01pYUxVbWprSXM0UnhFQVI4YzRVLXBRME9NODJmMjFDQTkya0g4M3dKck1rV0o5eDNCbDl0ZTJCdGdybDlHQmNNdV9KY3p2Y1BaSVh5U0l2cC04TV9TOWxsZHZSVDdINnZOeDYtRVRDSzQ3N01BeURaVG9uY0xfQmhiV0pmWHlqNWo2dE1Ec216ajA4bjBRTVdyc3F4SmE1aFVmX255YUt6RG1NSHlNemEwclFBVUlZUQ?oc=5
-2026-11-06	https://news.google.com/rss/articles/CBMizAFBVV95cUxNYkhJc2l4bmRraEd3RmVYcXc2ZnFzb1BSWTBIOHNVNHZXeGtpd2pGclJEUUxOeV9VMkw1Qm50Z2V3V1JNMndhblp1eVpCT0tqWHRLd2JRT0FlRHB4eTVIbkFZS0N1dEN1d1Nvczd4T3lOanRFeXNyM183aXp3MVppb20xczJCemdJbW9rNXVZZ2Zjd2tNVlVicGNGWTlMRFVnYlhwcTVQNjJCNTBBalRJMGVYUUlYck05b2ZEQVh2eURQb2d6LW5hRkUyaDTSAdIBQVVfeXFMTnpuX2ViSEI0ZmU5ZWZudWl4VVYtai00a2VGa0ZwOU40UTRmOG9Kd3FENHhncThKQXpkeGdCM05wcGlFM1pybURqRUhucFMyclhEZWVmY3hncS10bUpqRU5iU2cwaFVRTFg4Zmp1WDlrd0RkbXVLek9rdDFJWlN2UWlpMmhIbnRfUGhjUXJsVWx0cXpleldzLTVIOWllQkc4SWdSQjdKNVBjd1dKck40cHZ2UUtwZW5sNkJLTXdBblJuMHlwOWF4aERHQUpoZl9aNDR3?oc=5
-2026-11-06	https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUUh1eXFydnZLZkpISU9aeFVfaFVLSFduMmlvZTBfaFVsRkUxdkpRdDlHNEkxNXh2Vk5kb0N6aE9xQUo5cmFGcm5INU40blNpRi1ZeDBaTnlDdFhHYTlSZjVfZTI4VWQxY0h0cXBzR0NVTkdkN2RQOGhUd19tSFl3U0wwUFlxdGhSTXBTOTZDQ29jWkZiMFV2Z2pkNXI2SWtnOUhndHZnZGVtcWfSAbABQVVfeXFMTzhqeTdLQ2lsWFlERVNwUUQ2NURHMjYteVpPMEVvUVVQRU5rY2NQWXMzc2dOelduREk3aWF4UEF5RGNfUXVFamF0WDYxMHMxQ2dYNkZRZFozM0xadVMyQ2JsTVM0R1dMSEZrZlBldUhKRUFnbTRNVERYOUZVMkp3TFpOd0htbzRabzR5SjFrMTlHdDA4TDFrOFR0U2tXbGQ3Z0ZDX1NvbnQ1d0NIenFlWjI?oc=5
-2026-11-06	https://openai.com/index/introducing-gpt-6-cyber
-2026-11-06	https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation
-2026-11-06	https://www.infobae.com/tecno/2026/11/06/japon-lanzo-un-plan-de-emergencia-con-ia-y-equipos-de-elite-contra-la-ola-de-filtraciones-de-datos/
 2026-11-07	https://news.google.com/rss/articles/CBMiswFBVV95cUxORG12cEg4MHVBOXZDZ0FObC1hak1RZGhtZE9tMllHY1lnRGhfXzRxQjBmX0FmSklPSW00LU1Jc1ZpbmVJdTV4YmpxZm04UXoyRHdoZm9QWXZuSVBGZmZKZ2NXWk5xLVN0b1pTbGdLcElCcTgyanZIS1Q2NGl1Tl85WHN3emJPMlVWYjFUUERpVGVTdi1sWGVNTU5MRERIelg5ZGtDMnR3M3B0ZUl2NW9jNHlZcw?oc=5
 2026-11-07	https://www.infotecnovision.com/victoria-un-afinador-de-guitarra-que-se-puede-escuchar/
 2026-11-07	https://www.esvision.es/encuentro-de-entidades-adheridas-accion-vision-espana/
@@ -419,3 +413,16 @@
 2026-12-21	https://www.df.cl/internacional/multinacionales/anthropic-registra-su-peor-caida-desde-su-salida-a-bolsa-mientras-se
 2026-12-21	https://www.xataka.com/seguridad/que-esta-habiendo-ciberataques-espana-mundo-este-2026-ia-ha-disparado-productividad-hackers
 2026-12-21	https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck
+2026-12-22	https://www.ophthalmologytimes.com/view/moorfields-private-becomes-first-uk-provider-to-offer-prima-retinal-implant-for-advanced-dry-amd
+2026-12-22	https://www.diariodenavarra.es/noticias/vivir/ciencia/2026/12/07/optogenetica-curara-dicen-premiados-nobel-fisiologia-medicina-845026-118.html
+2026-12-22	https://elreferente.es/startups/eldes-inteligencia-artificial-al-servicio-del-aprendizaje-de-la-lengua-de-signos/
+2026-12-22	https://www.termometroenlinea.com.mx/vernoticiasN.php?artid=136064
+2026-12-22	https://miled.com/2026/12/21/ia-analiza-retina-menos-minuto-enfermedades/
+2026-12-22	https://www.lanacion.com.ar/tecnologia/anthropic-lanza-opus-56-y-sonnet-56-con-un-salto-en-rendimiento-aunque-limita-investigar-el-nid22122026/
+2026-12-22	https://www.diariobitcoin.com/tecnologia/anthropic-presenta-claude-opus-5-6-y-sonnet-5-6-con-nuevas-barreras-de-seguridad/
+2026-12-22	https://fomoera.com/claude-opus-sonnet-5-6-plan-gratuito/
+2026-12-22	https://es.gizmodo.com/anthropic-claude-restricciones-desarrollo-inteligencia-artificial-2000279188
+2026-12-22	https://ecosistemastartup.com/anthropic-actualiza-su-constitucion-para-agentes-de-ia/
+2026-12-22	https://openai.com/index/next-generation-game-development
+2026-12-22	https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
+2026-12-22	https://huggingface.co/blog/LiquidAI/lfm3-dflash2

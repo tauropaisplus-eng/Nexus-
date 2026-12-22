@@ -1,64 +1,49 @@
-# NEXUS Daily - 2026-12-21
+# NEXUS Daily - 2026-12-22
 
 ## 👁️ Baja visión
 
-**Gafas con cámara y un implante en la retina: cómo funciona PRIMA en la DMAE avanzada**
-Las gafas captan la escena con una cámara y la transmiten a un implante de unos 2 por 2 milímetros, colocado con cirugía en la retina. El implante manda estímulos eléctricos que el cerebro aprende a interpretar como imágenes. No graba ni incorpora un asistente de IA, y exige operación y un período de adaptación. Según las pruebas citadas por la compañía, el 81 % de los pacientes intervenidos registró una mejora significativa. ([MuyMac][1])
+**Moorfields Private ofrece el implante retinal PRIMA para la degeneración macular seca avanzada**
+Es el primer proveedor del Reino Unido que ofrece, fuera de un ensayo clínico, el implante retinal PRIMA (Science Corp.) con marca CE para atrofia geográfica. El implante pasó de la etapa de ensayo al uso comercial en ese centro privado. ([Ophthalmology Times][1])
 
-**Faricimab se asoció a mejoras al año en un estudio de retina con 424 ojos**
-Es un estudio retrospectivo de 424 ojos en 58 centros de Türkiye. El tratamiento con faricimab se asoció a mejoras de la visión y de las mediciones de la retina al cabo de un año en los ojos que completaron el seguimiento. ([BIOENGINEER][2])
+**La optogenética "curará", dicen los ganadores del Nobel de Fisiología o Medicina**
+Karl Deisseroth, Peter Hegemann y Georg Nagel dijeron a EFE que la técnica ayudará a curar enfermedades. Entre sus aplicaciones experimentales actuales mencionaron las que apuntan a las células de la retina. Deisseroth contó en el Foro Nobel del Instituto Karolinska que para autismo y esquizofrenia hay tratamientos validados en fases avanzadas de ensayos clínicos. ([Diario de Navarra][2])
 
-**Qué le enseñaron a Deepak Sambhara, MD, FASRS, tres años de tratar la atrofia geográfica**
-Es una entrevista en video con Modern Retina. Los inhibidores del complemento para la atrofia geográfica ya llevan unos 3 años en el mercado. Sambhara repasa qué cambió desde 2023 en la selección de pacientes, las imágenes, el control de seguridad y la primera consulta. ([Ophthalmology Times][3])
-
-**EyePoint reduce un 80% su plantilla desde octubre tras los fracasos de DURAVYU en retina**
-La empresa recortará otro 59% de los puestos que le quedan, lo que lleva el ajuste acumulado a cerca del 80% desde octubre. Concentra los recursos en los ensayos de fase III de DURAVYU para el edema macular diabético. En octubre ya había eliminado cerca del 53% de la plantilla, después de que el ensayo de fase III LUCIA no alcanzara la no inferioridad frente a Eylea, de Regeneron, en DMAE húmeda. ([ConSalud.es][4])
-
-### 🔬 Estudios en marcha (resumen semanal)
-
-- En Argentina: para la degeneración macular asociada a la edad (DMAE) seca, evalúa durante 12 meses cómo cambian la visión y la retina con Valeda, un tratamiento con luz (fotobiomodulación) que no requiere cirugía; sin fase asignada, lo hace el Centro de Ojos Quilmes. ([NCT08001591][5])
-- Para la atrofia geográfica, la forma avanzada de la DMAE seca, prueba el medicamento OCU410 contra un grupo control; fase 3, lo hace Ocugen en Estados Unidos y Canadá. ([NCT07770828][6])
-- Para la DMAE seca, prueba unas gotas oftálmicas de bevemipretide (dosis baja y alta, contra un placebo) usadas todos los días durante 48 semanas; fase 2/3, lo hace Mighty Therapeutics en Estados Unidos. ([NCT07927010][7])
-- Para la atrofia geográfica secundaria a DMAE, prueba el medicamento RO7965032 contra placebo; fase 2, lo hace Genentech en Estados Unidos. ([NCT07851259][8])
-- Para la retinitis pigmentosa dominante por mutación del gen RHO, prueba OCT-980 en pastillas, en voluntarios sanos y en pacientes; fase 1/2, lo hace Octant en Estados Unidos. ([NCT07408232][9])
-- Para la enfermedad de Stargardt y otras distrofias maculares hereditarias, prueba la seguridad de una única inyección en el ojo de ASP2020; fase 1, lo hace Astellas Institute for Regenerative Medicine en Estados Unidos. ([NCT07734064][10])
-- Para el edema macular diabético, es la primera prueba en personas de SZN-8141, con una sola inyección en el ojo para evaluar seguridad; fase 1, lo hace Surrozen en Estados Unidos. ([NCT07817121][11], protocolo Cl-8141-1001)
+**ELDES: una plataforma con IA para aprender lengua de signos**
+La fundaron en 2023 los hermanos uruguayos Fabián y Martín Curzio, que tienen baja visión. Combina IA y visión por computadora: reconoce con la cámara las señas del estudiante y le corrige en tiempo real. Entre sus clientes están Banco Santander, la Junta de Andalucía, La Anónima y la ANEP de Uruguay. ([El Referente][3])
 
 ## 🤖 Inteligencia artificial
 
-**OpenAI presenta Voyager, un programa de acceso anticipado a GPT-Ada**
-OpenAI Voyager da a empresas y organizaciones de investigación acceso a las próximas capacidades de sus modelos, y GPT-Ada es el primero disponible. Se atribuyen tareas de diseño de chips, mejora del rendimiento de GPU, desarrollo de software y videojuegos, y control de robots. También puede crear mundos 3D editables, y OpenAI mostró un video hecho por GPT-Ada a partir de un único prompt. Arranca con acceso restringido, para que equipos chicos encaren trabajos que antes requerían muchos especialistas. ([OpenAI][12], [Infobae][13])
+**Un dispositivo con IA de Airdoc analiza la retina y detecta riesgos de 35 enfermedades en menos de un minuto**
+A partir de imágenes de la retina de cada ojo, el dispositivo médico de clase III de la empresa china Airdoc identifica 35 enfermedades y anticipa riesgos cardiovasculares a 10 años. No requiere dilatar las pupilas. Según su fundador, Zhang Dalei, más de 39 millones de personas se hicieron el examen en una veintena de países. ([Termómetro en Línea][4], [Miled México][5])
 
-**GPT-Ada ayuda a físicos a avanzar en problemas de décadas**
-Dos preprints describen el uso de GPT-Ada, el primer modelo del programa Voyager. En uno, G. Bruno De Luca, Eva Silverstein y Gonzalo Torroba obtienen el modelo más simple hasta ahora de un universo en expansión acelerada dentro de la teoría M. El otro propone una forma de simular partículas fundamentales a lo largo del tiempo sin que partículas no deseadas distorsionen la simulación. Eso acerca la simulación en tiempo real de todas las partículas del Modelo Estándar. ([OpenAI][14])
+**Anthropic lanza Claude Opus 5.6 y Sonnet 5.6, con límites a la ayuda en preentrenamiento de modelos**
+Opus 5.6 está en todos los planes de pago y apunta a programación, salud y trabajo legal. Sonnet 5.6 pasa a ser el modelo del plan gratuito, orientado a tareas de oficina, y las tarifas de API se mantienen. Opus 5.6 bloquea pedidos de ayuda con el preentrenamiento de grandes modelos de lenguaje, y ambos modelos suman límites contra el uso indebido en biología, ciberseguridad y criptografía. Según Gizmodo, los investigadores de la propia Anthropic sí podrán seguir haciéndolo, y la medida generó críticas en la industria. ([LA NACION][6], [DiarioBitcoin][7], [fomoera][8], [Gizmodo en Español][9])
 
-**Anthropic cae casi 10 % en Wall Street tras entrar en el Nasdaq-100**
-El lunes 21 de diciembre las acciones bajaban 9,63 % a las 11:29 hora local y cotizaban a 140,14 dólares, 14,93 menos que en el cierre previo. La capitalización quedó en 1,88 billones de dólares, después de tocar los 2 billones el viernes por primera vez. Diario Financiero lo presenta como su peor caída desde la salida a bolsa y suma el derrumbe parcial del centro de datos que Nscale construía para la firma, que busca financiación para ese proyecto. ([ABC Color][15], [Diario Financiero][16])
+**Anthropic actualiza la constitución de sus modelos para agentes de IA**
+La actualización se anunció este lunes. La "constitución" es el documento que sirve de referencia para el comportamiento de los modelos de Anthropic. ([ecosistemastartup][10])
 
-**Por qué hay tantos ciberataques en España y en el mundo este 2026: la IA disparó la productividad de los hackers**
-Renfe, Aena, Redsys, la Agencia Tributaria, LaLiga, SEUR y Booking comunicaron en las últimas semanas accesos a sus sistemas con posible robo de datos de clientes. La Agencia Española de Protección de Datos recibió 1.576 notificaciones de brechas en octubre, más de cinco veces las del mismo mes de 2025. En los últimos 12 meses suma más de 7.500 avisos, frente a los 2.765 de todo 2025. La agencia aclara que son brechas notificadas y que no prueban que los ataques se hayan multiplicado en la misma proporción. Josep Albors, de ESET España, sostiene que los ataques de siempre están ahora potenciados y multiplicados por la IA. ([Xataka][17])
+**OpenAI usó GPT-Ada para construir dos videojuegos en dos semanas**
+Adaptó CRITTERZ junto con los cineastas y creó Bite Size Town desde cero. GPT-Ada es el primer modelo que se ofrece a través del programa Voyager de acceso anticipado. Genera mundos 3D cada vez más realistas y totalmente editables, y deja a los artistas controlar desde el movimiento de un personaje hasta cómo cae la luz en una habitación. ([OpenAI][11])
 
-**From Prompt to Action: control agéntico de Microduck en Isaac Sim y Jetson Orin Nano**
-Entrada del blog de NVIDIA en Hugging Face sobre el control agéntico del robot Microduck en Isaac Sim y en una Jetson Orin Nano. ([Hugging Face Blog][18])
+**Google DeepMind presenta una evaluación temprana de su agente de supervisión de seguridad**
+El agente viene integrado y supervisa en tiempo real a otros agentes de IA. ([Google DeepMind][12])
+
+**Liquid AI acelera hasta 4,5 veces LFM3 en laptops y celulares con drafters DFlash2**
+Los drafters DFlash2 permiten que LFM3 corra hasta 4,5 veces más rápido en laptops y teléfonos. ([Hugging Face Blog][13])
 
 ---
 Links:
 
-[1]: https://www.muymac.com/vision-borrosa-gafas-inteligentes-podrian-mejorarla-en-dias-y-ofrecer-una-alternativa-a-la-cirugia/
-[2]: https://bioengineer.org/faricimab-linked-to-one-year-gains-in-a-424-eye-retina-study/
-[3]: https://www.ophthalmologytimes.com/view/what-3-years-of-treating-ga-has-taught-deepak-sambhara-md
-[4]: https://www.consalud.es/salud35/internacional/eyepoint-reduce-un-80-su-plantilla-desde-octubre-tras-los-fracasos-de-duravyu-en-retina.html
-[5]: https://clinicaltrials.gov/study/NCT08001591
-[6]: https://clinicaltrials.gov/study/NCT07770828
-[7]: https://clinicaltrials.gov/study/NCT07927010
-[8]: https://clinicaltrials.gov/study/NCT07851259
-[9]: https://clinicaltrials.gov/study/NCT07408232
-[10]: https://clinicaltrials.gov/study/NCT07734064
-[11]: https://clinicaltrials.gov/study/NCT07817121
-[12]: https://openai.com/index/voyager
-[13]: https://www.infobae.com/tecno/2026/12/21/openai-lleva-la-ia-mas-alla-de-chatgpt-con-un-modelo-para-crear-software-chips-y-videojuegos/
-[14]: https://openai.com/index/gpt-ada-physics
-[15]: https://www.abc.com.py/ciencia/2026/12/21/anthropic-cae-casi-un-10-en-wall-street-tras-entrar-en-el-indice-nasdaq-100/
-[16]: https://www.df.cl/internacional/multinacionales/anthropic-registra-su-peor-caida-desde-su-salida-a-bolsa-mientras-se
-[17]: https://www.xataka.com/seguridad/que-esta-habiendo-ciberataques-espana-mundo-este-2026-ia-ha-disparado-productividad-hackers
-[18]: https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck
+[1]: https://www.ophthalmologytimes.com/view/moorfields-private-becomes-first-uk-provider-to-offer-prima-retinal-implant-for-advanced-dry-amd
+[2]: https://www.diariodenavarra.es/noticias/vivir/ciencia/2026/12/07/optogenetica-curara-dicen-premiados-nobel-fisiologia-medicina-845026-118.html
+[3]: https://elreferente.es/startups/eldes-inteligencia-artificial-al-servicio-del-aprendizaje-de-la-lengua-de-signos/
+[4]: https://www.termometroenlinea.com.mx/vernoticiasN.php?artid=136064
+[5]: https://miled.com/2026/12/21/ia-analiza-retina-menos-minuto-enfermedades/
+[6]: https://www.lanacion.com.ar/tecnologia/anthropic-lanza-opus-56-y-sonnet-56-con-un-salto-en-rendimiento-aunque-limita-investigar-el-nid22122026/
+[7]: https://www.diariobitcoin.com/tecnologia/anthropic-presenta-claude-opus-5-6-y-sonnet-5-6-con-nuevas-barreras-de-seguridad/
+[8]: https://fomoera.com/claude-opus-sonnet-5-6-plan-gratuito/
+[9]: https://es.gizmodo.com/anthropic-claude-restricciones-desarrollo-inteligencia-artificial-2000279188
+[10]: https://ecosistemastartup.com/anthropic-actualiza-su-constitucion-para-agentes-de-ia/
+[11]: https://openai.com/index/next-generation-game-development
+[12]: https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
+[13]: https://huggingface.co/blog/LiquidAI/lfm3-dflash2

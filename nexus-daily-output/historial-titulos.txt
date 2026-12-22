@@ -1,9 +1,3 @@
-2026-11-06	Anthropic toma medidas drásticas contra los clones de videojuegos de IA hechos con Claude
-2026-11-06	Claude ya puede decirte en qué se te va el dinero del banco. Lo que no puede es tocar ni un euro
-2026-11-06	GPT‑6 Cyber: avanzando la frontera de los agentes de ciberseguridad alineados
-2026-11-06	Japón lanzó un plan de emergencia con IA y equipos de élite contra la ola de filtraciones de datos
-2026-11-06	Nuevos modelos abiertos NVIDIA Cosmos 3 para simulación interactiva de mundos
-2026-11-06	Science Corporation prueba su implante PRIMA en un paciente con Stargardt
 2026-11-07	Anthropic presenta su S-1 y registra ingresos de $16,3 mil millones; Claude logra 354 moléculas de unión
 2026-11-07	Anthropic: cómo Claude organiza la memoria de sus agentes
 2026-11-07	Claude suma Personal Finance
@@ -338,3 +332,12 @@
 2026-12-21	Anthropic cae casi 10 % en Wall Street tras entrar en el Nasdaq-100
 2026-12-21	Por qué hay tantos ciberataques en España y en el mundo este 2026: la IA disparó la productividad de los hackers
 2026-12-21	From Prompt to Action: control agéntico de Microduck en Isaac Sim y Jetson Orin Nano
+2026-12-22	Moorfields Private ofrece el implante retinal PRIMA para la degeneración macular seca avanzada
+2026-12-22	La optogenética "curará", dicen los ganadores del Nobel de Fisiología o Medicina
+2026-12-22	ELDES: una plataforma con IA para aprender lengua de signos
+2026-12-22	Un dispositivo con IA de Airdoc analiza la retina y detecta riesgos de 35 enfermedades en menos de un minuto
+2026-12-22	Anthropic lanza Claude Opus 5.6 y Sonnet 5.6, con límites a la ayuda en preentrenamiento de modelos
+2026-12-22	Anthropic actualiza la constitución de sus modelos para agentes de IA
+2026-12-22	OpenAI usó GPT-Ada para construir dos videojuegos en dos semanas
+2026-12-22	Google DeepMind presenta una evaluación temprana de su agente de supervisión de seguridad
+2026-12-22	Liquid AI acelera hasta 4,5 veces LFM3 en laptops y celulares con drafters DFlash2
