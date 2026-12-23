@@ -1,16 +1,3 @@
-2026-11-07	Anthropic presenta su S-1 y registra ingresos de $16,3 mil millones; Claude logra 354 moléculas de unión
-2026-11-07	Anthropic: cómo Claude organiza la memoria de sus agentes
-2026-11-07	Claude suma Personal Finance
-2026-11-07	El inglés de Egipto y de Nigeria se suman al Open ASR Leaderboard
-2026-11-07	Encuentro de entidades adheridas a Acción Visión España
-2026-11-07	Gemini Omni 1.2 Flash: video más largo y 30% más barato
-2026-11-07	La primera inyección para corregir los problemas de la vista asociados a la edad está más cerca que nunca
-2026-11-07	OpenAI presenta BioBasicsBench para medir cómo los agentes de IA manejan la ciencia cotidiana de laboratorio
-2026-11-07	OpenAI se asocia con Hacktron para detectar vulnerabilidades en sus sistemas
-2026-11-07	Phonon TTS: voz de alta calidad en el dispositivo que lidera los benchmarks
-2026-11-07	Tres hombres clonaron con IA la voz de directivos y abogados y estafaron USD 129 millones
-2026-11-07	Un juez dejó avanzar la demanda contra Anthropic por la publicidad de Claude Max
-2026-11-07	VICTORIA: un afinador de guitarra que se puede escuchar
 2026-11-08	"La IA permite anticipar el riesgo de enfermedades cardiovasculares y neurodegenerativas a través de imágenes oculares"
 2026-11-08	Altman dijo que quienes dejaron OpenAI para crear laboratorios rivales "solo confían en sí mismos"
 2026-11-08	Anthropic enfrentará reclamos por la publicidad de Claude Max
@@ -341,3 +328,11 @@
 2026-12-22	OpenAI usó GPT-Ada para construir dos videojuegos en dos semanas
 2026-12-22	Google DeepMind presenta una evaluación temprana de su agente de supervisión de seguridad
 2026-12-22	Liquid AI acelera hasta 4,5 veces LFM3 en laptops y celulares con drafters DFlash2
+2026-12-23	Amigo Invisible de La Truquería: una campaña para compartir trucos entre personas con baja visión
+2026-12-23	Patrones del microbioma de la saliva se vinculan con la respuesta al tratamiento anti-VEGF en un estudio piloto
+2026-12-23	One Visión: presentaron en Rosario una app gratuita de IA para personas con discapacidad visual
+2026-12-23	La Universidad Loyola desarrolla una herramienta de IA para analizar el melanoma de coroides
+2026-12-23	METR probó si agentes internos de Anthropic podrían sabotear su propia supervisión sin ser detectados
+2026-12-23	OpenAI exige un "safety case" aprobado para cada trabajo de investigación que use inferencia
+2026-12-23	ChatGPT for Financial Services se actualiza con GPT-6.3 Astra
+2026-12-23	Google lanza Antigravity como app para Android y iPhone

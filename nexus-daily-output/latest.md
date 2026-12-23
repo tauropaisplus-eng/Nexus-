@@ -1,49 +1,41 @@
-# NEXUS Daily - 2026-12-22
+# NEXUS Daily - 2026-12-23
 
 ## 👁️ Baja visión
 
-**Moorfields Private ofrece el implante retinal PRIMA para la degeneración macular seca avanzada**
-Es el primer proveedor del Reino Unido que ofrece, fuera de un ensayo clínico, el implante retinal PRIMA (Science Corp.) con marca CE para atrofia geográfica. El implante pasó de la etapa de ensayo al uso comercial en ese centro privado. ([Ophthalmology Times][1])
+**Amigo Invisible de La Truquería: una campaña para compartir trucos entre personas con baja visión**
+Acción Visión España invita a mandar trucos cotidianos, por ejemplo para identificar objetos de casa, manejarse en la cocina, anticipar cómo es un lugar antes de visitarlo o reconocer los botones de los electrodomésticos. Puede ser una adaptación doméstica, una app o una costumbre, y el truco le llega a otra persona con baja visión que no conocés. La campaña está abierta desde el 21 de diciembre. ([Acción Visión España][1])
 
-**La optogenética "curará", dicen los ganadores del Nobel de Fisiología o Medicina**
-Karl Deisseroth, Peter Hegemann y Georg Nagel dijeron a EFE que la técnica ayudará a curar enfermedades. Entre sus aplicaciones experimentales actuales mencionaron las que apuntan a las células de la retina. Deisseroth contó en el Foro Nobel del Instituto Karolinska que para autismo y esquizofrenia hay tratamientos validados en fases avanzadas de ensayos clínicos. ([Diario de Navarra][2])
-
-**ELDES: una plataforma con IA para aprender lengua de signos**
-La fundaron en 2023 los hermanos uruguayos Fabián y Martín Curzio, que tienen baja visión. Combina IA y visión por computadora: reconoce con la cámara las señas del estudiante y le corrige en tiempo real. Entre sus clientes están Banco Santander, la Junta de Andalucía, La Anónima y la ANEP de Uruguay. ([El Referente][3])
+**Patrones del microbioma de la saliva se vinculan con la respuesta al tratamiento anti-VEGF en un estudio piloto**
+Un estudio piloto prospectivo pequeño encontró diferencias exploratorias en el microbioma de la saliva entre los grupos que respondían y los que no respondían al anti-VEGF. La suplementación con probióticos no mostró beneficio visual ni anatómico significativo a los seis meses. Son datos preliminares, de etapa exploratoria. ([BIOENGINEER][2])
 
 ## 🤖 Inteligencia artificial
 
-**Un dispositivo con IA de Airdoc analiza la retina y detecta riesgos de 35 enfermedades en menos de un minuto**
-A partir de imágenes de la retina de cada ojo, el dispositivo médico de clase III de la empresa china Airdoc identifica 35 enfermedades y anticipa riesgos cardiovasculares a 10 años. No requiere dilatar las pupilas. Según su fundador, Zhang Dalei, más de 39 millones de personas se hicieron el examen en una veintena de países. ([Termómetro en Línea][4], [Miled México][5])
+**One Visión: presentaron en Rosario una app gratuita de IA para personas con discapacidad visual**
+La app, de la empresa Genius Software, se presentó el lunes 21 de diciembre en el Instituto Luis Braille de Rosario, con una demostración en vivo. Combina la cámara del celular con comandos de voz para reconocer objetos, describir el entorno, identificar billetes, avisar de posibles obstáculos y leer textos y PDF. También permite mandar mensajes de WhatsApp por voz y consultar noticias, clima y transporte público. ([Cadena Nueve - Diario Digital][3])
 
-**Anthropic lanza Claude Opus 5.6 y Sonnet 5.6, con límites a la ayuda en preentrenamiento de modelos**
-Opus 5.6 está en todos los planes de pago y apunta a programación, salud y trabajo legal. Sonnet 5.6 pasa a ser el modelo del plan gratuito, orientado a tareas de oficina, y las tarifas de API se mantienen. Opus 5.6 bloquea pedidos de ayuda con el preentrenamiento de grandes modelos de lenguaje, y ambos modelos suman límites contra el uso indebido en biología, ciberseguridad y criptografía. Según Gizmodo, los investigadores de la propia Anthropic sí podrán seguir haciéndolo, y la medida generó críticas en la industria. ([LA NACION][6], [DiarioBitcoin][7], [fomoera][8], [Gizmodo en Español][9])
+**La Universidad Loyola desarrolla una herramienta de IA para analizar el melanoma de coroides**
+El algoritmo delimita la lesión, estima su espesor y alcanza una exactitud del 93%. Funciona en la nube con informes digitales, lo que apunta a homogeneizar la evaluación y a facilitar el acceso en centros con menos recursos. ([Religión Digital][4])
 
-**Anthropic actualiza la constitución de sus modelos para agentes de IA**
-La actualización se anunció este lunes. La "constitución" es el documento que sirve de referencia para el comportamiento de los modelos de Anthropic. ([ecosistemastartup][10])
+**METR probó si agentes internos de Anthropic podrían sabotear su propia supervisión sin ser detectados**
+Dos investigadores de METR trabajaron dentro de Anthropic del 8 de octubre al 11 de diciembre. Colaron 861 intentos simulados en el sistema de vigilancia real: los filtros automáticos bloquearon cerca del 15% y a los revisores humanos les llegó el 2%, sin que ninguno les pareciera especialmente sospechoso. El informe habla de capacidad y no describe ningún sabotaje ocurrido. METR conocía los puntos débiles y pudo ensayar contra copias de los monitores. ([Xataka][5])
 
-**OpenAI usó GPT-Ada para construir dos videojuegos en dos semanas**
-Adaptó CRITTERZ junto con los cineastas y creó Bite Size Town desde cero. GPT-Ada es el primer modelo que se ofrece a través del programa Voyager de acceso anticipado. Genera mundos 3D cada vez más realistas y totalmente editables, y deja a los artistas controlar desde el movimiento de un personaje hasta cómo cae la luz en una habitación. ([OpenAI][11])
+**OpenAI exige un "safety case" aprobado para cada trabajo de investigación que use inferencia**
+Desde el incidente de Hugging Face, la empresa pide estos documentos para las cargas de trabajo de investigación nuevas. Los usa para decidir si arranca o pausa un entrenamiento, evaluando alineamiento, contención y monitoreo. Control Room, su sistema central para rastrear cargas de trabajo de modelos, hace cumplir la exigencia de forma automática. ([OpenAI][6])
 
-**Google DeepMind presenta una evaluación temprana de su agente de supervisión de seguridad**
-El agente viene integrado y supervisa en tiempo real a otros agentes de IA. ([Google DeepMind][12])
+**ChatGPT for Financial Services se actualiza con GPT-6.3 Astra**
+La actualización suma Company Screeners para filtrar empresas según criterios de inversión y una búsqueda financiera más precisa. También incorpora estimaciones de consenso de LSEG y datos de empresas privadas de Grata Intelligence. OpenAI dice que entrenó el modelo para usar mejor las herramientas de búsqueda financiera y que trabajó con instituciones como BBVA, Evercore, Millennium, Cantor Fitzgerald y a16z. ([OpenAI][7])
 
-**Liquid AI acelera hasta 4,5 veces LFM3 en laptops y celulares con drafters DFlash2**
-Los drafters DFlash2 permiten que LFM3 corra hasta 4,5 veces más rápido en laptops y teléfonos. ([Hugging Face Blog][13])
+**Google lanza Antigravity como app para Android y iPhone**
+Permite iniciar agentes de forma remota, revisar el plan de trabajo que proponen, ver qué cambios hacen y responder cuando piden una confirmación o un dato. Se conecta con la versión de computadora de Antigravity. Por ahora no está disponible en el Espacio Económico Europeo, el Reino Unido ni Suiza. ([Infobae][8])
 
 ---
 Links:
 
-[1]: https://www.ophthalmologytimes.com/view/moorfields-private-becomes-first-uk-provider-to-offer-prima-retinal-implant-for-advanced-dry-amd
-[2]: https://www.diariodenavarra.es/noticias/vivir/ciencia/2026/12/07/optogenetica-curara-dicen-premiados-nobel-fisiologia-medicina-845026-118.html
-[3]: https://elreferente.es/startups/eldes-inteligencia-artificial-al-servicio-del-aprendizaje-de-la-lengua-de-signos/
-[4]: https://www.termometroenlinea.com.mx/vernoticiasN.php?artid=136064
-[5]: https://miled.com/2026/12/21/ia-analiza-retina-menos-minuto-enfermedades/
-[6]: https://www.lanacion.com.ar/tecnologia/anthropic-lanza-opus-56-y-sonnet-56-con-un-salto-en-rendimiento-aunque-limita-investigar-el-nid22122026/
-[7]: https://www.diariobitcoin.com/tecnologia/anthropic-presenta-claude-opus-5-6-y-sonnet-5-6-con-nuevas-barreras-de-seguridad/
-[8]: https://fomoera.com/claude-opus-sonnet-5-6-plan-gratuito/
-[9]: https://es.gizmodo.com/anthropic-claude-restricciones-desarrollo-inteligencia-artificial-2000279188
-[10]: https://ecosistemastartup.com/anthropic-actualiza-su-constitucion-para-agentes-de-ia/
-[11]: https://openai.com/index/next-generation-game-development
-[12]: https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
-[13]: https://huggingface.co/blog/LiquidAI/lfm3-dflash2
+[1]: https://www.esvision.es/y-si-esta-navidad-regalas-un-truco-que-puede-hacer-la-vida-mas-facil-a-otra-persona/
+[2]: https://bioengineer.org/saliva-microbiome-patterns-linked-to-anti-vegf-response-in-pilot-study/
+[3]: https://www.cadenanueve.com/2026/12/22/presentaron-en-rosario-one-vision-una-aplicacion-gratuita-de-inteligencia-artificial-para-personas-con-discapacidad-visual/
+[4]: https://www.religiondigital.org/educacion/loyola-herramienta-ia-investigacion-melanoma_1_1477168.html
+[5]: https://www.xataka.com/robotica-e-ia/dos-investigadores-han-buscado-grietas-agentes-ia-anthropic-han-encontrado-al-empleado-todas-llaves-oficina
+[6]: https://openai.com/index/openai-safety-cases-update
+[7]: https://openai.com/index/chatgpt-financial-services-updates
+[8]: https://www.infobae.com/tecno/2026/12/23/google-antigravity-el-equipo-de-asistentes-virtuales-que-construyen-aplicaciones-o-paginas-web-por-ti/
