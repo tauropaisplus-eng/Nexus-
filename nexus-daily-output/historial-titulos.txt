@@ -1,21 +1,3 @@
-2026-11-08	"La IA permite anticipar el riesgo de enfermedades cardiovasculares y neurodegenerativas a través de imágenes oculares"
-2026-11-08	Altman dijo que quienes dejaron OpenAI para crear laboratorios rivales "solo confían en sí mismos"
-2026-11-08	Anthropic enfrentará reclamos por la publicidad de Claude Max
-2026-11-08	Anthropic y Claude: la nueva regla contra la crueldad reabre el debate sobre la IA
-2026-11-08	Belite Bio solicita la autorización de comercialización de tinlarebant para el tratamiento de la enfermedad de Stargardt tipo 1
-2026-11-08	Claude Code deja una filtración de contraseñas y claves API en 1.122 archivos de GitHub
-2026-11-08	Cuatro formas en las que las gafas inteligentes pueden ayudar a las personas con problemas de visión
-2026-11-08	Cult.fit construye músculo operativo con Codex
-2026-11-08	De Anthropic a OpenAI: el fichaje de Cat Wu, la mente detrás de Claude Code
-2026-11-08	De Anthropic a OpenAI: el fichaje de Cat Wu, la mente detrás de Claude Code, que puede cambiar el futuro de la programación con IA
-2026-11-08	El Servicio de Oftalmología de Valdecilla rebaja en 2.000 pacientes la lista de espera tras filtrar las consultas con inteligencia artificial
-2026-11-08	El método con inteligencia artificial que utiliza una autoridad de Alemania para gestionar reclamos por privacidad
-2026-11-08	Las universidades australianas están creando graduados nativos de IA
-2026-11-08	Niño recibirá, por primera vez en la CCSS, terapia genética para combatir pérdida de visión
-2026-11-08	Opus Genetics recibe la autorización de la FDA para una terapia génica contra la pérdida de visión infantil hereditaria
-2026-11-08	Science Corp: un paciente con Stargardt vuelve a leer una palabra gracias al implante retinal PRIMA
-2026-11-08	ToyBlocks: un mundo controlado para el aprendizaje y la evaluación de robots
-2026-11-08	Una terapia optogenética recuperó parte de la visión en humanos
 2026-11-09	Soporte y documentos lideran el uso de Claude
 2026-11-09	Anthropic cierra un acuerdo por u$s3.400 millones para asegurar energía de sus centros de datos
 2026-11-09	Google presenta un chip de IA que protege los datos confidenciales mientras se procesan
@@ -336,3 +318,11 @@
 2026-12-23	OpenAI exige un "safety case" aprobado para cada trabajo de investigación que use inferencia
 2026-12-23	ChatGPT for Financial Services se actualiza con GPT-6.3 Astra
 2026-12-23	Google lanza Antigravity como app para Android y iPhone
+2026-12-24	Muse de Meta: cuatro testimonios sobre IA, accesibilidad y autonomía personal
+2026-12-24	Una reseña aclara que la atrofia vista en OCT no alcanza por sí sola para diagnosticar DMAE
+2026-12-24	Un consultorio de Texas ofrece terapia de luz Valeda para la DMAE seca
+2026-12-24	Un soneto para otra máquina: agentes de OpenAI que se pusieron a escribir poesía y a organizar una boda
+2026-12-24	ChatGPT ya genera efectos de sonido, música instrumental y voces sintéticas a partir de texto
+2026-12-24	Animando mundos: OpenAI muestra cómo los artistas usan sus modelos para crear animaciones totalmente editables
+2026-12-24	Anthropic prueba Resumable Messages: Claude puede retomar respuestas largas interrumpidas, pero cada reanudación se factura
+2026-12-24	Los términos del Exploration Grant Program de Anthropic eximen a la empresa de reclamos por ideas similares

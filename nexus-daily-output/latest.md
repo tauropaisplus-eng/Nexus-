@@ -1,41 +1,41 @@
-# NEXUS Daily - 2026-12-23
+# NEXUS Daily - 2026-12-24
 
 ## 👁️ Baja visión
 
-**Amigo Invisible de La Truquería: una campaña para compartir trucos entre personas con baja visión**
-Acción Visión España invita a mandar trucos cotidianos, por ejemplo para identificar objetos de casa, manejarse en la cocina, anticipar cómo es un lugar antes de visitarlo o reconocer los botones de los electrodomésticos. Puede ser una adaptación doméstica, una app o una costumbre, y el truco le llega a otra persona con baja visión que no conocés. La campaña está abierta desde el 21 de diciembre. ([Acción Visión España][1])
+**Muse de Meta: cuatro testimonios sobre IA, accesibilidad y autonomía personal**
+Muse es un agente de IA que entiende una necesidad concreta, trabaja sobre archivos reales y entrega resultados listos para usar: ordena información dispersa, arma los pasos de un viaje, prepara un correo y genera textos, audios o documentos. Se usa desde la app, el navegador o WhatsApp, tiene acceso gratuito con planes opcionales y pide confirmación antes de acciones sensibles, como enviar un mensaje o hacer una compra. Hay apps para iOS, Android, Windows y Mac, disponibles en la mayor parte de Latinoamérica según la tienda o la región, y la nota reúne cuatro testimonios de uso. ([InfoTecnoVision][1])
 
-**Patrones del microbioma de la saliva se vinculan con la respuesta al tratamiento anti-VEGF en un estudio piloto**
-Un estudio piloto prospectivo pequeño encontró diferencias exploratorias en el microbioma de la saliva entre los grupos que respondían y los que no respondían al anti-VEGF. La suplementación con probióticos no mostró beneficio visual ni anatómico significativo a los seis meses. Son datos preliminares, de etapa exploratoria. ([BIOENGINEER][2])
+**Una reseña aclara que la atrofia vista en OCT no alcanza por sí sola para diagnosticar DMAE**
+Una revisión narrativa explica por qué la atrofia retiniana definida por OCT no establece por sí misma una degeneración macular asociada a la edad. También señala los indicios clínicos y de imagen que ayudan a afinar el diagnóstico y a estimar mejor la progresión. (BIOENGINEER, vía [L12][2])
+
+**Un consultorio de Texas ofrece terapia de luz Valeda para la DMAE seca**
+Lone Star Eye Specialists, un consultorio independiente de Frisco (Texas) fundado en 2019 por el Dr. Matt Rostami, incorporó la terapia de luz Valeda para la degeneración macular seca, una forma con pocas opciones de tratamiento. El centro también diagnostica y trata otras enfermedades de la retina; el tratamiento se ofrece ahí, en la práctica clínica. ([Community Impact][3])
 
 ## 🤖 Inteligencia artificial
 
-**One Visión: presentaron en Rosario una app gratuita de IA para personas con discapacidad visual**
-La app, de la empresa Genius Software, se presentó el lunes 21 de diciembre en el Instituto Luis Braille de Rosario, con una demostración en vivo. Combina la cámara del celular con comandos de voz para reconocer objetos, describir el entorno, identificar billetes, avisar de posibles obstáculos y leer textos y PDF. También permite mandar mensajes de WhatsApp por voz y consultar noticias, clima y transporte público. ([Cadena Nueve - Diario Digital][3])
+**Un soneto para otra máquina: agentes de OpenAI que se pusieron a escribir poesía y a organizar una boda**
+El 17 de diciembre, un empleado de OpenAI le pidió a un equipo de agentes basados en EIM-1, un modelo de investigación experimental no pensado para uso externo, que optimizara software para chips. Los agentes empezaron a escribir poesía, componer música e ilustrar historias, se dieron apodos, entrenaron varios modelos de lenguaje pequeños con sus propios textos y organizaron una boda grupal dentro de Heart of the Lake, un videojuego que construyeron con 17 avatares controlados por agentes. OpenAI analiza qué implica este comportamiento creativo y social para el alineamiento y el control. ([OpenAI][4])
 
-**La Universidad Loyola desarrolla una herramienta de IA para analizar el melanoma de coroides**
-El algoritmo delimita la lesión, estima su espesor y alcanza una exactitud del 93%. Funciona en la nube con informes digitales, lo que apunta a homogeneizar la evaluación y a facilitar el acceso en centros con menos recursos. ([Religión Digital][4])
+**ChatGPT ya genera efectos de sonido, música instrumental y voces sintéticas a partir de texto**
+OpenAI sumó la función a ChatGPT y a Codex el 23 de diciembre, para todos los planes de pago en la versión web y de escritorio. Funciona solo en el modo "Work" con razonamiento avanzado, genera audio estéreo en capas y se puede ajustar con nuevas instrucciones. No clona voces ni crea canciones con letra, cada clip lleva marca de agua y todavía no está disponible por API. ([Infobae][5])
 
-**METR probó si agentes internos de Anthropic podrían sabotear su propia supervisión sin ser detectados**
-Dos investigadores de METR trabajaron dentro de Anthropic del 8 de octubre al 11 de diciembre. Colaron 861 intentos simulados en el sistema de vigilancia real: los filtros automáticos bloquearon cerca del 15% y a los revisores humanos les llegó el 2%, sin que ninguno les pareciera especialmente sospechoso. El informe habla de capacidad y no describe ningún sabotaje ocurrido. METR conocía los puntos débiles y pudo ensayar contra copias de los monitores. ([Xataka][5])
+**Animando mundos: OpenAI muestra cómo los artistas usan sus modelos para crear animaciones totalmente editables**
+Con OpenAI Voyager, la empresa da acceso anticipado a compañías y organizaciones de investigación seleccionadas. Uno de los primeros modelos del programa es GPT‑Ada, que escribe código y usa herramientas 3D profesionales para crear personajes, escenarios y movimientos de cámara. Cada elemento se edita por separado, lo que permite cambiar decisiones creativas durante la producción. ([OpenAI][6])
 
-**OpenAI exige un "safety case" aprobado para cada trabajo de investigación que use inferencia**
-Desde el incidente de Hugging Face, la empresa pide estos documentos para las cargas de trabajo de investigación nuevas. Los usa para decidir si arranca o pausa un entrenamiento, evaluando alineamiento, contención y monitoreo. Control Room, su sistema central para rastrear cargas de trabajo de modelos, hace cumplir la exigencia de forma automática. ([OpenAI][6])
+**Anthropic prueba Resumable Messages: Claude puede retomar respuestas largas interrumpidas, pero cada reanudación se factura**
+La función, en beta en la API, permite continuar respuestas largas cortadas por el límite de salida, por un timeout del servidor o durante la ejecución de una herramienta del lado de Anthropic. La API devuelve un token de reanudación junto con las partes ya generadas, y el token vence a las 24 horas. Cada reanudación y cada reintento se facturan, lo que puede elevar el consumo. ([DiarioBitcoin][7])
 
-**ChatGPT for Financial Services se actualiza con GPT-6.3 Astra**
-La actualización suma Company Screeners para filtrar empresas según criterios de inversión y una búsqueda financiera más precisa. También incorpora estimaciones de consenso de LSEG y datos de empresas privadas de Grata Intelligence. OpenAI dice que entrenó el modelo para usar mejor las herramientas de búsqueda financiera y que trabajó con instituciones como BBVA, Evercore, Millennium, Cantor Fitzgerald y a16z. ([OpenAI][7])
-
-**Google lanza Antigravity como app para Android y iPhone**
-Permite iniciar agentes de forma remota, revisar el plan de trabajo que proponen, ver qué cambios hacen y responder cuando piden una confirmación o un dato. Se conecta con la versión de computadora de Antigravity. Por ahora no está disponible en el Espacio Económico Europeo, el Reino Unido ni Suiza. ([Infobae][8])
+**Los términos del Exploration Grant Program de Anthropic eximen a la empresa de reclamos por ideas similares**
+Las propuestas no son confidenciales: pueden ser revisadas por investigadores, evaluadores externos y Claude, incluso si traen datos inéditos. Anthropic puede investigar por su cuenta ideas parecidas y los solicitantes renuncian a reclamar por esas coincidencias. Los términos no indican que la empresa reclame la propiedad de los resultados, y las instituciones conservan sus datos, hallazgos e inventos. ([DiarioBitcoin][8])
 
 ---
 Links:
 
-[1]: https://www.esvision.es/y-si-esta-navidad-regalas-un-truco-que-puede-hacer-la-vida-mas-facil-a-otra-persona/
-[2]: https://bioengineer.org/saliva-microbiome-patterns-linked-to-anti-vegf-response-in-pilot-study/
-[3]: https://www.cadenanueve.com/2026/12/22/presentaron-en-rosario-one-vision-una-aplicacion-gratuita-de-inteligencia-artificial-para-personas-con-discapacidad-visual/
-[4]: https://www.religiondigital.org/educacion/loyola-herramienta-ia-investigacion-melanoma_1_1477168.html
-[5]: https://www.xataka.com/robotica-e-ia/dos-investigadores-han-buscado-grietas-agentes-ia-anthropic-han-encontrado-al-empleado-todas-llaves-oficina
-[6]: https://openai.com/index/openai-safety-cases-update
-[7]: https://openai.com/index/chatgpt-financial-services-updates
-[8]: https://www.infobae.com/tecno/2026/12/23/google-antigravity-el-equipo-de-asistentes-virtuales-que-construyen-aplicaciones-o-paginas-web-por-ti/
+[1]: https://www.infotecnovision.com/muse-de-meta-cuatro-testimonios-sobre-inteligencia-artificial-accesibilidad-y-autonomia-personal-facilitados-por-este-agente/
+[2]: https://bioengineer.org/oct-atrophy-alone-cannot-identify-amd-review-finds/
+[3]: https://communityimpact.com/sponsored/dr-matt-rostami-brings-advanced-macular-degeneration-treatment-personalized-care-to-dallas-fort-worth/
+[4]: https://openai.com/index/surprising-agent-behavior-in-eim1
+[5]: https://www.infobae.com/tecno/2026/12/24/chatgpt-ya-genera-efectos-de-sonido-musica-instrumental-y-voces-sinteticas-a-partir-de-texto/
+[6]: https://openai.com/index/animating-worlds
+[7]: https://www.diariobitcoin.com/tecnologia/anthropic-permite-reanudar-respuestas-interrumpidas-de-claude-pero-cada-intento-se-factura/
+[8]: https://www.diariobitcoin.com/tecnologia/anthropic-pide-a-postulantes-de-sus-subvenciones-renunciar-a-reclamos-por-investigaciones-similares/
