@@ -412,3 +412,8 @@
 2026-12-24	https://openai.com/index/animating-worlds
 2026-12-24	https://www.diariobitcoin.com/tecnologia/anthropic-permite-reanudar-respuestas-interrumpidas-de-claude-pero-cada-intento-se-factura/
 2026-12-24	https://www.diariobitcoin.com/tecnologia/anthropic-pide-a-postulantes-de-sus-subvenciones-renunciar-a-reclamos-por-investigaciones-similares/
+2026-12-24	https://www.infobae.com/tecno/2026/12/23/claude-ya-puede-guardar-tus-contrasenas-e-iniciar-sesion-por-ti-que-riesgos-reconoce-anthropic/
+2026-12-24	https://www.infobae.com/tecno/2026/12/24/hackers-atacan-con-ia-servidores-de-impresion-papercut-la-empresa-pide-desconectarlos-de-internet/
+2026-12-24	https://www.xataka.com/otros-dispositivos/paises-bajos-prohibe-gafas-inteligentes-meta-vulnerar-privacidad
+2026-12-24	https://www.infobae.com/tecno/2026/12/24/prohiben-las-gafas-inteligentes-de-meta-por-dudas-sobre-privacidad/
+2026-12-24	https://openai.com/index/opening-an-openai-office-in-canada

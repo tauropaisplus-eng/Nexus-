@@ -326,3 +326,7 @@
 2026-12-24	Animando mundos: OpenAI muestra cómo los artistas usan sus modelos para crear animaciones totalmente editables
 2026-12-24	Anthropic prueba Resumable Messages: Claude puede retomar respuestas largas interrumpidas, pero cada reanudación se factura
 2026-12-24	Los términos del Exploration Grant Program de Anthropic eximen a la empresa de reclamos por ideas similares
+2026-12-24	Claude puede guardar credenciales e iniciar sesión en sitios web por el usuario
+2026-12-24	PaperCut advierte que atacantes usan IA contra sus servidores de impresión y pide desconectarlos de internet
+2026-12-24	Un tribunal de Ámsterdam prohíbe vender las gafas inteligentes de Meta y usar grabaciones de residentes para entrenar IA
+2026-12-24	OpenAI abre una oficina en Toronto y contratará personal localmente

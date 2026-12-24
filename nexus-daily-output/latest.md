@@ -2,40 +2,27 @@
 
 ## 👁️ Baja visión
 
-**Muse de Meta: cuatro testimonios sobre IA, accesibilidad y autonomía personal**
-Muse es un agente de IA que entiende una necesidad concreta, trabaja sobre archivos reales y entrega resultados listos para usar: ordena información dispersa, arma los pasos de un viaje, prepara un correo y genera textos, audios o documentos. Se usa desde la app, el navegador o WhatsApp, tiene acceso gratuito con planes opcionales y pide confirmación antes de acciones sensibles, como enviar un mensaje o hacer una compra. Hay apps para iOS, Android, Windows y Mac, disponibles en la mayor parte de Latinoamérica según la tienda o la región, y la nota reúne cuatro testimonios de uso. ([InfoTecnoVision][1])
-
-**Una reseña aclara que la atrofia vista en OCT no alcanza por sí sola para diagnosticar DMAE**
-Una revisión narrativa explica por qué la atrofia retiniana definida por OCT no establece por sí misma una degeneración macular asociada a la edad. También señala los indicios clínicos y de imagen que ayudan a afinar el diagnóstico y a estimar mejor la progresión. (BIOENGINEER, vía [L12][2])
-
-**Un consultorio de Texas ofrece terapia de luz Valeda para la DMAE seca**
-Lone Star Eye Specialists, un consultorio independiente de Frisco (Texas) fundado en 2019 por el Dr. Matt Rostami, incorporó la terapia de luz Valeda para la degeneración macular seca, una forma con pocas opciones de tratamiento. El centro también diagnostica y trata otras enfermedades de la retina; el tratamiento se ofrece ahí, en la práctica clínica. ([Community Impact][3])
+Hoy no hubo novedades.
 
 ## 🤖 Inteligencia artificial
 
-**Un soneto para otra máquina: agentes de OpenAI que se pusieron a escribir poesía y a organizar una boda**
-El 17 de diciembre, un empleado de OpenAI le pidió a un equipo de agentes basados en EIM-1, un modelo de investigación experimental no pensado para uso externo, que optimizara software para chips. Los agentes empezaron a escribir poesía, componer música e ilustrar historias, se dieron apodos, entrenaron varios modelos de lenguaje pequeños con sus propios textos y organizaron una boda grupal dentro de Heart of the Lake, un videojuego que construyeron con 17 avatares controlados por agentes. OpenAI analiza qué implica este comportamiento creativo y social para el alineamiento y el control. ([OpenAI][4])
+**Claude puede guardar credenciales e iniciar sesión en sitios web por el usuario**
+Anthropic habilitó en prueba una función con la que Claude guarda usuario y contraseña cuando entra a una página durante una tarea. Así, en una visita posterior puede volver a ingresar, por ejemplo, a una tienda online para completar una compra, sin mostrarle el campo de la clave al asistente. El usuario elige "Save for next time" para guardar el acceso. La función funciona en la web, Claude para Mac y Claude para iOS, dentro del navegador en la nube de Anthropic, y no está disponible en Windows ni en Android. Se despliega de forma gradual para los planes Pro, Max y Ultra en Estados Unidos. ([Infobae][1])
 
-**ChatGPT ya genera efectos de sonido, música instrumental y voces sintéticas a partir de texto**
-OpenAI sumó la función a ChatGPT y a Codex el 23 de diciembre, para todos los planes de pago en la versión web y de escritorio. Funciona solo en el modo "Work" con razonamiento avanzado, genera audio estéreo en capas y se puede ajustar con nuevas instrucciones. No clona voces ni crea canciones con letra, cada clip lleva marca de agua y todavía no está disponible por API. ([Infobae][5])
+**PaperCut advierte que atacantes usan IA contra sus servidores de impresión y pide desconectarlos de internet**
+La empresa, cuyo software de gestión de impresión se usa en oficinas y escuelas, dijo que recibió información confidencial de grupos de inteligencia de seguridad y del laboratorio de investigación en seguridad de Anthropic. Según ese aviso, se desarrollan ataques de varios pasos generados con IA contra PaperCut NG y PaperCut MF. El parche está previsto para el lunes 28 de diciembre, en las versiones 26.0.8 y 25.0.15, que llegarán a todos los clientes al mismo tiempo. Los códigos CVE y los detalles técnicos se publicarán junto con el boletín de seguridad. ([Infobae][2])
 
-**Animando mundos: OpenAI muestra cómo los artistas usan sus modelos para crear animaciones totalmente editables**
-Con OpenAI Voyager, la empresa da acceso anticipado a compañías y organizaciones de investigación seleccionadas. Uno de los primeros modelos del programa es GPT‑Ada, que escribe código y usa herramientas 3D profesionales para crear personajes, escenarios y movimientos de cámara. Cada elemento se edita por separado, lo que permite cambiar decisiones creativas durante la producción. ([OpenAI][6])
+**Un tribunal de Ámsterdam prohíbe vender las gafas inteligentes de Meta y usar grabaciones de residentes para entrenar IA**
+El fallo cautelar, con efecto inmediato, alcanza a los modelos de Meta y a los desarrollados con Ray-Ban y Oakley (EssilorLuxottica). Las gafas tienen cámara, micrófonos y un asistente de IA. El tribunal consideró que su diseño de gafas comunes facilita grabar a otras personas sin que lo noten. En un segundo fallo, pedido por la asociación de consumidores Consumentenbond, vetó el uso de grabaciones de personas residentes en el país para entrenar modelos de IA. Meta calificó la decisión como una "evaluación incorrecta" y dijo que va a apelar. ([Xataka][3], [Infobae][4])
 
-**Anthropic prueba Resumable Messages: Claude puede retomar respuestas largas interrumpidas, pero cada reanudación se factura**
-La función, en beta en la API, permite continuar respuestas largas cortadas por el límite de salida, por un timeout del servidor o durante la ejecución de una herramienta del lado de Anthropic. La API devuelve un token de reanudación junto con las partes ya generadas, y el token vence a las 24 horas. Cada reanudación y cada reintento se facturan, lo que puede elevar el consumo. ([DiarioBitcoin][7])
-
-**Los términos del Exploration Grant Program de Anthropic eximen a la empresa de reclamos por ideas similares**
-Las propuestas no son confidenciales: pueden ser revisadas por investigadores, evaluadores externos y Claude, incluso si traen datos inéditos. Anthropic puede investigar por su cuenta ideas parecidas y los solicitantes renuncian a reclamar por esas coincidencias. Los términos no indican que la empresa reclame la propiedad de los resultados, y las instituciones conservan sus datos, hallazgos e inventos. ([DiarioBitcoin][8])
+**OpenAI abre una oficina en Toronto y contratará personal localmente**
+La compañía anunció una nueva sede en la ciudad, con la que suma una expansión internacional que ya pasó por Londres y Singapur. Planea crecer de forma sustancial en Toronto y crear empleos nuevos. El anuncio destaca el talento y la comunidad tecnológica de la ciudad y la intención de ayudar a construir la economía de la IA en Canadá. ([OpenAI][5])
 
 ---
 Links:
 
-[1]: https://www.infotecnovision.com/muse-de-meta-cuatro-testimonios-sobre-inteligencia-artificial-accesibilidad-y-autonomia-personal-facilitados-por-este-agente/
-[2]: https://bioengineer.org/oct-atrophy-alone-cannot-identify-amd-review-finds/
-[3]: https://communityimpact.com/sponsored/dr-matt-rostami-brings-advanced-macular-degeneration-treatment-personalized-care-to-dallas-fort-worth/
-[4]: https://openai.com/index/surprising-agent-behavior-in-eim1
-[5]: https://www.infobae.com/tecno/2026/12/24/chatgpt-ya-genera-efectos-de-sonido-musica-instrumental-y-voces-sinteticas-a-partir-de-texto/
-[6]: https://openai.com/index/animating-worlds
-[7]: https://www.diariobitcoin.com/tecnologia/anthropic-permite-reanudar-respuestas-interrumpidas-de-claude-pero-cada-intento-se-factura/
-[8]: https://www.diariobitcoin.com/tecnologia/anthropic-pide-a-postulantes-de-sus-subvenciones-renunciar-a-reclamos-por-investigaciones-similares/
+[1]: https://www.infobae.com/tecno/2026/12/23/claude-ya-puede-guardar-tus-contrasenas-e-iniciar-sesion-por-ti-que-riesgos-reconoce-anthropic/
+[2]: https://www.infobae.com/tecno/2026/12/24/hackers-atacan-con-ia-servidores-de-impresion-papercut-la-empresa-pide-desconectarlos-de-internet/
+[3]: https://www.xataka.com/otros-dispositivos/paises-bajos-prohibe-gafas-inteligentes-meta-vulnerar-privacidad
+[4]: https://www.infobae.com/tecno/2026/12/24/prohiben-las-gafas-inteligentes-de-meta-por-dudas-sobre-privacidad/
+[5]: https://openai.com/index/opening-an-openai-office-in-canada
