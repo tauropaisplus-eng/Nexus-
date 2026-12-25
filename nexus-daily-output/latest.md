@@ -1,28 +1,30 @@
-# NEXUS Daily - 2026-12-24
+# NEXUS Daily - 2026-12-25
 
 ## 👁️ Baja visión
 
-Hoy no hubo novedades.
+**Una terapia optogenética mejora la visión en retinosis pigmentaria avanzada, pero con riesgos**
+Un estudio dirigido por Botond Roska, del Institute of Molecular and Clinical Ophthalmology Basel, entrega un gen derivado de algas a células nerviosas del ojo. Algunos pacientes con retinosis pigmentaria avanzada lograron detectar luz y objetos, pero todavía no pueden leer ni reconocer caras. La nota también advierte sobre los riesgos del tratamiento. ([The Epoch Times][1])
+
+**La terapia génica AAVB-081 mejora la agudeza visual en algunos pacientes con síndrome de Usher tipo 1B**
+En el ensayo LUCE-1, 7 de 12 pacientes ganaron al menos 5 letras de mejor agudeza visual corregida (BCVA). No se informaron resultados de eficacia con la dosis alta ni datos del ojo contralateral. ([Ophthalmology Times][2])
 
 ## 🤖 Inteligencia artificial
 
-**Claude puede guardar credenciales e iniciar sesión en sitios web por el usuario**
-Anthropic habilitó en prueba una función con la que Claude guarda usuario y contraseña cuando entra a una página durante una tarea. Así, en una visita posterior puede volver a ingresar, por ejemplo, a una tienda online para completar una compra, sin mostrarle el campo de la clave al asistente. El usuario elige "Save for next time" para guardar el acceso. La función funciona en la web, Claude para Mac y Claude para iOS, dentro del navegador en la nube de Anthropic, y no está disponible en Windows ni en Android. Se despliega de forma gradual para los planes Pro, Max y Ultra en Estados Unidos. ([Infobae][1])
+**Claude Opus 5.6 rechaza consultas legítimas de matemática por sus filtros de criptoanálisis**
+Anthropic lanzó Opus 5.6 y Sonnet 5.6 con salvaguardas para reducir riesgos de criptoanálisis, al mismo precio por token que la generación 5.5. Matemáticos reportan rechazos en teoría de números y geometría. Anthropic reconoce posibles falsos positivos y promete ajustar los filtros, sin fecha, aunque aclaró que empezó con restricciones conservadoras. ([DiarioBitcoin][3], [WWWhat's new][4])
 
-**PaperCut advierte que atacantes usan IA contra sus servidores de impresión y pide desconectarlos de internet**
-La empresa, cuyo software de gestión de impresión se usa en oficinas y escuelas, dijo que recibió información confidencial de grupos de inteligencia de seguridad y del laboratorio de investigación en seguridad de Anthropic. Según ese aviso, se desarrollan ataques de varios pasos generados con IA contra PaperCut NG y PaperCut MF. El parche está previsto para el lunes 28 de diciembre, en las versiones 26.0.8 y 25.0.15, que llegarán a todos los clientes al mismo tiempo. Los códigos CVE y los detalles técnicos se publicarán junto con el boletín de seguridad. ([Infobae][2])
+**Las acciones de Anthropic marcan un nuevo máximo histórico**
+El avance fue impulsado por la cobertura favorable de los analistas y por el lanzamiento de Claude Opus 5.6 y Sonnet 5.6. La compañía se había incorporado al Nasdaq-100 a comienzos de esta semana. ([Forbes Argentina][5])
 
-**Un tribunal de Ámsterdam prohíbe vender las gafas inteligentes de Meta y usar grabaciones de residentes para entrenar IA**
-El fallo cautelar, con efecto inmediato, alcanza a los modelos de Meta y a los desarrollados con Ray-Ban y Oakley (EssilorLuxottica). Las gafas tienen cámara, micrófonos y un asistente de IA. El tribunal consideró que su diseño de gafas comunes facilita grabar a otras personas sin que lo noten. En un segundo fallo, pedido por la asociación de consumidores Consumentenbond, vetó el uso de grabaciones de personas residentes en el país para entrenar modelos de IA. Meta calificó la decisión como una "evaluación incorrecta" y dijo que va a apelar. ([Xataka][3], [Infobae][4])
-
-**OpenAI abre una oficina en Toronto y contratará personal localmente**
-La compañía anunció una nueva sede en la ciudad, con la que suma una expansión internacional que ya pasó por Londres y Singapur. Planea crecer de forma sustancial en Toronto y crear empleos nuevos. El anuncio destaca el talento y la comunidad tecnológica de la ciudad y la intención de ayudar a construir la economía de la IA en Canadá. ([OpenAI][5])
+**Un funcionario de Nueva York advierte que "lo peor está por venir" tras ciberataques con IA**
+El contralor Mark Levine atribuyó a herramientas de IA cada vez más potentes al menos cuatro ataques contra instituciones municipales y sus proveedores en las últimas semanas. Una biblioteca estuvo casi tres semanas sin sistemas y quedaron expuestos los datos médicos de unos 4.000 jubilados. Levine pidió reforzar las defensas con urgencia. ([Infobae][6])
 
 ---
 Links:
 
-[1]: https://www.infobae.com/tecno/2026/12/23/claude-ya-puede-guardar-tus-contrasenas-e-iniciar-sesion-por-ti-que-riesgos-reconoce-anthropic/
-[2]: https://www.infobae.com/tecno/2026/12/24/hackers-atacan-con-ia-servidores-de-impresion-papercut-la-empresa-pide-desconectarlos-de-internet/
-[3]: https://www.xataka.com/otros-dispositivos/paises-bajos-prohibe-gafas-inteligentes-meta-vulnerar-privacidad
-[4]: https://www.infobae.com/tecno/2026/12/24/prohiben-las-gafas-inteligentes-de-meta-por-dudas-sobre-privacidad/
-[5]: https://openai.com/index/opening-an-openai-office-in-canada
+[1]: https://www.theepochtimes.com/health/a-new-gene-therapy-improves-vision-but-comes-with-risks-6138014
+[2]: https://www.ophthalmologytimes.com/view/aavb-081-gene-therapy-acuity-gains-usher-syndrome-type-1b
+[3]: https://www.diariobitcoin.com/tecnologia/claude-restringe-las-matematicas-y-alarma-a-investigadores-por-el-alcance-de-sus-filtros/
+[4]: https://wwwhatsnew.com/2026/12/25/anthropic-claude-opus-5-6-sonnet-5-6-precio-salvaguardas-bloqueos/
+[5]: https://www.forbesargentina.com/inteligencia-artificial/anthropic-alcanza-su-maximo-historico-medio-cobertura-alcista-lanzamiento-claude-opus-56-sonnet-56-n105209
+[6]: https://www.infobae.com/tecno/2026/12/25/un-funcionario-de-nueva-york-advirtio-que-lo-peor-esta-por-venir-tras-ciberataques-con-ia-a-hospitales-y-jubilados/

@@ -1,8 +1,3 @@
-2026-11-09	https://ecosistemastartup.com/anthropic-soporte-y-documentos-lideran-el-uso-de-claude/
-2026-11-09	https://www.ambito.com/tecnologia/anthropic-acordo-una-operacion-us3400-millones-garantizar-energia-sus-centros-datos-n6342934
-2026-11-09	https://www.infobae.com/tecno/2026/11/09/google-presento-un-chip-de-ia-que-protege-los-datos-confidenciales-mientras-se-procesan/
-2026-11-09	https://huggingface.co/blog/amazon/higher-order-pruning-experts
-2026-11-09	https://huggingface.co/blog/nvidia/nemotron-personas-finance-japan
 2026-11-10	https://www.diariobitcoin.com/tecnologia/anthropic-lanza-claude-fable-5-2-y-mythos-5-2-antes-de-su-posible-opi/
 2026-11-10	https://www.ellitoral.com/internacionales/anthropic-wallstreet-opi-inteligenciaartificial-claude_0_Ij0HNOK1bh.html
 2026-11-10	https://deepmind.google/blog/gemini-4-carbon-is-now-available/
@@ -417,3 +412,9 @@
 2026-12-24	https://www.xataka.com/otros-dispositivos/paises-bajos-prohibe-gafas-inteligentes-meta-vulnerar-privacidad
 2026-12-24	https://www.infobae.com/tecno/2026/12/24/prohiben-las-gafas-inteligentes-de-meta-por-dudas-sobre-privacidad/
 2026-12-24	https://openai.com/index/opening-an-openai-office-in-canada
+2026-12-25	https://www.theepochtimes.com/health/a-new-gene-therapy-improves-vision-but-comes-with-risks-6138014
+2026-12-25	https://www.ophthalmologytimes.com/view/aavb-081-gene-therapy-acuity-gains-usher-syndrome-type-1b
+2026-12-25	https://www.diariobitcoin.com/tecnologia/claude-restringe-las-matematicas-y-alarma-a-investigadores-por-el-alcance-de-sus-filtros/
+2026-12-25	https://wwwhatsnew.com/2026/12/25/anthropic-claude-opus-5-6-sonnet-5-6-precio-salvaguardas-bloqueos/
+2026-12-25	https://www.forbesargentina.com/inteligencia-artificial/anthropic-alcanza-su-maximo-historico-medio-cobertura-alcista-lanzamiento-claude-opus-56-sonnet-56-n105209
+2026-12-25	https://www.infobae.com/tecno/2026/12/25/un-funcionario-de-nueva-york-advirtio-que-lo-peor-esta-por-venir-tras-ciberataques-con-ia-a-hospitales-y-jubilados/

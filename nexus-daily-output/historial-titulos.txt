@@ -1,8 +1,3 @@
-2026-11-09	Soporte y documentos lideran el uso de Claude
-2026-11-09	Anthropic cierra un acuerdo por u$s3.400 millones para asegurar energía de sus centros de datos
-2026-11-09	Google presenta un chip de IA que protege los datos confidenciales mientras se procesan
-2026-11-09	HOPE: poda de expertos de orden superior en modelos Mixture-of-Experts
-2026-11-09	Nemotron-Personas-Finance-Japan
 2026-11-10	Anthropic lanza Claude Fable 5.2 y Mythos 5.2 antes de su posible OPI
 2026-11-10	La inteligencia artificial llega a Wall Street: Anthropic busca una valoración de US$ 1,4 billones
 2026-11-10	Gemini 4 Carbon ya está disponible
@@ -330,3 +325,8 @@
 2026-12-24	PaperCut advierte que atacantes usan IA contra sus servidores de impresión y pide desconectarlos de internet
 2026-12-24	Un tribunal de Ámsterdam prohíbe vender las gafas inteligentes de Meta y usar grabaciones de residentes para entrenar IA
 2026-12-24	OpenAI abre una oficina en Toronto y contratará personal localmente
+2026-12-25	Una terapia optogenética mejora la visión en retinosis pigmentaria avanzada, pero con riesgos
+2026-12-25	La terapia génica AAVB-081 mejora la agudeza visual en algunos pacientes con síndrome de Usher tipo 1B
+2026-12-25	Claude Opus 5.6 rechaza consultas legítimas de matemática por sus filtros de criptoanálisis
+2026-12-25	Las acciones de Anthropic marcan un nuevo máximo histórico
+2026-12-25	Un funcionario de Nueva York advierte que "lo peor está por venir" tras ciberataques con IA
