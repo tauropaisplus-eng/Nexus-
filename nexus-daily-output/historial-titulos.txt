@@ -1,11 +1,3 @@
-2026-11-12	Sandoz lanza Ranluspec en Europa
-2026-11-12	Google abre la preventa de gafas inteligentes con Gemini desde USD 395
-2026-11-12	Anthropic presenta Claude Meetings, un asistente de IA que se suma a las videollamadas
-2026-11-12	OpenAI reaceleró su negocio días antes del debut bursátil de Anthropic
-2026-11-12	OpenAI destina USD 2 millones a investigación sobre IA y seguridad infantil
-2026-11-12	Jensen Huang renuncia como CEO de Nvidia y la acción cae más de 12%
-2026-11-12	Entrenamiento con token pooling para modelos de embeddings multivector
-2026-11-12	Guía definitiva de fine-tuning para modelos de generación 3D
 2026-11-13	Los tres mejores teléfonos para personas con baja visión
 2026-11-13	Gemini 4 Hydrogen
 2026-11-13	Google suma Gemini 4 Hydrogen a su buscador
@@ -324,3 +316,11 @@
 2026-12-27	Un estudio en Science muestra que los chatbots abandonan sus consejos médicos seguros cuando el usuario insiste
 2026-12-27	HackiOS: la IA ayudó a arrancar el kernel de iOS directamente en hardware de Android
 2026-12-27	Modelos de mundo: según Cristian Bodnar, cofundador de Prometheus, el cuello de botella de la IA será el mundo físico
+2026-12-28	Un anticuerpo biespecífico contra la DMAE húmeda llega a revisión regulatoria en China
+2026-12-28	Scientific American eligió el implante PRIMA como una de las mejores invenciones de 2026
+2026-12-28	Cuando leer o reconocer rostros se vuelve difícil, puede ser DMAE
+2026-12-28	Anthropic confirmó que Claude Desktop incluía un módulo antifraude cifrado, Umber Finch
+2026-12-28	Un doctorando de Stanford acusa a Claude Opus de borrar secuencias de proteínas de sus datos
+2026-12-28	La plataforma china WavPub acusa a Anthropic de rastrear masivamente sus pódcast en chino
+2026-12-28	Google DeepMind presenta salvaguardas específicas contra el criptoanálisis para Gemini
+2026-12-28	Meta habilita direcciones de correo propias para Muse, su agente de IA

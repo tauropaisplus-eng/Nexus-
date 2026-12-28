@@ -1,5 +1,15 @@
-Novedades de retina y baja visión - 27/12/2026
+Novedades de retina y baja visión - 28/12/2026
 
-Hoy no hubo novedades.
+Un anticuerpo biespecífico contra la DMAE húmeda llega a revisión regulatoria en China: Innovent Biologics anunció que el regulador chino (NMPA) aceptó para revisión la solicitud de aprobación de efdamrofusp alfa (IBI302), una proteína de fusión que bloquea VEGF y complemento, para la degeneración macular húmeda. En el estudio de fase 3 STAR, con participantes chinos, la mejor agudeza visual corregida fue no inferior a la de aflibercept 2 mg en las semanas 44, 48 y 52, con dosis cada 16 semanas. La empresa destaca un posible menor riesgo de atrofia macular frente a los anti-VEGF de un solo blanco. Está en revisión, no aprobado. (Vietnam Investment Review, MarketScreener)
+
+Scientific American eligió el implante PRIMA como una de las mejores invenciones de 2026: es un implante en la retina para la degeneración macular que busca devolver parte de la visión perdida. Está aprobado en Europa desde julio y Science Corporation trabaja para obtener la aprobación de la FDA. Los dos fármacos aprobados por la FDA en 2023 frenan el avance, pero no restauran la visión. (Scientific American)
+
+Estudios en marcha:
+- pegcetacoplan (Syfovre®), atrofia geográfica por degeneración macular asociada a la edad (DMAE), fase 3, Apellis Pharmaceuticals, NCT08006674
+- HX9428 oral, DMAE neovascular, fase 2, Fujian Haixi Pharmaceuticals, NCT08014240
+- SCAI-005 colirio, DMAE neovascular, fase 2, SCAI Therapeutics, NCT07607561
+- RGX-314, edema macular diabético, fase 2, Sierra Eye Associates, NCT06942520
+- BI 1584862, atrofia geográfica por DMAE, fase 2, Boehringer Ingelheim, NCT06769048
+- SAR446597, atrofia geográfica por DMAE, fase 1/2, Sanofi, NCT07215234
 
 Claude
