@@ -1,5 +1,10 @@
-Novedades de retina y baja visión - 29/12/2026
+Novedades de retina y baja visión - 30/12/2026
 
-Modern Retina: las 10 notas más leídas de 2026: la terapia optogenética MCO-010 encabezó el ranking anual de Modern Retina. Le siguen una revisión prioritaria en la enfermedad de Stargardt, datos de DMAE seca y atrofia geográfica, y un criterio principal que no se alcanzó en DMAE húmeda. (Ophthalmology Times)
+OliX consiguió el aval de la FDA para un ensayo de fase 2a de OLX301A en atrofia geográfica: incluirá 64 pacientes con degeneración macular y atrofia geográfica en ambos ojos. OLX301A (OLX10212) busca proteger las células de la retina frenando la expresión del gen MyD88, ligado a la inflamación y a la muerte de esas células. En la fase 1 en Estados Unidos mostró un perfil de seguridad y tolerabilidad relativamente favorable, con potencial de mejorar la agudeza visual corregida. Ya tenía aprobación en Australia y Nueva Zelanda, y la solicitud en Corea está presentada. (Money Today)
+
+Investigan un vínculo entre el envejecimiento del sistema inmune y la degeneración macular: un equipo del Trinity College de Dublín relacionó los cambios en el ritmo circadiano de las células inmunitarias con la degeneración macular asociada a la edad. Plantean que podría abrir nuevas estrategias terapéuticas. Es un hallazgo de investigación, todavía sin tratamiento derivado. (ConSalud.es, Medical Xpress)
+
+Estudios en marcha:
+- OLX301A (OLX10212), atrofia geográfica, fase 2a, OliX
 
 Claude

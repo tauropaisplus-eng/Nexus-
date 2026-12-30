@@ -1,27 +1,29 @@
-# NEXUS Daily - 2026-12-29
+# NEXUS Daily - 2026-12-30
 
 ## 👁️ Baja visión
 
-**Modern Retina: las 10 notas más leídas de 2026**
-La terapia optogenética MCO-010 encabezó el ranking anual de Modern Retina. Después aparecen una revisión prioritaria en la enfermedad de Stargardt, datos de DMAE seca y atrofia geográfica, y un criterio principal que no se alcanzó en DMAE húmeda. ([Ophthalmology Times][1])
+**Investigan un vínculo entre el envejecimiento del sistema inmune y la degeneración macular**
+Un equipo del Trinity College de Dublín relacionó los cambios en el ritmo circadiano de las células inmunitarias con la degeneración macular asociada a la edad. Los investigadores plantean que esto podría abrir nuevas estrategias terapéuticas. Es un hallazgo de investigación, todavía sin tratamiento derivado. ([ConSalud.es][1], [Medical Xpress][2])
+
+**OliX consiguió el aval de la FDA para un ensayo de fase 2a de OLX301A en atrofia geográfica**
+El ensayo incluirá 64 pacientes con degeneración macular y atrofia geográfica en ambos ojos. OLX301A (OLX10212) busca proteger las células de la retina frenando la expresión del gen MyD88, ligado a la inflamación y a la muerte de esas células. En la fase 1 en Estados Unidos mostró un perfil de seguridad y tolerabilidad relativamente favorable, con potencial de mejorar la agudeza visual corregida. Ya tenía aprobación en Australia y Nueva Zelanda, y la solicitud en Corea está presentada. ([Money Today][3])
 
 ## 🤖 Inteligencia artificial
 
-**Anthropic desactiva y elimina el módulo antifraude de Claude Desktop**
-Anthropic apagó y borró el código de Umber Finch, una prueba antifraude que inspeccionó los equipos de menos del 10% de las cuentas Free, Pro, Max y Ultra. Buscaba detectar granjas de cuentas y reventa de acceso. Un análisis sin conexión mostró 153 consultas nativas al sistema y un informe de 136 campos. Addy Osmani, de Claude Code, dijo el 28 de diciembre que pidió retirarla por excesiva y que no leía los chats. ([ecosistemastartup][2], [Unite.AI][3], [Infobae][4])
+**Anthropic admite que el código de rastreo de Claude Desktop era más amplio de lo necesario, y usuarios cancelan suscripciones**
+Anthropic probó durante doce días en la aplicación de escritorio una herramienta oculta (Umber Finch) que revisaba configuraciones de seguridad del equipo, como bloqueo de pantalla, cifrado de discos y antivirus de Windows. La empresa dice que era para detectar abusos, como la reventa de acceso o la creación masiva de cuentas falsas, y que no se recolectaron chats, documentos ni texto tecleado. Reconoció que el código habría permitido acceder a más datos de los que se recogieron y recomendó actualizar la aplicación. Parte de los usuarios canceló su cuenta, pero las acciones de la compañía casi no se movieron. ([Xataka][4], [Todo Noticias][5], [Diario Norte][6], [Forbes México][7])
 
-**EleutherAI evalúa dejar Claude por los nuevos límites de Anthropic**
-El grupo de investigación en seguridad de IA planea probar una suscripción a Gemini el mes próximo, apenas dos meses después de contratar Claude para toda la organización. La decisión responde a las nuevas restricciones de Claude en tareas de investigación sobre preentrenamiento. El caso lo informó The Next Web a partir de un reporte de The Information. ([DiarioBitcoin][5])
-
-**Satya Nadella duda de que la IA haga que la gente viva mejor**
-El CEO de Microsoft publicó en X un ensayo que compara la IA con el Renacimiento. Dice que su visión "cambia día a día" y que las leyes de escalado le parecen una fuente de "superpoderes", pero que no da por hecho que ese avance se traduzca en bienestar. ([Xataka][6])
+**Unsloth permite correr Qwen4, de 35.000 millones de parámetros, en una computadora con 16 GB de RAM**
+La optimización hace posible ejecutar el modelo de forma local, sin conexión a internet ni suscripciones. Los documentos privados se pueden analizar sin subirlos a servidores externos. Ya está disponible para instalar en equipos hogareños con esa memoria. ([Infobae][8])
 
 ---
 Links:
 
-[1]: https://www.ophthalmologytimes.com/view/modern-retina-top-10-most-read-stories-2026
-[2]: https://ecosistemastartup.com/anthropic-elimina-el-test-de-fraude-de-claude-desktop/
-[3]: https://www.unite.ai/es/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous/
-[4]: https://www.infobae.com/tecno/2026/12/28/si-instalaste-claude-desktop-revisa-tu-pc-ahora-tenia-un-modulo-oculto-que-revisaba-equipos/
-[5]: https://www.diariobitcoin.com/tecnologia/eleutherai-evalua-dejar-claude-por-los-nuevos-limites-de-anthropic/
-[6]: https://www.xataka.com/empresas-y-economia/satya-nadella-ceo-microsoft-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor
+[1]: https://www.consalud.es/pacientes/pacientes-avances/la-degeneracion-macular-podria-tener-su-origen-tambien-fuera-del-ojo-el-papel-del-sistema-inmunitario.html
+[2]: https://medicalxpress.com/news/2026-12-age-macular-degeneration-linked-broader.html
+[3]: https://www.mt.co.kr/en/thebio/2026/12/29/2026122916322725844
+[4]: https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio
+[5]: https://tn.com.ar/tecno/novedades/2026/12/29/atencion-si-instalaste-claude-en-tu-computadora-una-funcion-oculta-recopilaba-datos-de-tu-equipo/
+[6]: https://www.diarionorte.com/339142-usuarios-de-claude-cancelan-sus-cuentas-por-un-rastreo-oculto-pero-los-inversores-de-anthropic-no-venden
+[7]: https://forbes.com.mx/anthropic-desactiva-herramienta-de-rastreo-de-claude-tras-cancelaciones-de-suscripciones/
+[8]: https://www.infobae.com/tecno/2026/12/30/una-computadora-puede-ejecutar-ia-avanzada-sin-depender-de-internet-solo-necesita-16-gb-de-ram/
