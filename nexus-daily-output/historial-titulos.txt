@@ -1,7 +1,3 @@
-2026-11-15	Todo lo que hay que saber sobre la degeneración macular
-2026-11-15	IA para detectar lesiones de la diabetes en la retina, con resultados en 11 minutos
-2026-11-15	Anthropic advierte que los viejos trucos de prompting frenan a Claude Opus 5.5
-2026-11-15	XYBench
 2026-11-16	MacuMira recibe la marca CE para su tratamiento con microcorriente contra la DMAE seca
 2026-11-16	Anthropic fija para el 18 de noviembre el precio de su salida a bolsa y debuta el 19 en el Nasdaq
 2026-11-16	OpenAI muestra cómo GPT-6 Astra ayudó a avanzar hacia definir el Modelo Estándar en una red
@@ -301,3 +297,7 @@
 2026-12-30	OliX consiguió el aval de la FDA para un ensayo de fase 2a de OLX301A en atrofia geográfica
 2026-12-30	Anthropic admite que el código de rastreo de Claude Desktop era más amplio de lo necesario, y usuarios cancelan suscripciones
 2026-12-30	Unsloth permite correr Qwen4, de 35.000 millones de parámetros, en una computadora con 16 GB de RAM
+2026-12-31	SpaceX frenó proyectos en los que empleados usaban Claude para entrenar a Grok, y Musk dice que el corte lo ordenó él
+2026-12-31	Anthropic frustró varios intentos de ciberataque y Google confirmó el robo de código de dos de sus modelos Gemini
+2026-12-31	Mustafa Suleyman, CEO de Microsoft AI, publica 15 predicciones sobre IA para 2027
+2026-12-31	Apple quitó el interruptor único de Apple Intelligence en iOS 27: ahora cada función se apaga por separado

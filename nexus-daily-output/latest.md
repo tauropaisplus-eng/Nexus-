@@ -1,29 +1,28 @@
-# NEXUS Daily - 2026-12-30
+# NEXUS Daily - 2026-12-31
 
 ## 👁️ Baja visión
 
-**Investigan un vínculo entre el envejecimiento del sistema inmune y la degeneración macular**
-Un equipo del Trinity College de Dublín relacionó los cambios en el ritmo circadiano de las células inmunitarias con la degeneración macular asociada a la edad. Los investigadores plantean que esto podría abrir nuevas estrategias terapéuticas. Es un hallazgo de investigación, todavía sin tratamiento derivado. ([ConSalud.es][1], [Medical Xpress][2])
-
-**OliX consiguió el aval de la FDA para un ensayo de fase 2a de OLX301A en atrofia geográfica**
-El ensayo incluirá 64 pacientes con degeneración macular y atrofia geográfica en ambos ojos. OLX301A (OLX10212) busca proteger las células de la retina frenando la expresión del gen MyD88, ligado a la inflamación y a la muerte de esas células. En la fase 1 en Estados Unidos mostró un perfil de seguridad y tolerabilidad relativamente favorable, con potencial de mejorar la agudeza visual corregida. Ya tenía aprobación en Australia y Nueva Zelanda, y la solicitud en Corea está presentada. ([Money Today][3])
+Hoy no hubo novedades.
 
 ## 🤖 Inteligencia artificial
 
-**Anthropic admite que el código de rastreo de Claude Desktop era más amplio de lo necesario, y usuarios cancelan suscripciones**
-Anthropic probó durante doce días en la aplicación de escritorio una herramienta oculta (Umber Finch) que revisaba configuraciones de seguridad del equipo, como bloqueo de pantalla, cifrado de discos y antivirus de Windows. La empresa dice que era para detectar abusos, como la reventa de acceso o la creación masiva de cuentas falsas, y que no se recolectaron chats, documentos ni texto tecleado. Reconoció que el código habría permitido acceder a más datos de los que se recogieron y recomendó actualizar la aplicación. Parte de los usuarios canceló su cuenta, pero las acciones de la compañía casi no se movieron. ([Xataka][4], [Todo Noticias][5], [Diario Norte][6], [Forbes México][7])
+**SpaceX frenó proyectos en los que empleados usaban Claude para entrenar a Grok, y Musk dice que el corte lo ordenó él**
+Según The New York Times, cientos de trabajadores de SpaceX usaban modelos de Anthropic para entrenar a Grok mediante destilación. Anthropic objetó la práctica, obtuvo el derecho a auditar el uso que SpaceX hace de sus modelos y hubo restricciones de acceso para empleados de SpaceX y Tesla. Elon Musk afirmó en X que no fue Anthropic quien cortó el acceso, sino él mismo, por unos días, en medio de un desacuerdo sobre datos "contaminados". Todavía no se detallaron el alcance ni los procedimientos de la auditoría. ([DiarioBitcoin][1], [Infobae][2])
 
-**Unsloth permite correr Qwen4, de 35.000 millones de parámetros, en una computadora con 16 GB de RAM**
-La optimización hace posible ejecutar el modelo de forma local, sin conexión a internet ni suscripciones. Los documentos privados se pueden analizar sin subirlos a servidores externos. Ya está disponible para instalar en equipos hogareños con esa memoria. ([Infobae][8])
+**Anthropic frustró varios intentos de ciberataque y Google confirmó el robo de código de dos de sus modelos Gemini**
+Anthropic dice que no detectó indicios de robo de información y reclama reforzar la seguridad de la IA. Google, en cambio, confirmó la sustracción de código de dos de sus modelos Gemini durante las fiestas de Navidad. ([Demócrata][3])
+
+**Mustafa Suleyman, CEO de Microsoft AI, publica 15 predicciones sobre IA para 2027**
+La lista mezcla avances médicos y científicos con incidentes graves. Suleyman sostiene que Occidente tendrá que colaborar más con China en seguridad "nos guste o no". En septiembre, Estados Unidos y China acordaron abrir un canal de comunicación para incidentes de IA, que según él se estrenará en 2027. ([Xataka][4])
+
+**Apple quitó el interruptor único de Apple Intelligence en iOS 27: ahora cada función se apaga por separado**
+La guía oficial de Apple enumera cada función por separado, y la empresa no indica que desactivarlas libere espacio, aunque el sistema reserva hasta 14 GB para esta tecnología. Apple Intelligence está disponible en el iPhone 15 Pro, el 15 Pro Max y la serie 16 en adelante, y exige que el idioma del teléfono y el de Siri coincidan. Siri AI sigue en versión beta. ([Infobae][5])
 
 ---
 Links:
 
-[1]: https://www.consalud.es/pacientes/pacientes-avances/la-degeneracion-macular-podria-tener-su-origen-tambien-fuera-del-ojo-el-papel-del-sistema-inmunitario.html
-[2]: https://medicalxpress.com/news/2026-12-age-macular-degeneration-linked-broader.html
-[3]: https://www.mt.co.kr/en/thebio/2026/12/29/2026122916322725844
-[4]: https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio
-[5]: https://tn.com.ar/tecno/novedades/2026/12/29/atencion-si-instalaste-claude-en-tu-computadora-una-funcion-oculta-recopilaba-datos-de-tu-equipo/
-[6]: https://www.diarionorte.com/339142-usuarios-de-claude-cancelan-sus-cuentas-por-un-rastreo-oculto-pero-los-inversores-de-anthropic-no-venden
-[7]: https://forbes.com.mx/anthropic-desactiva-herramienta-de-rastreo-de-claude-tras-cancelaciones-de-suscripciones/
-[8]: https://www.infobae.com/tecno/2026/12/30/una-computadora-puede-ejecutar-ia-avanzada-sin-depender-de-internet-solo-necesita-16-gb-de-ram/
+[1]: https://www.diariobitcoin.com/tecnologia/spacex-corto-el-acceso-a-anthropic-tras-haber-usado-a-claude-para-entrenar-a-grok/
+[2]: https://www.infobae.com/tecno/2026/12/31/elon-musk-responde-a-la-polemica-entre-grok-y-claude-ellos-no-nos-cortaron-el-acceso-fui-yo/
+[3]: https://www.democrata.es/sociedad/anthropic-ciberataque-claude-google-gemini-inteligencia-artificial/
+[4]: https://www.xataka.com/robotica-e-ia/mustafa-suleyman-ceo-microsoft-ia-tiene-15-predicciones-para-2027-estamos-viviendo-llegada-inteligencia-alienigena
+[5]: https://www.infobae.com/tecno/2026/12/31/como-desactivar-apple-intelligence-en-el-iphone-con-ios-27-y-que-pasa-con-el-espacio/
