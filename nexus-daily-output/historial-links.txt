@@ -1,15 +1,3 @@
-2026-11-16	https://markets.businessinsider.com/news/stocks/macumira-receives-ce-mark-for-its-microcurrent-treatment-for-dry-amd-1036768635
-2026-11-16	https://clinicaltrials.gov/study/NCT07705555
-2026-11-16	https://clinicaltrials.gov/study/NCT07705607
-2026-11-16	https://clinicaltrials.gov/study/NCT06571045
-2026-11-16	https://clinicaltrials.gov/study/NCT07441642
-2026-11-16	https://clinicaltrials.gov/study/NCT07710196
-2026-11-16	https://clinicaltrials.gov/study/NCT07867080
-2026-11-16	https://clinicaltrials.gov/study/NCT05626114
-2026-11-16	https://clinicaltrials.gov/study/NCT06683742
-2026-11-16	https://www.infobae.com/estados-unidos/2026/11/16/anthropic-sale-a-bolsa-fecha-precio-y-claves-del-debut-en-wall-street/
-2026-11-16	https://openai.com/index/step-toward-defining-the-standard-model
-2026-11-16	https://openai.com/index/the-kings-trust-and-openai
 2026-11-17	https://www.unite.ai/es/science-corporation-raises-400m-series-d-to-expand-prima-access/
 2026-11-17	https://bioengineer.org/high-dose-aflibercept-sustains-vision-and-lengthens-retinal-treatment-intervals-in-routine-practice/
 2026-11-17	https://www.abc.com.py/ciencia/2026/11/17/anthropic-apunta-a-un-precio-de-salida-a-bolsa-superior-a-78-dolares-segun-cnbc/
@@ -403,3 +391,8 @@
 2026-12-31	https://www.democrata.es/sociedad/anthropic-ciberataque-claude-google-gemini-inteligencia-artificial/
 2026-12-31	https://www.xataka.com/robotica-e-ia/mustafa-suleyman-ceo-microsoft-ia-tiene-15-predicciones-para-2027-estamos-viviendo-llegada-inteligencia-alienigena
 2026-12-31	https://www.infobae.com/tecno/2026/12/31/como-desactivar-apple-intelligence-en-el-iphone-con-ios-27-y-que-pasa-con-el-espacio/
+2027-01-01	https://www.optometrytimes.com/view/what-to-watch-in-2027-the-eye-care-pipeline-for-optometrists
+2027-01-01	https://www.infobae.com/estados-unidos/2027/01/01/dos-usuarios-demandaron-a-anthropic-por-un-programa-oculto-en-claude-desktop-que-revisaba-sus-computadoras/
+2027-01-01	https://www.msn.com/es-es/noticias/otras/la-app-de-claude-inspeccion%C3%B3-ordenadores-sin-avisar-y-ahora-anthropic-afronta-una-demanda-en-ee-uu-que-aspira-a-ser-colectiva/ar-AA2kG7YB
+2027-01-01	https://www.infobae.com/tecno/2027/01/01/openai-meta-y-anthropic-contratan-auditores-externos-para-revisar-la-seguridad-de-sus-modelos-de-inteligencia-artificial/
+2027-01-01	https://huggingface.co/blog/agentic-resource-discovery

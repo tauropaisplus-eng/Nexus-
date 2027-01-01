@@ -1,28 +1,26 @@
-# NEXUS Daily - 2026-12-31
+# NEXUS Daily - 2027-01-01
 
 ## 👁️ Baja visión
 
-Hoy no hubo novedades.
+**Qué mirar en 2027 en el pipeline de oftalmología**
+Se esperan en el tercer trimestre los datos del mes 24 del ensayo de fase 3 ARCHER II de vonaprument en atrofia geográfica, y en el cuarto trimestre los del ensayo de fase 2 GALAXY de xelafaslatide. Además, un colirio revisado por un comité asesor el 30 de octubre de 2026 todavía no tiene fecha de decisión de la FDA. ([Optometry Times][1])
 
 ## 🤖 Inteligencia artificial
 
-**SpaceX frenó proyectos en los que empleados usaban Claude para entrenar a Grok, y Musk dice que el corte lo ordenó él**
-Según The New York Times, cientos de trabajadores de SpaceX usaban modelos de Anthropic para entrenar a Grok mediante destilación. Anthropic objetó la práctica, obtuvo el derecho a auditar el uso que SpaceX hace de sus modelos y hubo restricciones de acceso para empleados de SpaceX y Tesla. Elon Musk afirmó en X que no fue Anthropic quien cortó el acceso, sino él mismo, por unos días, en medio de un desacuerdo sobre datos "contaminados". Todavía no se detallaron el alcance ni los procedimientos de la auditoría. ([DiarioBitcoin][1], [Infobae][2])
+**Dos usuarios demandaron a Anthropic por el programa Umber Finch de Claude Desktop**
+La demanda se presentó el 30 de diciembre en el Distrito Norte de California y aspira a ser colectiva. La presentan Ryan Boswell (plan Pro) y James Downey (plan Ultra), quienes afirman que nunca autorizaron la inspección de sus equipos. El programa viajó dentro de actualizaciones de Claude Desktop entre el 15 y el 27 de diciembre, en un archivo cifrado llamado "umber-finch.bin". Anthropic reconoció que recopiló números de serie y datos de seguridad en menos del 10% de las cuentas. Dijo que no accedía al contenido de las conversaciones ni de los documentos. ([Infobae][2], [La Razón][3])
 
-**Anthropic frustró varios intentos de ciberataque y Google confirmó el robo de código de dos de sus modelos Gemini**
-Anthropic dice que no detectó indicios de robo de información y reclama reforzar la seguridad de la IA. Google, en cambio, confirmó la sustracción de código de dos de sus modelos Gemini durante las fiestas de Navidad. ([Demócrata][3])
+**OpenAI, Meta, Anthropic, Google y Nvidia contrataron auditores externos para revisar la seguridad de sus modelos**
+Es uno de los compromisos del acuerdo voluntario impulsado por la Casa Blanca, que debía cumplirse antes de que termine 2026. Jay Clayton, director de Inteligencia Nacional de Estados Unidos, lo confirmó a Semafor. Las empresas también designaron equipos internos de control y crearon comités independientes en sus directorios. El cumplimiento no equivale a una regulación obligatoria ni implica sanciones si se incumple. ([Infobae][4])
 
-**Mustafa Suleyman, CEO de Microsoft AI, publica 15 predicciones sobre IA para 2027**
-La lista mezcla avances médicos y científicos con incidentes graves. Suleyman sostiene que Occidente tendrá que colaborar más con China en seguridad "nos guste o no". En septiembre, Estados Unidos y China acordaron abrir un canal de comunicación para incidentes de IA, que según él se estrenará en 2027. ([Xataka][4])
-
-**Apple quitó el interruptor único de Apple Intelligence en iOS 27: ahora cada función se apaga por separado**
-La guía oficial de Apple enumera cada función por separado, y la empresa no indica que desactivarlas libere espacio, aunque el sistema reserva hasta 14 GB para esta tecnología. Apple Intelligence está disponible en el iPhone 15 Pro, el 15 Pro Max y la serie 16 en adelante, y exige que el idioma del teléfono y el de Siri coincidan. Siri AI sigue en versión beta. ([Infobae][5])
+**Agentic Resource Discovery 1.0 y Banyan: conectando agentes con los datos abiertos del mundo**
+Hugging Face presenta Agentic Resource Discovery 1.0 y Banyan, pensados para que los agentes de IA accedan a datos abiertos. ([Hugging Face Blog][5])
 
 ---
 Links:
 
-[1]: https://www.diariobitcoin.com/tecnologia/spacex-corto-el-acceso-a-anthropic-tras-haber-usado-a-claude-para-entrenar-a-grok/
-[2]: https://www.infobae.com/tecno/2026/12/31/elon-musk-responde-a-la-polemica-entre-grok-y-claude-ellos-no-nos-cortaron-el-acceso-fui-yo/
-[3]: https://www.democrata.es/sociedad/anthropic-ciberataque-claude-google-gemini-inteligencia-artificial/
-[4]: https://www.xataka.com/robotica-e-ia/mustafa-suleyman-ceo-microsoft-ia-tiene-15-predicciones-para-2027-estamos-viviendo-llegada-inteligencia-alienigena
-[5]: https://www.infobae.com/tecno/2026/12/31/como-desactivar-apple-intelligence-en-el-iphone-con-ios-27-y-que-pasa-con-el-espacio/
+[1]: https://www.optometrytimes.com/view/what-to-watch-in-2027-the-eye-care-pipeline-for-optometrists
+[2]: https://www.infobae.com/estados-unidos/2027/01/01/dos-usuarios-demandaron-a-anthropic-por-un-programa-oculto-en-claude-desktop-que-revisaba-sus-computadoras/
+[3]: https://www.msn.com/es-es/noticias/otras/la-app-de-claude-inspeccion%C3%B3-ordenadores-sin-avisar-y-ahora-anthropic-afronta-una-demanda-en-ee-uu-que-aspira-a-ser-colectiva/ar-AA2kG7YB
+[4]: https://www.infobae.com/tecno/2027/01/01/openai-meta-y-anthropic-contratan-auditores-externos-para-revisar-la-seguridad-de-sus-modelos-de-inteligencia-artificial/
+[5]: https://huggingface.co/blog/agentic-resource-discovery
